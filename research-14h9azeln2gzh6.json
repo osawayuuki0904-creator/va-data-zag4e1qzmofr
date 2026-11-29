@@ -1,752 +1,767 @@
 {
-  "date": "2026-11-27",
-  "generated_at": "2026-11-27T07:48:16+09:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T07:50:29+09:00",
   "items": [
     {
-      "ticker": "6701.T",
-      "name": "日本電気",
-      "verdict": "neutral",
-      "summary": "業績・通期見通しは良く、11/25にも目標株価の引き上げが出たが、AI関連株の売りの原因が収まったとは言えず、11/25に米国が日本を含む新関税案を出し、防衛費も財務省が低めの案を示しているため、材料が混在している。11/26の日経平均は487円高と反発したものの、一時1,240円高から上げ幅を縮め、東証プライムの値上がり銘柄は約48%にとどまった。",
-      "why_cheap": "会社固有の悪材料は見つからず、需給と業界全体の売りが重なった形。11/9にNTTが持っていたNEC株（発行済みの4.90%）をすべて手放すと発表し、半分は11/10〜12に機関投資家へ売られた（残り半分はNECの公開買付けに応募）。11月は米中間選挙後のAI規制への懸念やエヌビディアを巡る不安でAI関連株がまとめて売られ、11/25も日本のAI・半導体株が急落した。防衛費を巡っては、財務省が5年間で50兆円台前半とする案を示したと11/18に報じられた。10/29の決算後の値動きは今回開き直せず、確認できなかった。",
+      "ticker": "9984.T",
+      "name": "ソフトバンクグループ",
+      "verdict": "headwind",
+      "summary": "7〜9月期が1兆1,153億円の最終赤字となり、目標株価の引き下げが11/11から11/27まで続いているため、向かい風とした。借入の保証料にあたるCDSは11/26の報道で516bpまで上がっている。11/26に株価は7.3%上げたが、AI関連株の売りの原因（米利上げ観測、輸出規制、AI投資の採算への疑問）は収まっていない。",
+      "why_cheap": "会社固有の材料と業界全体の売りが重なった。11/10発表の上期（4〜9月）最終損益は7,680億円の赤字（前年同期は2兆9,240億円の黒字）。7〜9月期には米AIデータセンター向け電力設備で5,972億円、インテル関連のデリバティブで3,219億円の損失が出た。11/20に14.48%安、11/25に14.83%安の2,696.5円（52週安値）。11/25は米ハイテク株安、AIインフラの採算や循環的な資金の流れへの懸念が理由とされた。",
       "positives": [
-        "7〜9月期（10/28発表）の売上収益は9,341億円で前年同期比9.4%増。調整後営業利益は1,136億円（前年同期875億円）、調整後当期利益は858億円（同563億円）だった。",
-        "通期見通しを引き上げた。売上収益3兆5,400億円→3兆7,400億円、調整後営業利益4,300億円→4,600億円、調整後当期利益2,900億円→3,100億円。理由は足元の進捗と米CSGの連結。期初に見込んだ300億円のリスク分は残している。",
-        "国内ITサービスの中核「BluStellar」は7〜9月期の売上収益が1,922億円で26.4%増。通期は7,600億円（19.1%増）を見込む。",
-        "10月以降に確認できた目標株価の変更3件はすべて引き上げ。ゴールドマン・サックス6,300→7,200円（11/25、買い継続）、岩井コスモ6,000→6,300円（10/30）、UBS5,150→5,400円（10/29、中立継続）。引き下げは見つからなかった。",
-        "アナリストの目標株価の平均は、3か月前6,191円→1か月前6,273円→1週間前6,308円→11/26時点6,377円と上がっている（みんかぶ、13人中12人が買い側）。",
-        "NTTの売却に合わせ、NECは自社の株を買い取る公開買付けを実施中（11/13〜12/14、1株3,462円、最大1,300億円。マイナビの記事による。会社の開示では未確認）。売却が株価と流動性に与える影響を避けるためと説明している。"
+        "上期の売上高は4兆2,350億円（前年同期3兆7,368億円）。9月末の手元資金は5.0兆円、保有株に対する純負債の比率（LTV）は15.9%だった。",
+        "OpenAIへの投資は9月末で546億ドルに対し公正価値996億ドル。3月末から見直しがなく、上期にOpenAIの利益は計上していない。",
+        "11月の目標株価の引き下げでは、確認できた範囲で投資判断は維持されている。10/29にはジェフリーズが判断を引き上げた（目標3,140→4,270円）。",
+        "11/26は日本市場で7.3%高。11/27の日経平均は1,211.95円高の58,711.11円だった（当日のこの株の騰落は確認できなかった）。"
       ],
       "negatives": [
-        "AI関連株の売りの原因は残っている。11/25の米国ではナスダックが一時4%超下げ、エヌビディアは4.7%安。11/26の東京でもAI投資の先行きへの警戒が強く、午後に上げ幅を縮めた半導体株が多かった（株探）。",
-        "11/26の取引時間中に、エヌビディアが東南アジア4か国向けのサーバー出荷を止めるよう製造委託先に伝えたと報じられ、悪材料と受け止められた。米国の新しい輸出規制への対応とみられている。",
-        "米通商代表部が11/25に、日本を含む14か国・地域への新関税案を出した。日本製品は一部を除き最大15%。発動や最終税率は未定で、意見募集は2027-01-05まで、公聴会は2027-01-25から。",
-        "米国では10月の物価の伸びが加速し、市場は12月と2027年初めの利上げを見込んでいる。日本でも11/26に日銀の田村審議委員の発言で追加利上げが意識された（発言の中身は確認できなかった）。",
-        "防衛費の規模が決まっていない。次の5年間について財務省が50兆円台前半を目安とする案を示したと11/18に報じられた。7〜9月期の航空宇宙・防衛は売上収益1.1%増、調整後営業利益は63億円減の128億円だった。",
-        "通期のフリー・キャッシュ・フロー見通しは3,000億円の黒字→900億円の赤字に変わった。有利子負債は3月末4,892億円→9月末7,747億円。国内ITサービスの7〜9月期の売上収益は0.1%減だった。"
+        "目標株価の引き下げが続く。ドイツ7,000→5,650円（11/11）、UBS9,850→8,600円（11/12）、野村9,610→7,990円（11/20）、SBI6,000→3,500円（11/25）、大和7,970→6,120円（11/26）、日系大手8,500→5,200円（11/27）。",
+        "目標株価の平均は11/24時点7,648円→11/26時点7,298円（アイフィス、11人）。",
+        "保有資産の価値から負債を引いた額（NAV）は9月末59.8兆円→決算説明時点で44.7兆円程度。主因は保有するアーム株の下落など。",
+        "5年CDSは516bpに上昇（11/26報道）。S&Pは資産に対する負債の比率が30%を超え、格下げの目安の35%に近づいているとしている。9月末の有利子負債は32.6兆円。",
+        "通期の業績予想は出していない（未確定の要素が多いため）。上期の投資損益は1兆7,258億円の利益だが前年同期3兆9,267億円から減り、7〜9月期だけでは1,336億円の損失。",
+        "11/27の米国株はS&P500が1.6%高、週間で5.6%高と反発したが、ロイターは11月の下げを取り戻していないと伝え、戻りは値ごろ感の買いと買い戻しによると説明。12/8〜9のFOMCでの利上げがほぼ織り込まれている。"
       ],
       "upcoming": [
-        "NECの公開買付けの期限 2026-12-14（決済開始 2027-01-07）",
-        "米FOMC 2026年12月（利上げが見込まれている。日付は今回確認できなかった）",
+        "2026-12-01 アームのハースCEOが副会長・取締役に就任",
+        "米FOMC 2026-12-08〜09（利上げがほぼ織り込まれている）",
+        "日銀の金融政策決定会合 2026-12-18 まで（利上げ観測あり）",
+        "次の決算（10〜12月期）の発表日は確認できなかった（前年は2月12日）"
+      ],
+      "sources": [
+        {
+          "title": "【決算速報】ＳＢＧ、上期最終が赤字転落で着地・7-9月期も赤字転落（株探／Yahoo!ファイナンス）",
+          "url": "https://finance.yahoo.co.jp/news/detail/eea3e989a3f3bd608806e9bcefcd430dbf54286d",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "ソフトバンクグループ（9984）決算 2026年11月 内容まとめ（kabucho.com）",
+          "url": "https://kabucho.com/reports/sbg-9984-fy2027-q2-earnings-report",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "SoftBank Group Q2 2027 決算説明の要約（Quartr、AI による要約）",
+          "url": "https://quartr.com/events/softbank-group-corp-9984-q2-2027_3gZGVdSD",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "ソフトバンクグループ (9984) レーティング・目標株価の一覧（kabuka.jp.net）",
+          "url": "https://www.kabuka.jp.net/rating/9984.html",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "ソフトバンクグループのレーティング情報（アイフィス株予報／Yahoo!ファイナンス）",
+          "url": "https://finance.yahoo.co.jp/news/detail/f9640207eb64a08d7a1da19bf3d28c02c38b86d0",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "ソフトバンクＧ 11/25 の株価急落（財経日報）",
+          "url": "https://news.jkn.co.kr/editions/japanese/post/1121662",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "日経平均大引け 11/27（財経新聞）",
+          "url": "https://www.zaikei.co.jp/article/20261127/879481.html",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "Wall Street ends higher as battered AI stocks gain in volatile week（Reuters／Investing.com）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "verdict": "headwind",
+      "summary": "決算と通期見通しは良いが、資金繰りへの不安が強まり、11/25に社債の保証料（CDS）が過去最高を付けたと報じられたため、向かい風とした。11月にはテンセントとの約70億ドルの取引中止やマイクロソフトの利用縮小も報じられた。11/18以降に目標株価の引き下げは見つからなかったが、AI関連株の売りの原因は収まっていない。",
+      "why_cheap": "会社固有の材料が中心で、業界全体の売りが重なった。11/2に約100億ドルの株式と約100億ドルの社債（利率7〜8.65%）を発行。11/4にFTがテンセントとの約70億ドルのチップ貸し出し取引の中止を、11/6にブルームバーグがマイクロソフトのAI計算資源の借り入れ縮小を報じた。受注残の約半分を占めるOpenAIの資金調達が目標の半分の150億ドルにとどまったとの報道もあった。11/20に8.48%安の101.19ドル、11/25に一時99.34ドルの52週安値。",
+      "positives": [
+        "6〜8月期（9/10発表）の売上高は193億ドルで30%増、クラウド売上高は116億ドルで62%増。調整後EPSは1.92ドルで市場予想1.74ドルを上回った。",
+        "受注残（RPO）は6,640億ドルで前年から2,090億ドル増。通期（2027年度）は売上高900億ドル以上、調整後EPS8.10ドルを見込む（EPSは8.05ドルから引き上げ）。",
+        "9〜11月期の会社見通しは売上高30〜34%増、調整後EPS1.85〜1.93ドル。",
+        "10/28の投資家向け説明会で、2030年度までの新たな市場からの資金調達を200億ドルに限り、フリー・キャッシュ・フローを2028年度後半に黒字にするとした（報道による）。",
+        "11/18〜27に目標株価の引き下げは見つからなかった。バーンスタインは325ドル（11/19）、JPモルガンは200ドル（11/23）を据え置き。確認できた最後の引き下げはDBSの310→290ドル（11/12）。",
+        "11/27の終値は107.13ドルで3.13%高、週間では5.9%高だった。"
+      ],
+      "negatives": [
+        "5年CDSは11/25に約356bpと過去最高（ロイターがS&Pグローバルのデータとして報道）。バロンズは社債の利回りが約9%と伝えた。",
+        "6〜8月期のフリー・キャッシュ・フローは約54億ドルの赤字（設備投資約285億ドル）。8月末の借入は約1,253億ドル。",
+        "S&Pの格付けはBBB-で、1段階下がると投資適格から外れる。受注残のうち今後12か月で売上になる見込みは13%にとどまる。",
+        "目標株価の平均は236ドルで、1年前の349ドルから下がっている。11月の株価は10/30終値130.67ドルから18.0%安。",
+        "アナリストの2029年度フリー・キャッシュ・フロー予想は175億ドルで、会社目標の300億ドル超を下回る。",
+        "11/27の米国株はS&P500が1.6%高、週間で5.6%高と反発したが、ロイターは11月の下げを取り戻していないと伝え、戻りは値ごろ感の買いと買い戻しによると説明。12/8〜9のFOMCでの利上げがほぼ織り込まれている。"
+      ],
+      "upcoming": [
+        "9〜11月期の決算発表日は会社が未発表（外部の推定は12/7〜12/14で分かれている）",
+        "米雇用統計 2026-12-04",
+        "米FOMC 2026-12-08〜09（利上げがほぼ織り込まれている）",
+        "エヌビディアCEOの議会での聴取・証言 12月第1週"
+      ],
+      "sources": [
+        {
+          "title": "Oracle 2027年度第1四半期決算（会社発表）",
+          "url": "https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/",
+          "date": "2026-09-10"
+        },
+        {
+          "title": "Oracle stock jumps 8.82% as cloud demand meets funding risks（Finchannel）",
+          "url": "https://finchannel.com/oracle-stock-jumps-8-82-as-cloud-demand-meets-funding-risks/141268/american-business-trends/stock-prices/2026/11/",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "Oracle Is 54% Below Its June High. Wall Street Still Sees $236（TIKR）",
+          "url": "https://www.tikr.com/blog/oracle-is-54-below-its-june-high-wall-street-still-sees-236",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "オラクルの受注残と OpenAI の資金調達（TIKR）",
+          "url": "https://www.tikr.com/ja/blog/oracles-backlog-is-about-half-openai-which-could-only-scrape-together-11bn",
+          "date": "2026-11-13"
+        },
+        {
+          "title": "Oracle Is Down 60% From Its June High（Yahoo Finance）",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-down-60-june-high-165056163.html",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "Oracle Is Down 47% in 2026（Yahoo Finance）",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-down-47-2026-really-135019398.html",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "Oracle 11/25 の値動きと CDS（FinanceFeeds）",
+          "url": "https://financefeeds.com/oracle-orcl-stock-103-thanksgiving-new-52-week-low-record-debt-insurance-cost-bull-113-bear-99/",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "Oracle 11/27 寄り前の状況とアナリスト目標（FinanceFeeds）",
+          "url": "https://financefeeds.com/oracle-orcl-stock-108-black-friday-premarket-bounce-off-52-week-low-bull-114-bear-104/",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "Oracle 11/27 の反発（CoinAlertNews）",
+          "url": "https://coinalertnews.com/news/2026/11/28/oracle-intel-stock-rebound",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "Wall Street ends higher as battered AI stocks gain in volatile week（Reuters／Investing.com）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "verdict": "headwind",
+      "summary": "11/2に発表したルメンタムの買収（全額を株式交換）を受けて、格下げと目標株価の引き下げが11/24まで続いているため、向かい風とした。直近の決算と会社見通しは悪化していないが、8〜10月期決算の発表が12/1（日本時間12/2朝）に控えている。半導体株全体の売りの原因も収まっていない。",
+      "why_cheap": "会社固有の材料と業界全体の売りが重なった。11/2の買収発表後の取引で約12%下げ、TDコーウェンとバンク・オブ・アメリカが格下げした（株式が約50%増える希薄化、中国を含む審査の長期化が理由）。11/5は中間選挙後にデータセンター建設の停止を掲げる動きが嫌われ一時13.4%安。11/16はエヌビディアCEO辞任後の半導体株安で7.3%安。11/20までの週に22%下げた。",
+      "positives": [
+        "5〜7月期（8/27発表）の売上高は27.39億ドルで前年同期比37%増。調整後EPSは0.94ドル（前年同期0.67ドル）。",
+        "8〜10月期の会社見通しは売上高31.5億ドル±5%。11/2に、速報値は見通しどおりとして中心値を変えずに幅を±2%に狭めた。",
+        "買収について会社は、完了後1年目から調整後EPSを押し上げ、年10億ドル超の費用削減を見込むと説明している。",
+        "11/27は7.3%高、半導体株指数（SOX）は4.7%高。JPモルガンのストラテジストはAI関連の売りが「第1段階の終わりに近いかもしれない」としつつ、長引く可能性も残るとした。"
+      ],
+      "negatives": [
+        "11/3にTDコーウェンがBuy→Hold（目標350→175ドル）、バンク・オブ・アメリカがBuy→Neutral（目標400→225ドル）に格下げ。",
+        "その後も引き下げが続く。スティーフェル370→280ドル（11/20）、サスケハナ300→225ドル（11/23）、オッペンハイマー425→325ドル（11/24、判断は維持）。",
+        "買収の完了は2028年前半の見込みで、両社の株主の承認と各国当局の承認が必要。条件が見直される恐れも指摘されている。",
+        "株価は6月の高値から約60%安い。11月はエヌビディア、マイクロンとともに4分の1超下げた（フォーブス、11/27）。",
+        "下院民主党の一部が全米でのデータセンター建設の一時停止を求めている。次の議会で通るだけの支持があるかはまだ分からない。",
+        "11/27の米国株はS&P500が1.6%高、週間で5.6%高と反発したが、ロイターは11月の下げを取り戻していないと伝え、戻りは値ごろ感の買いと買い戻しによると説明。12/8〜9のFOMCでの利上げがほぼ織り込まれている。"
+      ],
+      "upcoming": [
+        "8〜10月期決算の発表 2026-12-01（米太平洋時間13:30から電話会議。日本時間12/2朝）",
+        "米FOMC 2026-12-08〜09（利上げがほぼ織り込まれている）",
+        "ルメンタム買収の完了 2028年前半の見込み（株主の投票日は確認できなかった）"
+      ],
+      "sources": [
+        {
+          "title": "Marvell：2027年度第3四半期決算の電話会議の日程（会社発表）",
+          "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
+          "date": "2026-11-06"
+        },
+        {
+          "title": "Marvell 2027年度第2四半期決算（SEC 8-K 添付資料）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001835632/000183563226000022/q227_8kx812026ex-991.htm",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "Marvell と Lumentum の共同発表（SEC 8-K 添付資料）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm",
+          "date": "2026-11-02"
+        },
+        {
+          "title": "Analysts downgrade Marvell and slash price targets over Lumentum deal（Investing.com）",
+          "url": "https://ca.investing.com/news/stock-market-news/analysts-downgrade-marvell-and-slash-price-targets-over-lumentum-deal-4925512",
+          "date": "2026-11-03"
+        },
+        {
+          "title": "Marvell Tech Falls 60% from Highs as Wall Street Analysts Successively Slash Price Targets（Zhitong／Longbridge）",
+          "url": "https://longbridge.com/en/news/306881589",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "Why Marvell Stock Is Falling Today（Motley Fool）",
+          "url": "https://fool.com/investing/2026/11/05/why-marvell-stock-is-falling-today",
+          "date": "2026-11-05"
+        },
+        {
+          "title": "Why Did Marvell Stock Fall Over 7%?（Trefis）",
+          "url": "https://www.trefis.com/stock/mrvl/articles/625792/why-did-marvell-stock-fall-over-7/2026-11-17",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "S&P 500 gains 5.6% in its best week since April 2025（stockanalysis.com）",
+          "url": "https://stockanalysis.com/news/sp-500-caps-best-week-in-over-a-year/",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "JPMorgan sees first phase of AI selloff nearing end（TradingKey）",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262325526-chip-stocks-rally-sandisk-up-over-10pct-jpmorgan-sees-first-phase-of-ai-selloff-nearing-end-tradingkey",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "Wall Street ends higher as battered AI stocks gain in volatile week（Reuters／Investing.com）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "ticker": "FLEX",
+      "name": "Flex Ltd.",
+      "verdict": "neutral",
+      "summary": "決算は予想を上回り通期見通しも引き上げたが、目標株価の引き下げが11月にも出ており、データセンター関連株の売りの原因が収まっていないため、材料が混在している。データセンター・電力部門（Axiom）の切り離しは2027年1〜3月の予定で、資金の手当ては進んだ一方、切り離しの費用と借入が増えている。",
+      "why_cheap": "会社固有の材料と業界全体の売りが重なった。10/13はAxiom切り離しの条件（配当10%の転換優先株20億ドルなど）と375億ドルという企業価値の見積もりへの疑問で7.23%安。11/4は13.8%安だが、記事は明確な会社固有の材料を挙げていない。11月は月間で19.32%安（高値91.00ドル、安値60.93ドル）。11/12時点で52週高値166.86ドルから53%安と報じられた。",
+      "positives": [
+        "7〜9月期（10/28発表）の売上高は84.91億ドル（前年同期68.04億ドル）。調整後EPSは1.18ドル（同0.79ドル）で、市場予想1.05ドルを上回った。",
+        "データセンター向け（CPI部門）の売上高は25.1億ドル（前年同期16.3億ドル）、調整後の営業利益率は10.7%だった。",
+        "通期見通しを引き上げた。売上高337〜352億ドル→349〜359億ドル、調整後EPS4.42〜4.74ドル→4.84〜5.16ドル。CPI部門は75〜85%増を見込む。",
+        "11/17にAxiomが45.65億ドルの融資枠を確保した。切り離しまでは実行されず、得た資金はFlexへの配当を通じて借入の返済に充てる計画。",
+        "11/23は14.2%高、11/27は3.78%高の69.77ドルだった。"
+      ],
+      "negatives": [
+        "目標株価の引き下げ。ベアード142→135ドル（10/19）、バークレイズ144→128ドル（10/29）、キーバンク180→128ドル（11/12、同業の株価倍率の低下が理由。判断は維持）。",
+        "11/23付でベアードの目標が84ドルと伝えられた（AIが作成した記事による。引き下げ前の値と判断は確認できなかった）。",
+        "9月末の在庫は73億ドルで前年比39%増。長期借入は52億ドル（期初37.5億ドル）。10〜12月期の利息などの費用は約1.2億ドルと、従来の約5,800万ドルから増える見込み。",
+        "Axiomは上位2社の顧客が売上の60〜70%を占めうる。融資枠は2027-06-30までに切り離しが終わらないと失効する。",
+        "11/27の米国株はS&P500が1.6%高、週間で5.6%高と反発したが、ロイターは11月の下げを取り戻していないと伝え、戻りは値ごろ感の買いと買い戻しによると説明。12/8〜9のFOMCでの利上げがほぼ織り込まれている。",
+        "11/26にFTが、エヌビディアが東南アジア4か国向けのサーバー出荷を止めるよう製造委託先に伝えたと報じた。一時的かどうかは不明。米国は11/25に14の国・地域への新関税案も出した（発効日は未定）。この会社への関税の影響は確認できなかった。"
+      ],
+      "upcoming": [
+        "Axiomの切り離し 2027年1〜3月の予定（会社、11/10）",
+        "次の決算（10〜12月期）は2027-01-27頃との推定（会社は未発表）",
+        "米FOMC 2026-12-08〜09（利上げがほぼ織り込まれている）",
+        "米新関税案の意見募集締め切り 2027-01-05、公聴会 2027-01-25から"
+      ],
+      "sources": [
+        {
+          "title": "Flex Reports Second Quarter Fiscal 2027 Results（会社発表／Finviz）",
+          "url": "https://finviz.com/news/409832/flex-reports-second-quarter-fiscal-2027-results",
+          "date": "2026-10-28"
+        },
+        {
+          "title": "Flex Q2 Earnings Beat Estimates on CPI Strength, Outlook Raised（Zacks）",
+          "url": "https://www.zacks.com/stock/news/3017125/flex-q2-earnings-beat-estimates-on-cpi-strength-outlook-raised",
+          "date": "2026-10-28"
+        },
+        {
+          "title": "Flex の決算と Axiom 切り離しの費用・借入（Finviz）",
+          "url": "https://finviz.com/news/410157/flex-beats-and-raises-again-as-axiom-power-business-accelerates-but-spin-costs-debt-and-a-battered-stock-complicate-the-setup",
+          "date": "2026-10-28"
+        },
+        {
+          "title": "Flex Stock Falls 13.8%（Longbridge）",
+          "url": "https://longbridge.com/en/news/304330361",
+          "date": "2026-11-04"
+        },
+        {
+          "title": "Flex Says Axiom Spin-Off on Track for Calendar Q1 2027（heygotrade）",
+          "url": "https://www.heygotrade.com/en/news/flex-innovation-day-axiom-spin-off/",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "Flex stock: Axiom secures 4.565 billion US dollars in commitments（ad-hoc-news）",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/flex-stock-axiom-secures-4-565-billion-us-dollars-in-commitments/70541029",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "Flex 11/27 の株価と11月の値動き（AAII）",
+          "url": "https://www.aaii.com/investingideas/article/560156-why-flex-ltd8217s-flex-stock-is-down-646",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Market movers: Flex 2026-10-13（TradingKey）",
+          "url": "https://www.tradingkey.com/news/market-movers/262214580-market-movers-flex-20261013",
+          "date": "2026-10-13"
+        }
+      ]
+    },
+    {
+      "ticker": "WDC",
+      "name": "Western Digital",
+      "verdict": "neutral",
+      "summary": "決算と次の四半期の見通しは強いが、HDDの供給が増えるとの懸念で10月から目標株価の引き下げが続き、11/25にもエバコアの引き下げが報じられたため、材料が混在している。会社固有の悪材料は見つからず、11/27は7.22%上げたが、記憶装置株の売りの原因は残っている。",
+      "why_cheap": "会社固有の悪材料は見つからず、業界全体の売りが主因。10/2に東芝がAIデータセンター向けHDDの生産能力を2027年度までにほぼ倍にすると報じられ10%安。10/30〜11/2はキオクシアの弱い見通しで続落。11/5は中間選挙後のAI関連売りで17%安。11/20は会社の発表がないまま約12%安で、ハイテク株全体の売りとNAND価格の下落予測がきっかけとされた（この会社はNANDを作っていない）。",
+      "positives": [
+        "7〜9月期（10/22発表）の売上高は43.81億ドルで前年同期比55%増。調整後の粗利益率は58.1%（前年同期43.9%）、調整後EPSは4.64ドル（同1.78ドル）で、市場予想4.10ドルを上回った。",
+        "10〜12月期の会社見通しは売上高51億ドル±1億ドル（66〜72%増）、調整後の粗利益率60〜61%、調整後EPS5.80ドル±0.20ドル。",
+        "フリー・キャッシュ・フローは13.77億ドル。配当を17%増やし1株0.175ドルとした。",
+        "決算後にベアードが目標を630→900ドル、モルガン・スタンレーが643→668ドルに引き上げた（10/23）。",
+        "大手クラウド各社の設備投資は7〜9月期に5社で約2,270億ドル。アルファベットは2027年に「大きく増える」、アマゾンは「かなり増える」としている（10/30報道）。",
+        "11/27の終値は292.11ドルで7.22%高。"
+      ],
+      "negatives": [
+        "目標株価の引き下げ。ウェルズ・ファーゴ730→450ドル（10/16）、シティ740→660ドル、ゴールドマン615→540ドル、UBS470→435ドル（10/23）、エバコアが400ドルへ（11/25報道、判断は維持。引き下げ前の値は未確認）。",
+        "決算当日に6.4%下げた。UBSとゴールドマンは設備投資の増加と供給が増える可能性を理由に挙げた。",
+        "東芝の増産計画（約600億円）が供給増の懸念になっている。売上の88%がクラウド顧客向けで、クラウドのAI投資への疑問が直接響く。",
+        "トレンドフォースは11/19に、NANDの契約価格が2027年1〜3月に0〜5%下がり、4〜6月から全品目で下落局面に入ると予測。中国のクラウド各社が注文を減らしたという（HDDの価格の資料は見つからなかった）。",
+        "11/27の終値は10/30の終値をまだ20.2%下回る。マイクロソフトは外部データセンターの遅れで2026年の設備投資見通しを下げた。",
+        "11/27の記憶装置株の戻りについて、ロイターが伝えた市場関係者は「技術的なものに見える」とし、売りの背景にある疑問は解けていないとした。12/8〜9のFOMCでの利上げがほぼ織り込まれている。"
+      ],
+      "upcoming": [
+        "UBSの投資家向け会議 2026-12-01、ナスダックのロンドン投資家会議 2026-12-08（会社発表）",
+        "配当の基準日 2026-12-04、支払日 2026-12-17",
+        "米FOMC 2026-12-08〜09（利上げがほぼ織り込まれている）",
+        "次の決算（10〜12月期）は1月下旬との報道（日付は確認できなかった）"
+      ],
+      "sources": [
+        {
+          "title": "Western Digital 2027年度第1四半期決算（SEC 8-K 添付資料）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000106040/000162828026066882/a4ex991-pressreleaseq127.htm",
+          "date": "2026-10-22"
+        },
+        {
+          "title": "WDC の決算に対するアナリストの見方（Stocktwits）",
+          "url": "https://stocktwits.com/news-articles/markets/equity/wdc-s-pricing-driven-earnings-beat-divides-wall-street-analysts-warn-rising-capex-potential-supply-increases-could-pressure-valuations/cZxyhVDRBxi",
+          "date": "2026-10-23"
+        },
+        {
+          "title": "Western Digital Stock Falls 12% in the Memory Chip Selloff（24/7 Wall St.／Yahoo Finance）",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stock-falls-12-175307043.html",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "Western Digital stock: Evercore cuts target to 400 dollars（ad-hoc-news）",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/western-digital-stock-evercore-cuts-target-to-400-dollars/70553501",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "Western Digital Just Slid 21% in a Month（24/7 Wall St.）",
+          "url": "https://247wallst.com/investing/2026/11/26/western-digital-just-slid-21-in-a-month-can-wdc-stock-hit-800-in-2027/",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "11/27 の記憶装置株の値動き（The Company Chronicle）",
+          "url": "https://thecompanychronicle.com/story/sandisk-surges-16-percent-memory-stocks-micron-western-digital-seagate-still-down-november-27-2026",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "TrendForce：NAND 契約価格の見通し（2026-11-19 発表）",
+          "url": "https://www.trendforce.com/presscenter/news/20261119-13314.html",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "SanDisk jumps 10% as investors return to beaten-down memory stocks（24/7 Wall St.）",
+          "url": "https://247wallst.com/investing/2026/11/27/sandisk-jumps-10-as-investors-return-to-beaten-down-memory-stocks-micron-and-sk-hynix-rise-6-despite-trendforce-dram-warning/",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "AI hyperscalers are expected to finish the year spending a whopping $828 billion on capex（Business Insider／Hargreaves Lansdown）",
+          "url": "https://www.hl.co.uk/news/ai-hyperscalers-are-expected-to-finish-the-year-spending-a-whopping-828-billion-on-capex",
+          "date": "2026-10-30"
+        }
+      ]
+    },
+    {
+      "ticker": "LITE",
+      "name": "Lumentum",
+      "verdict": "neutral",
+      "summary": "業績は急拡大しているが、11/2にマーベルによる買収（1株につきマーベル4.5株を受け取る）が決まり、株価がマーベル株に連動する形になっているため、材料が混在している。マーベルは格下げと目標株価の引き下げが11/24まで続いており、12/1に決算を発表する。AI関連株の売りの原因も収まっていない。",
+      "why_cheap": "買収の条件とマーベル株の下落が主因。交換比率は固定で、発表時は1株約1,132ドル相当だったが、マーベル株が下がるほど受け取る価値が減る。発表後の取引で18.5%安、11/5にも15%安。11/18の株価は550.22ドルで1か月で33%下げた。CEOは11/19のCNBCで、下落は株価倍率の低下とマクロ要因によるとし、「株主は満足していない」と述べた。11/20前後の安値に固有の理由は見つからなかった。",
+      "positives": [
+        "7〜9月期（11/2発表）の売上高は12.626億ドル（前年同期5.338億ドル）。調整後の営業利益率は42.3%（同18.7%）、調整後EPSは4.57ドル（同1.10ドル）で、市場予想4.22ドルを上回った。",
+        "10〜12月期の会社見通しは売上高15.75〜16.25億ドル、調整後EPS5.90〜6.20ドル。50億ドル超の購入の確約を伴う2件目の大型受注を得たとしている。",
+        "買収後もレイモンド・ジェームズは判断を引き上げ（目標1,328ドル）、バーンスタインは11/12時点で目標を700ドルに上げた。",
+        "Bライリーは、中国向け規制がレーザー需要に与える影響は小さいとみている（11/17）。"
+      ],
+      "negatives": [
+        "Bライリーは11/3にBuy→Neutral（目標1,142→770ドル）とし、11/17にさらに659ドルへ下げた。「ほぼマーベル株の代わりとして取引されている」との見方。スティーフェルもBuy→Holdに格下げ（目標806ドル）。",
+        "マーベルへの引き下げが続く。スティーフェル370→280ドル（11/20）、サスケハナ300→225ドル（11/23）、オッペンハイマー425→325ドル（11/24）。",
+        "買収の完了まで長い。契約上の期限は2027-11-01（2028-08-01まで延長可）で、両社の株主と中国を含む当局の承認が必要。登録届出書（S-4）は未提出。",
+        "11/24時点でマーベルの終値は131.57ドル、ルメンタムは約592ドルで、発表時の約1,132ドル相当を大きく下回っている。",
+        "11/26にFTが、エヌビディアが東南アジア4か国向けのサーバー出荷を止めるよう製造委託先に伝えたと報じた。一時的かどうかは不明。米国は11/25に14の国・地域への新関税案も出した（発効日は未定）。",
+        "11/27の米国株はS&P500が1.6%高、週間で5.6%高と反発したが、ロイターは11月の下げを取り戻していないと伝え、戻りは値ごろ感の買いと買い戻しによると説明。12/8〜9のFOMCでの利上げがほぼ織り込まれている。"
+      ],
+      "upcoming": [
+        "マーベルの8〜10月期決算 2026-12-01（日本時間12/2朝）",
+        "買収の登録届出書（S-4）の提出（CEOは「数週間のうち」と説明）",
+        "米FOMC 2026-12-08〜09（利上げがほぼ織り込まれている）",
+        "ルメンタム自身の次の決算発表日は確認できなかった"
+      ],
+      "sources": [
+        {
+          "title": "Lumentum 2027年度第1四半期決算（SEC 8-K 添付資料）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001633978/000162828026068655/lite_ex991xq1fy27.htm",
+          "date": "2026-11-02"
+        },
+        {
+          "title": "Lumentum と Marvell の合併契約（SEC 提出書類）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442760/d163169d425.htm",
+          "date": "2026-11-02"
+        },
+        {
+          "title": "Lumentum CEO の CNBC での発言（SEC 提出書類 Form 425）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001633978/000119312526476165/d157120d425.htm",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "B.Riley downgrades Lumentum stock rating on Marvell deal terms（Investing.com）",
+          "url": "https://www.investing.com/news/analyst-ratings/briley-downgrades-lumentum-stock-rating-on-marvell-deal-terms-93CH-4993567",
+          "date": "2026-11-03"
+        },
+        {
+          "title": "Lumentum stock: B. Riley cuts price target to USD 659（ad-hoc-news）",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/lumentum-stock-b-riley-cuts-price-target-to-usd-659/70527698",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Lumentum Is Down 33% in a Month（24/7 Wall St.）",
+          "url": "https://247wallst.com/investing/2026/11/18/lumentum-is-down-33-in-a-month-as-marvells-slide-shrinks-its-buyout-value-can-lite-stock-get-back-to-bernsteins-700-target/",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Lumentum Sinks 15% as AI Chip Selloff Deepens（TIKR）",
+          "url": "https://www.tikr.com/blog/lumentum-sinks-15-as-ai-chip-selloff-deepens",
+          "date": "2026-11-05"
+        },
+        {
+          "title": "Lumentum Is Down 40% in a Month（24/7 Wall St.）",
+          "url": "https://247wallst.com/investing/2026/11/13/lumentum-is-down-40-in-a-month-what-will-it-take-to-get-lite-stock-back-to-1000/",
+          "date": "2026-11-13"
+        },
+        {
+          "title": "Marvell Tech Falls 60% from Highs as Wall Street Analysts Successively Slash Price Targets（Zhitong／Longbridge）",
+          "url": "https://longbridge.com/en/news/306881589",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "Nvidia said to halt server shipments to four SE Asian countries amid tighter US export controls（TechNode Global）",
+          "url": "https://technode.global/2026/11/27/nvidia-said-to-halt-server-shipments-to-four-se-asian-countries-amid-tighter-us-export-controls-report/",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "verdict": "neutral",
+      "summary": "決算と次の四半期の見通しは強いが、決算後に格下げと目標株価の引き下げが相次ぎ、11/24頃にもエバコアが1,000→700ドルに下げたため、材料が混在している。会社固有の悪材料は見つからず、11/27は7.90%上げたが、記憶装置株の売りの原因は残っている。",
+      "why_cheap": "会社固有の悪材料は見つからず、業界全体の売りが主因。10月下旬の決算後に6%超下げ（記憶容量ベースの出荷が予想より弱かったこと、競合の新技術への移行で供給が速く増える懸念）。11/5は、中間選挙で民主党が両院を制し、議員が高度なAI開発の一時停止を主張したことで16%安。11/20は記憶装置株がそろって約12%下げた。11/25時点で1か月の下げは25%だった。",
+      "positives": [
+        "7〜9月期の売上高は42.33億ドル（前年同期26.29億ドル）。調整後の粗利益率は57.8%（同40.1%）、調整後EPSは7.68ドル（同2.61ドル）で、市場予想7.40ドルを上回った。",
+        "10〜12月期の会社見通しは売上高48億ドル±1億ドル、調整後EPS9.20ドル±0.20ドル。フリー・キャッシュ・フローは14.79億ドル（前年同期4.27億ドル）。",
+        "経営陣は、データセンター向け大容量HDDの供給は2028年まで長期契約でほぼ割り当て済みと説明。価格は2027年分まで決まっている（モルガン・スタンレー、11/9）。",
+        "モルガン・スタンレーは11/9に最有力の推奨と目標1,148ドルを維持。ベアードは決算後に1,080→1,350ドルに引き上げた。",
+        "11/11はコアウィーブが決算で設備投資計画の下限を370億ドルに上げたことを受け10%高。データセンター向けは売上の81%を占める。",
+        "11/27の終値は509.66ドルで7.90%高。"
+      ],
+      "negatives": [
+        "10/28にサミット・インサイツがHoldに格下げ（2027年に向け業界環境が悪くなるとの理由）。シティ1,300→1,050ドル、みずほ1,090→900ドル、サスケハナ925→765ドル、TDコーウェン1,000→900ドルなど引き下げが相次いだ。",
+        "エバコアは目標を1,000→700ドルに下げた（11/24頃、判断は維持）。AIインフラ株の急な調整と価格動向への注目が理由。",
+        "2028年の価格はまだ合意していない。東芝がHDDの生産能力をほぼ倍にする計画も供給増の懸念になっている。",
+        "トレンドフォースは11/19に、NANDの契約価格が2027年1〜3月に0〜5%下がり、4〜6月から全品目で下落局面に入ると予測。中国のクラウド各社が注文を減らしたという（HDDの価格の資料は見つからなかった）。",
+        "11/27の終値は10/30の終値をまだ20.9%下回る。",
+        "11/27の記憶装置株の戻りについて、ロイターが伝えた市場関係者は「技術的なものに見える」とし、売りの背景にある疑問は解けていないとした。12/8〜9のFOMCでの利上げがほぼ織り込まれている。"
+      ],
+      "upcoming": [
+        "配当の基準日 2026-12-23、支払日 2027-01-07",
+        "米FOMC 2026-12-08〜09（利上げがほぼ織り込まれている）",
+        "次の決算（10〜12月期）は1月下旬との報道（日付は確認できなかった）"
+      ],
+      "sources": [
+        {
+          "title": "Seagate 2027年度第1四半期決算（SEC 8-K 添付資料）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001137789/000113778926000300/stxq12027pressreleasefinan.htm",
+          "date": "2026-10-28"
+        },
+        {
+          "title": "Seagate Draws Downgrade, Price Target Cuts Despite Strong Quarter（Stocktwits）",
+          "url": "https://stocktwits.com/news-articles/markets/equity/seagate-draws-downgrade-price-target-cuts-despite-strong-quarter-why-wall-street-is-turning-cautious-on-stx-stock/cZU9jQaR9GB",
+          "date": "2026-10-28"
+        },
+        {
+          "title": "Seagate price target lowered to $700 from $1,000 at Evercore ISI（The Fly／TipRanks）",
+          "url": "https://www.tipranks.com/news/the-fly/seagate-price-target-lowered-to-700-from-1000-at-evercore-isi-thefly-news",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "Seagate Sinks 16% as Lawmaker Urges a Pause on Advanced AI Development（TIKR）",
+          "url": "https://www.tikr.com/blog/seagate-sinks-16-as-lawmaker-urges-a-pause-on-advanced-ai-development",
+          "date": "2026-11-05"
+        },
+        {
+          "title": "Seagate Soars 10% in AI Rebound（TIKR）",
+          "url": "https://www.tikr.com/blog/seagate-soars-10-in-ai-rebound-as-morgan-stanley-sees-strong-fundamentals-and-weak-sentiment",
+          "date": "2026-11-09"
+        },
+        {
+          "title": "Seagate Soars 10% as CoreWeave's Breakout Quarter Eases AI Spending Fears（TIKR）",
+          "url": "https://www.tikr.com/blog/seagate-soars-10-as-coreweaves-breakout-quarter-eases-ai-spending-fears",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "Seagate: hyperscalers hot for HAMR（Blocks & Files）",
+          "url": "https://www.blocksandfiles.com/disk/2026/10/29/seagate-hyperscalers-hot-for-hamr/5306231",
+          "date": "2026-10-29"
+        },
+        {
+          "title": "Western Digital Stock Falls 12% in the Memory Chip Selloff（24/7 Wall St.／Yahoo Finance）",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stock-falls-12-175307043.html",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "11/27 の記憶装置株の値動き（The Company Chronicle）",
+          "url": "https://thecompanychronicle.com/story/sandisk-surges-16-percent-memory-stocks-micron-western-digital-seagate-still-down-november-27-2026",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "TrendForce：NAND 契約価格の見通し（2026-11-19 発表）",
+          "url": "https://www.trendforce.com/presscenter/news/20261119-13314.html",
+          "date": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "ticker": "7011.T",
+      "name": "三菱重工業",
+      "verdict": "neutral",
+      "summary": "通期見通しを引き上げ自社株買いも発表したが、来年度の防衛装備の発注が大きく減るとの報道と目標株価の引き下げ（11/9、11/25）があり、防衛費の規模がまだ決まっていないため、材料が混在している。5年間の防衛費は財務省案の50兆円台前半に対し、60兆円弱で調整との報道が11/28に出たが、決定ではない。",
+      "why_cheap": "防衛費を巡る報道と市場全体の売りが重なった。11/6の決算当日は見通しを引き上げたのに一時8.34%安（記事はAI投資ブームへの懸念とアジア株安が理由と説明）。11/13は首相が防衛費の大幅増に慎重との報道で急落。11/24夜に時事と日経が、防衛省が装備メーカーに8月の要求を大きく下回る予算枠を伝え、発注が最大8割減ると報じ、11/25に急落した（同日の日経平均は1,633.01円安）。終値は個人ブログによると11/25が2,628円、11/26が2,622円。",
+      "positives": [
+        "上期（4〜9月、11/6発表）の受注高は3兆6,125億円（前年同期比2,978億円増）、売上収益は2兆5,232億円（同4,095億円増）、事業利益は2,493億円（同777億円増）。",
+        "通期見通しを引き上げた。売上収益5.4兆円→6.0兆円、事業利益5,400億円→6,000億円、純利益3,800億円→4,400億円。ガスタービン、原子力、防衛が当初の想定を上回る見込みという。",
+        "最大3,000億円（発行済みの3.6%）の自社株買いを発表した。期間は2026-11-09〜2027-11-08。",
+        "11/27時点でアナリスト12人のうち11人が強気、1人がやや強気（アイフィス）。目標株価を下げた2件も判断は強気のまま。",
+        "11/27は日経平均が1,211.95円高（2.11%高）。この株も2,743円へ反発したと伝えられている（個人ブログ。+4.61%）。"
+      ],
+      "negatives": [
+        "目標株価の引き下げが2件。米系大手証券が4,900→3,900円（11/9）、同じく米系大手が5,600→4,500円（11/25）。平均は11/6時点5,508円→11/24時点5,445円（アイフィス、12人）。",
+        "来年度の防衛装備の発注見込みが「半減や5〜8割減」と報じられた（日経、11/24。株探・トレーダーズ・ウェブ経由で確認）。防衛省の公式な説明は記事にない。",
+        "5年間の防衛費は、防衛省の要求70〜80兆円に対し財務省は50兆円台を主張。共同通信は11/28に「60兆円弱で調整、米側は難色」と報じた（見出しのみ確認）。",
+        "米通商代表部が11/25に日本を含む14の国・地域への新関税案を出した。日本は最大15%（協議が不調なら20%の案）。発効日は未定。",
+        "日銀の追加利上げが意識されている。田村審議委員は11/26に「12月、あるいはそれ以降」の会合で検討すべきと発言した。",
+        "決算が市場予想と比べてどうだったかは確認できなかった。11/25〜27の終値は会社や取引所の資料では確認していない。"
+      ],
+      "upcoming": [
+        "安保関連3文書の改定と防衛費の決定 年内の予定（閣議決定の日付は確認できなかった）",
+        "日銀の金融政策決定会合 2026-12-18 まで",
         "米新関税案の意見募集締め切り 2027-01-05、公聴会 2027-01-25から",
-        "安保関連3文書の改定に伴う防衛費の決定（時期は今回確認できなかった）",
         "次の決算（10〜12月期）の発表日は確認できなかった"
       ],
       "sources": [
         {
-          "title": "2026年度（27年3月期）第2四半期決算概要（NEC 発表資料）",
-          "url": "https://group.nec/assets/global/ja/about/ir/library/pdf/261028/261028-01.pdf",
-          "date": "2026-10-28"
+          "title": "決算情報（三菱重工業）",
+          "url": "https://www.mhi.com/jp/finance/library/result/index.html",
+          "date": "2026-11-06"
         },
         {
-          "title": "NEC (6701) レーティング・目標株価の一覧（kabuka.jp.net）",
-          "url": "https://www.kabuka.jp.net/rating/6701.html",
-          "date": "2026-11-25"
+          "title": "三菱重工株が約18カ月ぶり安値近辺に下落、業績見通し引き上げも（Investing.com）",
+          "url": "https://jp.investing.com/news/earnings/article-1745947",
+          "date": "2026-11-06"
         },
         {
-          "title": "ＮＥＣ (6701) アナリストの予想株価（みんかぶ）",
-          "url": "https://minkabu.jp/stock/6701/analyst_consensus",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "NTT、NEC株4.9％を全売却へ 約1890億円の売却益見込む、IOWN提携は継続（マイナビニュース TECH+）",
-          "url": "https://news.mynavi.jp/techplus/article/20261110-5293029/",
+          "title": "三菱重工業 レーティング情報 11/9（アイフィス株予報／Yahoo!ファイナンス）",
+          "url": "https://finance.yahoo.co.jp/news/detail/9eed8b92cddaeafd8ffd43906c858d4bfc157e5f",
           "date": "2026-11-10"
         },
         {
-          "title": "防衛費5年間で50兆円台前半の案 安保3文書改定の政府内調整（NHK）",
+          "title": "三菱重工業 レーティング情報 11/25（アイフィス株予報／Yahoo!ファイナンス）",
+          "url": "https://finance.yahoo.co.jp/news/detail/586e605bfbfb8a527e6fac707226de88f6bc7e38",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "装備発注、最大８割減（時事通信／nippon.com）",
+          "url": "https://www.nippon.com/ja/articles/-/57943",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "三菱重など防衛関連が急落（株探）",
+          "url": "https://s.kabutan.jp/news/n202611250830/",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "防衛費5年間で50兆円台前半の案（NHK）",
           "url": "https://news.web.nhk/newsweb/na/nd-20261117de77432",
           "date": "2026-11-18"
         },
         {
-          "title": "日経平均は反発、AI・半導体関連株に買い戻しも伸び悩む（フィスコ／財経新聞）",
-          "url": "https://www.zaikei.co.jp/article/20261126/879298.html",
+          "title": "防衛費5年「60兆円弱」で調整 安保3文書、米側は難色（共同通信／livedoor ニュース）",
+          "url": "https://news.livedoor.com/topics/detail/32926164/",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "米国の新関税案（OANDA 証券）",
+          "url": "https://www.oanda.jp/lab-education/market_news/20261126_us_tariff_plan/",
           "date": "2026-11-26"
         },
         {
-          "title": "【↑】日経平均 大引け｜反発、半導体関連株に買い戻しが優勢 (11月26日)（株探）",
-          "url": "https://s.kabutan.jp/news/n202611260984/",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "Nasdaq sinks about 4% as AI rout, fresh Trump tariffs spook Wall St（Reuters／The Korea Times）",
-          "url": "https://www.koreatimes.co.kr/world/20261126/nasdaq-sinks-about-4-as-ai-rout-fresh-trump-tariffs-spook-wall-st",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "日本製品に最大15％の関税を提案、米トランプ政権が半導体など14カ国・地域の産業支援を問題視（マイナビニュース TECH+）",
-          "url": "https://news.mynavi.jp/techplus/article/20261126-5411509/",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "エヌビディア、東南アジア4カ国へのサーバー出荷停止を通知 米輸出規制への対応か（中国経済新聞）",
-          "url": "https://chinanews.jp/archives/38439",
-          "date": "2026-11-26"
-        }
-      ]
-    },
-    {
-      "ticker": "6762.T",
-      "name": "ＴＤＫ",
-      "verdict": "neutral",
-      "summary": "10/30の決算と通期見通しの引き上げは良い内容だが、11月の目標株価の変更は直近2件が続けて引き下げで、AI関連株の売りの原因も収まっておらず、11/25〜26に米国の新関税案とエヌビディアの出荷停止報道が加わったため、材料が混在している。11/26は買い戻しでＴＤＫも上げたが、日経平均は一時1,240円高から487円高まで上げ幅を縮めた。",
-      "why_cheap": "会社固有の要因と業界全体の売りが重なっている。会社側では、10/30に通期見通しと配当を引き上げた一方、スマートフォン生産の前提を前期比15%減に下げ、設備投資の増額でフリーキャッシュフロー見通しが赤字に変わり、決算後に株価は7.2%下げたと報じられた。業界側では、11月は米中間選挙後のAI規制への懸念やエヌビディアを巡る不安でAI・半導体株がまとめて売られた。安値を付けた日（13営業日前）そのものを説明する記事は今回見つからなかった。",
-      "positives": [
-        "上期（4〜9月、10/30発表）は売上高1兆5,606億円（前年同期比31.9%増）、営業利益2,082億円（41.0%増）、純利益1,764億円（58.4%増）。7〜9月期は売上高8,196億円（26.6%増）、営業利益1,218億円（33.6%増）。",
-        "通期見通しを引き上げた。売上高2兆5,800億円→3兆500億円、営業利益2,950億円→3,650億円、純利益2,250億円→2,800億円、1株利益118.54円→147.50円。年間配当も40円→50円。為替の前提は1ドル150円→157円。",
-        "AIデータセンター向けが伸びている。上期の磁気応用製品（HDD用ヘッドなど）は売上高52.8%増・営業利益178.1%増、受動部品は営業利益167.9%増。会社はAI向け売上高を前期比1.7倍超と見込む。",
-        "決算の後に目標株価の引き上げが2件あった。ゴールドマン・サックス4,900→5,000円（11/2）、マッコーリー4,800→5,200円（11/4）。11月に引き下げた2社も買い側の判断は変えていない。",
-        "11/26は前日に急落したAI・半導体株が買い戻され、電子部品株も買われた。ＴＤＫは前場に89円高の2,231円を付け、日経平均の上昇に寄与した上位5銘柄に入った（財経新聞、株探）。"
-      ],
-      "negatives": [
-        "目標株価の変更は直近2件が続けて引き下げ。バンク・オブ・アメリカ4,100→3,700円（11/12）、シティグループ4,500→3,500円（11/19）。10月もモルガン・スタンレー4,900→4,000円（10/6）、UBS4,950→4,360円（10/28）と下げた。11/19より後の変更は見つからなかった。",
-        "会社は10〜12月期の売上高を前の四半期より2〜5%減（下期の想定為替）と見込む。センサ応用製品は7〜10%減、エナジー応用製品（電池）は4〜7%減。今期のスマートフォン生産台数の前提は前期比15%減。",
-        "通期のフリーキャッシュフロー見通しは600億円の黒字→500億円の赤字。設備投資は約4,000億円で、主にAIデータセンター向けHDD部品の増産に充てる。AI向けの需要が鈍ると影響を受けやすい。",
-        "AI関連株の売りの原因は残っている。11/25の米国ではナスダックが一時4%超下げ、エヌビディアは4.7%安、半導体株指数は1.3%安。11/26の東京も午後に上げ幅を縮めた半導体株が多かった。",
-        "11/26の取引時間中に、エヌビディアが東南アジア4か国（マレーシア、シンガポール、タイ、インドネシア）向けのサーバー出荷を止めるよう製造委託先に伝えたと報じられた。一時的な措置かどうかは分かっていない。",
-        "米通商代表部が11/25に日本を含む14か国・地域への新関税案を出した（日本製品は一部を除き最大15%、発動や最終税率は未定）。米国では12月と2027年初めの利上げが見込まれている。"
-      ],
-      "upcoming": [
-        "米FOMC 2026年12月（利上げが見込まれている。日付は今回確認できなかった）",
-        "米新関税案の意見募集締め切り 2027-01-05、公聴会 2027-01-25から",
-        "次の決算（10〜12月期）の発表日は確認できなかった"
-      ],
-      "sources": [
-        {
-          "title": "2027年3月期 中間期決算説明会資料（TDK 発表）",
-          "url": "https://www.tdk.com/system/files/20272q_1i3qdleu_ja.pdf",
-          "date": "2026-10-30"
-        },
-        {
-          "title": "Earnings call transcript: TDK posts record H1 2026 results but stock falls 7.2%（Investing.com）",
-          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-tdk-posts-record-h1-2026-results-but-stock-falls-72-93CH-4989694",
-          "date": "2026-11-01"
-        },
-        {
-          "title": "TDK (6762) レーティング・目標株価の一覧（kabuka.jp.net）",
-          "url": "https://www.kabuka.jp.net/rating/6762.html",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "日経平均は大幅反発、アドバンテストが1銘柄で約326円分押し上げ（フィスコ／財経新聞）",
-          "url": "https://www.zaikei.co.jp/article/20261126/879261.html",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "日経平均は反発、AI・半導体関連株に買い戻しも伸び悩む（フィスコ／財経新聞）",
-          "url": "https://www.zaikei.co.jp/article/20261126/879298.html",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "【↑】日経平均 大引け｜反発、半導体関連株に買い戻しが優勢 (11月26日)（株探）",
-          "url": "https://s.kabutan.jp/news/n202611260984/",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "Nasdaq sinks about 4% as AI rout, fresh Trump tariffs spook Wall St（Reuters／The Korea Times）",
-          "url": "https://www.koreatimes.co.kr/world/20261126/nasdaq-sinks-about-4-as-ai-rout-fresh-trump-tariffs-spook-wall-st",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "日本製品に最大15％の関税を提案、米トランプ政権が半導体など14カ国・地域の産業支援を問題視（マイナビニュース TECH+）",
-          "url": "https://news.mynavi.jp/techplus/article/20261126-5411509/",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "エヌビディア、東南アジア4カ国へのサーバー出荷停止を通知 米輸出規制への対応か（中国経済新聞）",
-          "url": "https://chinanews.jp/archives/38439",
-          "date": "2026-11-26"
-        }
-      ]
-    },
-    {
-      "ticker": "ALB",
-      "name": "Albemarle Corporation",
-      "verdict": "headwind",
-      "summary": "利益の大半を左右するリチウム価格が2026年の安値圏でさらに下げており（11/25 に中国の炭酸リチウム先物が清算値で8.08%安、SMM の電池級スポット平均は1トン85,900元）、会社自身も10〜12月期のリチウム部門の減収減益を予告、目標株価の引き下げも続いているため逆風と判断した。7〜9月期決算（11/4）は売上18.8%増・調整後1株利益2.58ドルで市場予想を上回り、財務も堅いが、同業SQMやリチウム関連ETFも12か月安値圏で、業界全体の売りが収まったと言える資料は見つからなかった。",
-      "why_cheap": "会社固有の悪材料より、リチウム価格の下落と業界・市場全体の売りが重なった。株価は4/16の高値215.62ドルから6割超下げ、11/20 に79.70ドルで12か月安値（7営業日続落）。11/17 には同業SQMが10〜12月期の価格が7〜9月期より大幅に低くなり得ると警告。11/19・11/20 は米国株全体の急落（S&P500 が2.02%安、3.70%安）と重なった。決算自体は予想を上回り、発表日の株価は上げていた。",
-      "positives": [
-        "7〜9月期（11/4発表）: 売上15.53億ドルで前年同期比18.8%増、調整後EBITDA 6.46億ドルで186.1%増、調整後1株利益2.58ドル（前年同期は0.19ドルの赤字）。市場予想は売上14.9億ドル・1株利益2.56ドルで、どちらも上回った。",
-        "特殊化学品（Specialties）部門の通期調整後EBITDA見通しを2.75〜3.25億ドルから3.5〜3.75億ドルへ引き上げ。設備投資は約5億ドルから3〜3.5億ドルへ減らした。",
-        "財務: 9月末の手元資金18億ドル、有利子負債19億ドル、純有利子負債は調整後EBITDAの約0.3倍。1〜9月のフリーキャッシュフローは12億ドル。",
-        "11/25 の株価は81.50ドルで1.08%高、SQMも2.05%高。ただし記事は安値圏での買い戻しで、好材料によるものではないとしている。",
-        "SMM（11/26）によると中国の炭酸リチウム在庫は全体では減少が続き、急落後に下流の材料メーカーの買いが増えた（数字の記載はなし）。",
-        "11/13 時点の投資判断は23人中「強い買い」12・「買い」2・「中立」9で、売り推奨はなし。"
-      ],
-      "negatives": [
-        "会社は10〜12月期のリチウム部門（Energy Storage）の売上・調整後EBITDAが前の四半期より減ると予告。市況安に加え、高コストの原料在庫を使うため利益率も下がるとしている。",
-        "調整後EBITDAは4〜6月期の8.58億ドルから7〜9月期は6.46億ドルへ減少。リチウム部門の販売量は56千トンで前年同期比18.8%減。通期の販売量見通し225〜235千トンは据え置きで、市場予想を下回ると報じられた。",
-        "11/25 に中国の炭酸リチウム先物（広州、2027年1月限）が清算値で8.08%安。SMM の電池級スポット平均は前日比4,400元安の85,900元、Fastmarkets の評価も83,500〜86,500元へ下落。7〜9月期の実現価格は1kgあたり20.02ドルだった。",
-        "EU が 11/24 に中国製ハイブリッド車の輸入枠（12/1 から）を公表し、電池需要への懸念が強まった。CATL の香港株は 11/25 に12.23%安。SMM によると中国の炭酸リチウム生産は今週も増加。",
-        "目標株価の引き下げが続く: UBS 150→137ドル、Truist 185→170ドル（決算後）、バンク・オブ・アメリカは 11/12 に120ドルへ（判断は買い据え置き）。平均は 11/13 時点で146.78ドル。",
-        "業界・市場全体の売りが続く: リチウム関連ETF（LIT）は 11/25 も1.55%安で60営業日で29.2%安、SQMは同40.6%安。S&P500 は直近10営業日のうち9日下落、12月の利上げ確率は94%と報じられた。"
-      ],
-      "upcoming": [
-        "次の決算（10〜12月期）の発表日は会社の資料で確認できなかった。",
-        "SQM の10〜12月期の販売価格の開示（日付は確認できず）。同社は 11/17 に大幅な下落の可能性を警告済み。",
-        "2026-12-01: EU の中国製ハイブリッド車の輸入枠が開始。",
-        "12月の米FRB会合（利上げ観測。日付は資料で確認できず）。11/27 の米国市場は半日取引。"
-      ],
-      "sources": [
-        {
-          "title": "Albemarle Reports Third Quarter 2026 Results（SEC 8-K 添付 Ex.99.1）",
-          "url": "https://www.sec.gov/Archives/edgar/data/0000915913/000091591326000128/a3q26earningsreleaseex991.htm",
-          "date": "2026-11-04"
-        },
-        {
-          "title": "Albemarle Beats a Lowered Bar as Specialties and Cash Shine but Lithium Earnings Are Already Rolling Over（Earnings Whispers / Finviz）",
-          "url": "https://finviz.com/news/417231/albemarle-beats-a-lowered-bar-as-specialties-and-cash-shine-but-lithium-earnings-are-already-rolling-over",
-          "date": "2026-11-05"
-        },
-        {
-          "title": "Albemarle (NYSE:ALB) Stock Price Target Lowered at UBS Group（MarketBeat）",
-          "url": "https://www.marketbeat.com/instant-alerts/analyst-albemarle-nyse-alb-stock-price-target-lowered-at-ubs-group-2026-11-09/",
-          "date": "2026-11-09"
-        },
-        {
-          "title": "Are Wall Street Analysts Predicting Albemarle Stock Will Climb or Sink?（Barchart / Yahoo Finance）",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-predicting-albemarle-114034218.html",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "[SMM] 11/26 Weekly Lithium Carbonate Production and Inventory Review（SMM）",
-          "url": "https://news.metal.com/newscontent/7JASHUOCWIMQAPU5M5OXK3YLOBYBPN6KJQPR4RI-1126-smm-weekly-lithium-carbonate-production-and-inventory-review",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "Lithium Miners Fund Falls 4.33% to a 12-Month Low（The Rio Times）",
-          "url": "https://www.riotimesonline.com/lithium-markets-latam-friday-november-20-2026/",
-          "date": "2026-11-20"
-        },
-        {
-          "title": "Lithium Fund Falls 1.55% as Miners Bounce（The Rio Times）",
-          "url": "https://www.riotimesonline.com/lithium-markets-latam-wednesday-november-25-2026/",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "[SMM Lithium Carbonate Daily Review] On November 25, spot lithium carbonate fell sharply（Shanghai Metals Market）",
-          "url": "https://news.metal.com/newscontent/O7SVS3Y5JNCYFWJT6R7OD7XG5EPYOBZXGTSYXRI-smm-lithium-carbonate-daily-review-on-november-25-spot-lithium-carbonate-fell-sharply-while-futures-opened-lower-moved-lower-and-closed-down-with-reduced-open-interest",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "Market Review: November 25, 2026（Investrade）",
-          "url": "https://investrade.com/market-review-november-25-2026/",
-          "date": "2026-11-25"
-        }
-      ]
-    },
-    {
-      "ticker": "BKR",
-      "name": "Baker Hughes",
-      "verdict": "neutral",
-      "summary": "受注は好調だが、目標株価の引き下げが11/25のバンク・オブ・アメリカ（73→63ドル）まで続いており、原油と米国株の売りの原因も消えていないため、材料が混在している。10/27発表の7〜9月期は受注が前年同期比31%増、調整後1株利益は2%増だった。純利益の33%減は主にチャート・インダストリーズ買収（7/16完了）に伴う償却・利払い・関連費用による。原油は11/24から3日続けて上げたが、きっかけは中東の攻撃の主張である。",
-      "why_cheap": "11/20の安値について、会社固有の悪材料は今回の調査でも見つからなかった。10月以降は目標株価の引き下げが続き、原油安と米国株全体の売り（AI関連株の下げ、関税案、利上げ観測）が重なった時期にあたる。ただし11/20当日の値動きの理由を書いた資料は今回は開けず、時期の一致からの見立てにとどまる。",
-      "positives": [
-        "7〜9月期の受注は107.64億ドル（前年同期比31%増）、売上高は80.25億ドル（14%増）、調整後EBITDAは14.15億ドル（14%増）、調整後1株利益は0.70ドル（前年0.68ドル）。",
-        "受注残は464億ドルで、うち産業・エネルギー技術部門は過去最高の394億ドル。同部門の2026〜28年の受注見通しを「500億ドル超」に引き上げた。フリーキャッシュフローは7.69億ドル（10%増）。",
-        "米国の大手テクノロジー企業から1.1GWの発電設備を受注し、AIデータセンター向けに約500MWの受注もあった。",
-        "バンク・オブ・アメリカの目標株価引き下げ（11/25）は金利などの前提の変更によるもので、2027・28年の業績予想は据え置き、強気の判断も維持した。",
-        "原油は3日続けて上げた。北海ブレントは11/25に94.61ドル（3.51%高）、11/26に96.57ドル（1.96ドル高）。フーシ派によるサウジの製油所への攻撃の主張と、ホルムズ海峡近くでのタンカーの機雷被害の主張がきっかけ。"
-      ],
-      "negatives": [
-        "純利益は4.11億ドル（前年6.09億ドル、33%減）。買収した無形資産の償却1.65億ドル（前年0.10億）、支払利息1.77億ドル（同0.56億）、取引関連費用1.58億ドル。長期債務は2025年末の53.98億→174.76億ドル。",
-        "売上の伸びは主にチャートの買収による（チャート分8.88億ドル）。油田サービス部門は売上1%増、受注1%減、EBITDA2%減で、中東・アジアの売上は前年を下回った。",
-        "目標株価の引き下げが続く。シティ75→72ドル（10/19）、バンク・オブ・アメリカ74→73ドル（10/2）→63ドル（11/25）。モルガン・スタンレーの68ドルへの引き下げ（10/29）は見出しのみ確認。引き上げは見つからなかった。",
-        "原油高のきっかけは中東の攻撃の主張で、供給過剰の見方は消えていない。10月は小幅な供給過剰になりそうだとの分析があり、米国の原油在庫は3週続けて増えた（11/20の週に110万バレル増）。11/29のOPECプラスは2027年の方針を決める（1〜3月は据え置きとの関係者情報は未確認）。",
-        "米国株の売りの原因は残っている。11/25はナスダックが一時4%超下げ、ナスダック100は一時、最高値から約20%安の水準まで下げた。14の貿易相手への関税案と、12月・来年初めの利上げ観測が重しになった。11/26は休場。"
-      ],
-      "upcoming": [
-        "OPECプラス閣僚会合 2026-11-29（2027年の生産方針）",
-        "10〜12月期決算の発表日は確認できなかった"
-      ],
-      "sources": [
-        {
-          "title": "Baker Hughes Announces Third-Quarter 2026 Results（8-K 添付資料）",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000170160526000033/earningsreleaseex991093020.htm",
-          "date": "2026-10-27"
-        },
-        {
-          "title": "Baker Hughes stock: BofA cuts price target to $63 from $73（ad-hoc-news）",
-          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/baker-hughes-stock-bofa-cuts-price-target-to-63-from-73/70557902",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "Baker Hughes Company (BKR) Stock Forecast & Price Targets（Stock Analysis）",
-          "url": "https://stockanalysis.com/stocks/bkr/forecast/",
+          "title": "日経平均大引け 11/27（財経新聞）",
+          "url": "https://www.zaikei.co.jp/article/20261127/879481.html",
           "date": "2026-11-27"
-        },
-        {
-          "title": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns（Reuters／Investing.com）",
-          "url": "https://au.investing.com/news/commodities-news/oil-rises-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-4797270",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "Futures & Options — Market Report: Brent Settles Higher on Gulf Supply Claims as U.S. Markets Sit Closed for Thanksgiving (Nov 26, 2026)（The Library）",
-          "url": "https://thelibraryestate.com/futures-options-market-report-brent-settles-higher-on-gulf-supply-claims-as-u-s-markets-sit-closed-for-thanksgiving-nov-26-2026/",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "Nasdaq, S&P 500 ease, but off lows of the day as investors seek bargains（Reuters／The Korea Times）",
-          "url": "https://www.koreatimes.co.kr/world/20261126/nasdaq-sp-500-ease-but-off-lows-of-the-day-as-investors-seek-bargains",
-          "date": "2026-11-26"
         }
       ]
     },
     {
-      "ticker": "UBER",
-      "name": "Uber",
-      "verdict": "neutral",
-      "summary": "7〜9月期は取扱高が前年同期比20%増、営業利益が30%増と本業は伸びているが、決算後に目標株価の引き下げが相次ぎ、10〜12月期の1株利益見通しが予想を下回ったと報じられ、米国株の売りの原因（AI関連株、関税案、利上げ観測）も11/25時点で収まっていないため、材料が混在している。純利益の92%減は、前年に税金関連の利益49億ドルと投資の評価益15億ドルを計上した反動が主因で、今期は投資の評価損4.76億ドルもあった。11/24以降に新たな目標株価の引き下げは見つからなかった。",
-      "why_cheap": "会社固有の懸念と市場全体の売りが重なっている。会社側は、ウェイモが2028年1月からオースティンとアトランタで自社アプリの配車を始めること、配車の売上が2%減ったこと、10〜12月期の1株利益見通しが予想を下回ったと報じられたこと、148億ドルのデリバリー・ヒーロー買収を手元資金と新たな借入で賄うこと。市場側は11月のAI関連株の急落で、ナスダック総合は月初から7.3%安。11/20の安値そのものの理由を書いた資料は今回開けず、確認できなかった。ザックスによると直近1か月の下落率は4.8%で、S&P500（10.2%）や同業種（21.6%）より小さい。",
-      "positives": [
-        "7〜9月期の取扱高は598.19億ドル（前年同期比20%増）。配車295.12億ドル（18%増）、デリバリー285.39億ドル（22%増）。利用回数は40.61億回（16%増）、月間利用者は2.15億人（14%増）。",
-        "営業利益は14.47億ドル（30%増）、調整後EBITDAは29.63億ドル（31%増）、フリーキャッシュフローは25.35億ドル（14%増）。調整後1株利益は0.88ドル（35%増）。",
-        "売上高は147.66億ドル（10%増）で、ザックス集計の予想147.4億ドルをわずかに上回った。会社は事業モデルの変更が伸び率を8ポイント押し下げたとしている。",
-        "10〜12月期の会社見通しは取扱高632.5億〜652.5億ドル（為替の影響を除き18〜22%増）、調整後EBITDA 31.3億〜32.3億ドル、調整後1株利益0.95〜0.99ドル（34〜39%増）。",
-        "11/24、ウーバー・ニューロ・ルーシッドがサンフランシスコ湾岸の4市で、安全要員を乗せない自動運転の公道試験を始めた。商用開始は2027年1〜3月期の見込み。前週にはラスベガスでズークスの配車も始めた。",
-        "目標株価を下げたバーンスタイン（買い推奨を維持）のほか、ゴールドマン・サックスは買い推奨と110ドルを維持した。バーンスタインは11/25にも買い推奨と90ドルを確認したと報じられた（フィネクサス）。"
-      ],
-      "negatives": [
-        "決算翌日の11/5に目標株価の引き下げが相次いだ。バーンスタイン95→90ドル、ローゼンブラット100→95ドル、キーバンク105→95ドル、バークレイズ106→100ドル。ニーダムも100ドルに下げた。",
-        "10〜12月期の調整後1株利益の見通し（0.95〜0.99ドル）は予想を下回ると報じられた（TIKR、フィネクサス）。ザックスによると翌年度の1株利益予想は直近1か月で4.8%下がった。",
-        "配車の売上高は75.20億ドルで2%減（取扱高は18%増）。証券各社は配車の担い手不足（ブラジル、インドなど）を引き下げの理由に挙げた。",
-        "純利益は5.12億ドル（前年66.26億ドル、92%減）。法務・規制関連の引当4.84億ドル、リストラ関連費用1.86億ドルも計上した。",
-        "ウェイモ（約4,000台、十数都市圏）は2028年1月からオースティンとアトランタで自社アプリの配車を始めると確認している。テスラもダラスに無人タクシーを広げた。",
-        "米国株の売りの原因は残っている。11/25はナスダック総合が一時4%超下げ、終値は0.62%安。米国は14の貿易相手への関税案を示し、市場は12月と2027年初めの利上げを見込む。一般消費財の業種も約1%下げた。"
-      ],
-      "upcoming": [
-        "米国株は11/26休場、11/27は短縮取引",
-        "米FRBの12月会合（市場は利上げを見込む。日付は今回の資料では確認できなかった）",
-        "無人車両の自社サービス商用開始（湾岸地域）2027年1〜3月期の見込み",
-        "10〜12月期決算は2027年2月の見込み（日付は確認できなかった）",
-        "デリバリー・ヒーロー買収の完了は2027年後半の見込み（競争当局などの承認が条件）"
-      ],
-      "sources": [
-        {
-          "title": "Uber Announces Results for Third Quarter 2026（SEC 8-K 添付資料）",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000039/uberq326earningspressrelea.htm",
-          "date": "2026-11-04"
-        },
-        {
-          "title": "Bernstein cuts Uber stock price target to $90 on mixed Q3 results（Investing.com）",
-          "url": "https://www.investing.com/news/analyst-ratings/bernstein-cuts-uber-stock-price-target-to-90-on-mixed-q3-results-93CH-5004813",
-          "date": "2026-11-05"
-        },
-        {
-          "title": "Could Uber Actually Climb 61%? Or Is Goldman Sachs Totally Wrong?（TIKR）",
-          "url": "https://www.tikr.com/blog/could-uber-actually-climb-61-or-is-goldman-sachs-totally-wrong",
-          "date": "2026-11-05"
-        },
-        {
-          "title": "Is Trending Stock Uber Technologies, Inc. (UBER) a Buy Now?（Zacks／Yahoo Finance）",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-uber-technologies-inc-130006778.html",
-          "date": "2026-11-23"
-        },
-        {
-          "title": "Uber's Robotaxis Are Going Fully Driverless in the Bay Area（Gizmodo）",
-          "url": "https://gizmodo.com/ubers-robotaxis-are-going-fully-driverless-in-the-bay-area-2000844618",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "Lucid Rises 4% as Driverless Robotaxi Testing With Nuro and Uber Begins; Tesla Falls 2%（24/7 Wall St.）",
-          "url": "https://247wallst.com/investing/2026/11/24/lucid-rises-4-as-driverless-robotaxi-testing-with-nuro-and-uber-begins-tesla-falls-2-amid-spacex-merger-talks-rivian-edges-higher/",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "Uber Defies Market Rout on Record Holiday Travel Demand and Bullish Analyst Support（Finexus）",
-          "url": "https://api.finexus.net/api/news/earnings/129605/html",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "Uber to acquire Delivery Hero（SEC 8-K 添付資料）",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001543151/000155278126000382/e26302_ex99-1.htm",
-          "date": "2026-07-16"
-        },
-        {
-          "title": "Nasdaq, S&P 500 end down, but well off lows as investors buy bargains（Reuters／Investing.com）",
-          "url": "https://www.investing.com/news/economy-news/nasdaq-futures-slide-over-2-on-fresh-us-tariff-concerns-inflation-data-in-focus-5050138",
-          "date": "2026-11-25"
-        }
-      ]
-    },
-    {
-      "ticker": "CMI",
-      "name": "Cummins",
+      "ticker": "CIEN",
+      "name": "Ciena",
       "verdict": "headwind",
-      "summary": "11/5の決算で2026年通期の売上高の伸び率見通しを10〜13%→約10%に下げ、その後に目標株価の引き下げが相次ぎ、11/25時点でも15人のアナリストが利益予想を下げていると報じられたことが決め手。市場全体でもAI関連の売りが11/24〜25に強まり、新しい関税案と12月の利上げ観測が加わった。7〜9月期の利益は大きく伸びたが、前年の一時費用の反動と税金面の一時的な利益を含む。",
-      "why_cheap": "会社固有の要因と市場全体の売りが重なっている。会社側は、11/5の決算で売上高（94.4億ドル）が予想（98.5億ドル前後）に届かず、ピックアップトラック向けの弱さで通期の売上見通しを下げ、目標株価の引き下げが続いた。市場側は、借入に頼るAIデータセンター投資への疑いからAI関連株が売られ、11/25にはナスダック100が一時、最高値から20%安に近づいた。11/20に安値を付けた日の固有の材料は確認できなかった。11/25朝には取引中に400.51ドルの52週安値を付けたと報じられた。",
+      "summary": "11/16〜24に目標株価の大幅な引き下げが3件続いたため、向かい風とした（確認できた範囲で投資判断は維持）。直近の決算と会社見通しは良く、会社固有の悪材料は見つからなかったが、引き下げの理由とされたAIインフラ株の調整は収まっていない。8〜10月期決算の発表が12/10に控えている。",
+      "why_cheap": "会社固有の悪材料は見つからず、業界全体の売りが主因。10/12はブロードコムCEOが「AIの最大の制約は資金」と述べたことで約10%安。11/3の中間選挙後、11/5に13〜15%下げた（資料により幅が異なる）。11/16は6.9%安、11/20の時点でも24時間で10.31%安と伝えられた。11/25の終値は242.79ドル。",
       "positives": [
-        "7〜9月期の売上高は94億ドル（前年同期比13%増）。EBITDAは18億ドルで売上高比18.9%（前年14.3%）と過去最高。1株利益は8.25ドル（前年3.86ドル）。",
-        "発電機などの電力システム部門は売上23億ドル（15%増）、EBITDA比率25.4%（前年22.9%）。会社はデータセンター向けの発電設備の需要を「非常に強い」とし、大型発電機の受注は2028年後半分まで入っていると説明した。",
-        "エンジン部門は売上20%増、部品部門は23%増。会社は10〜12月期の売上高が7〜9月期を上回り過去最高になるとの見通しを示した。供給元の問題で遅れた約2億ドル分の出荷は10〜12月期にずれ込むと説明。",
-        "通期のEBITDA比率の見通しは約18.2%で、従来の範囲（18〜18.5%）の中。関税の影響は7〜9月期には「重要でない」と会社は説明した。",
-        "決算後に目標株価を下げたシティ、トゥルイスト、バークレイズ、エバコア、フリーダム、UBSは強気の投資判断を変えていない。投資判断の引き下げは見つからなかった。",
-        "11/25は株価指数が朝の急落から戻し、S&P500の資本財セクターは0.83%高で終えた。"
+        "5〜7月期（9/3発表）の売上高は16.7億ドル（前年同期12.2億ドル、37%増）。調整後EPSは2.11ドル（同0.67ドル）で、市場予想1.72ドルを上回った。",
+        "8〜10月期の会社見通しは売上高17.5億ドル±0.5億ドル（発表時の市場予想は17億ドル）。通期の売上高見通しを64.2億ドル±0.5億ドルに引き上げた。",
+        "受注残は85億ドルで、1四半期で8億ドル増えた。10月末には100億ドルを超える見込みとされる（未公表）。",
+        "11/17時点でアナリスト20人のうち14人が最も強い買い判断、2人が買い、4人が中立（バーチャート）。",
+        "11/27までの週は、ドイツ市場（ユーロ建て）の終値で8.99%上げた。"
       ],
       "negatives": [
-        "2026年通期の売上高の伸び率見通しを10〜13%→約10%に引き下げた。ピックアップ向けエンジンの出荷は7〜9月期に16%減で、通期の想定も12.5万〜14万台→11.8万〜12.2万台に下げた。中型トラック市場の想定も下げた。",
-        "売上高は予想に届かなかった。利益の伸びには、前年の一時費用2.4億ドル（1株1.73ドル）の反動と、今期の税金面の一時的な利益7,500万ドル（1株0.54ドル）が含まれる。",
-        "目標株価の引き下げが続いた。11/6ごろJPモルガン600→465ドル（中立）、ベアード700→535ドル（中立）、シティ630→525ドル、その後バークレイズ675→600ドル、エバコア782→617ドル。UBSは9/30に835→741ドル、その後675ドルへ下げた（日付は確認できなかった）。11/25の記事は、15人が利益予想を下げたと伝えた。",
-        "米国の大型トラックの10月の受注は15,600台（前月比24%減、前年同月比36%減、FTR調べ）。2027年の排ガス規制が確定しておらず発注が先送りされている。会社は最終規則を12月ごろと見込み、2027年のトラック生産は横ばいと想定。",
-        "AI関連の売りは11/24〜25に強まった。エヌビディアは11/24に5.9%安、11/25も約4%安で、S&Pが格付けを引き下げ方向で見直すと発表。AI関連企業の信用リスクを示す指標が過去最高になり、恐怖指数は28.29に上がった。",
-        "11/25に米通商代表部が中国・EU・日本など14の国と地域への関税案を公表（中国は最大20%の上乗せ。意見募集は2027/1/5まで）。10月の物価指標は年3.8%上昇で、12月の利上げ確率は97%とされた。"
+        "目標株価の引き下げが続く。TDコーウェン400→375ドル（11/16）、エバコア550→375ドル（11/24、判断は維持）、BNPパリバ640→375ドル（11/24）。",
+        "目標株価の平均は11/17時点の513.59ドル（20人）から、11/26の記事では489.74ドル（21人）に下がっている。",
+        "エバコアは引き下げの理由を「AIインフラ株の急な調整」とした。",
+        "2027年度の売上について、経営陣が示した下限は83〜84億ドルで、市場予想の84.5億ドルをやや下回る（11/26の記事による）。",
+        "11/26にFTが、エヌビディアが東南アジア4か国向けのサーバー出荷を止めるよう製造委託先に伝えたと報じた。一時的かどうかは不明。米国は11/25に14の国・地域への新関税案も出した（発効日は未定）。",
+        "11/27の米国株はS&P500が1.6%高、週間で5.6%高と反発したが、ロイターは11月の下げを取り戻していないと伝え、戻りは値ごろ感の買いと買い戻しによると説明。12/8〜9のFOMCでの利上げがほぼ織り込まれている。"
       ],
       "upcoming": [
-        "米FOMC 2026-12-09（利上げの有無）",
-        "米環境保護庁の2027年排ガス規制の最終規則（会社は12月ごろと見込む）",
-        "10〜12月期決算と2027年の見通しは2027年2月（日付は確認できなかった）",
-        "関税案の意見募集の締め切り 2027-01-05、公聴会 2027-01-25〜"
+        "8〜10月期と通期の決算発表 2026-12-10（米国の取引開始前。会社発表）",
+        "米FOMC 2026-12-08〜09（利上げがほぼ織り込まれている）",
+        "米消費者物価（11月分）2026-12-10"
       ],
       "sources": [
         {
-          "title": "Cummins Reports Strong Third Quarter 2026 Results（会社発表／Investing News Network 掲載）",
-          "url": "https://investingnews.com/cummins-reports-strong-third-quarter-2026-results/",
-          "date": "2026-11-05"
+          "title": "Ciena 2026年度第3四半期決算（SEC 8-K 添付資料）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026060245/ex9912026q3earningspressre.htm",
+          "date": "2026-09-03"
         },
         {
-          "title": "Cummins (CMI) Q3 2026 Earnings Call Transcript（Motley Fool）",
-          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/cummins-cmi-q3-2026-earnings-call-transcript/",
-          "date": "2026-11-05"
-        },
-        {
-          "title": "Cummins stock hits 52-week low at $400.51（Investing.com）",
-          "url": "https://www.investing.com/news/company-news/cummins-stock-hits-52week-low-at-40051-93CH-5051007",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "Cummins (CMI) Stock Price, Chart & News（StockAnalysis）",
-          "url": "https://stockanalysis.com/stocks/cmi/",
-          "date": "2026-11-14"
-        },
-        {
-          "title": "Cummins faces a 2027-2028 engine shift, UBS warns（Finimize）",
-          "url": "https://finimize.com/content/cummins-faces-a-2027-2028-engine-shift-ubs-warns",
-          "date": "2026-09-30"
-        },
-        {
-          "title": "FTR says N.A. Class 8 orders drop 36% y/y in October（Trucks, Parts, Service）",
-          "url": "https://www.truckpartsandservice.com/trucks-trailers/class-7-8/article/16424169/ftr-says-na-class-8-orders-drop-36-yy-in-october",
-          "date": "2026-11-03"
-        },
-        {
-          "title": "Stocks Finish Mostly Lower Ahead of U.S. Thanksgiving（TipRanks）",
-          "url": "https://www.tipranks.com/news/stocks-finish-mostly-lower-ahead-of-u-s-thanksgiving",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "Nasdaq Plunges 4% Before Thanksgiving as AI Sell-Off and New Tariff Plan Hit Wall Street（The Boston Report）",
-          "url": "https://thebostonreport.com/2026/11/25/nasdaq-plunges-ai-sell-off-tariffs-thanksgiving-november-25-2026",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "US stocks swing wildly before Thanksgiving: Nvidia placed on negative watch by S&P（BigGo Finance）",
-          "url": "https://finance.biggo.com/news/30542728-f3f2-43b3-a743-cadd611c27b1",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "Closing Look — Wednesday, November 25, 2026（Capp Notes）",
-          "url": "https://cappnotes.substack.com/p/closing-look-wednesday-november-25",
-          "date": "2026-11-25"
-        }
-      ]
-    },
-    {
-      "ticker": "BKNG",
-      "name": "Booking Holdings",
-      "verdict": "headwind",
-      "summary": "11/3の決算で示した10〜12月期の見通しが弱く（宿泊予約の伸び1〜3%、調整後EBITDAはほぼ横ばい）、10月下旬から11/20まで目標株価の引き下げが続いたことが決め手。米FTCとの問題は未決着で、旅行費用の上昇、AIによる中抜きの懸念、米国株の売りの原因も11/25時点で収まったと言える資料はなかった。売上高の1.3%減はFTC関連で9億ドルを減額したためで、調整後の売上高は9%増。株価の水準は4月の1対25の株式分割後のもの。",
-      "why_cheap": "会社固有の材料に、業界と市場全体の売りが重なっている。会社側は、宿泊予約の伸びを7〜9月期の7%から10〜12月期は1〜3%に鈍ると見込んだこと、FTC関連で計10億ドルを計上し決着していないこと、11/20にバーンスタインが目標株価を下げたこと。11/18の終値は11/4から10.3%下げていた。業界側は、AIが予約サイトを介さず宿に送客する懸念と旅行費用の上昇。市場側は11月のAI関連株の急落、関税案、利上げ観測。11/25は午前に143.67ドルの52週安値を付けたと報じられた。",
-      "positives": [
-        "7〜9月期は宿泊予約3.45億泊（前年同期比7%増。4〜6月期の5%増から加速）、取扱高545億ドル（10%増）。",
-        "調整後の売上高は97.93億ドル（9%増）、調整後EBITDAは46.07億ドル（9%増）。調整後1株利益4.66ドル（17%増）はザックス集計の予想を4.02%上回った。",
-        "2026年通期の見通しは、取扱高・調整後売上高・調整後EBITDAが1桁台後半の伸び、調整後1株利益が10%台前半〜半ばの伸び（ザックス）。",
-        "会社は、AIモデル経由の送客はブッキング・ドットコムの宿泊予約の1%未満と説明している（TIKR、トレフィス）。11/3の説明会では2027年前半の予約は健全に見えるとした（変わりうるとの注記つき）。",
-        "11/24にBTIGが買い推奨と目標株価250ドルを維持したと報じられた（フィネクサス）。10月下旬以降に目標株価を下げたUBS、バンク・オブ・アメリカ、ベアードも買い推奨は維持している。",
-        "11/25午前は、S&P500が2.49%安の場面で株価は0.55%高と市場全体より強かった（フィネクサス、取引時間中の値）。"
-      ],
-      "negatives": [
-        "10〜12月期の見通しは宿泊予約1〜3%増、取扱高2〜4%増、調整後売上高0〜2%増、調整後EBITDAほぼ横ばい。",
-        "会社は、7〜9月期の終盤から国際旅行の需要が鈍り、10月は中東の紛争で旅行の混乱・航空運賃の上昇・欧州の一部都市の騒乱が起きたと説明。見通しは中東の影響が年末まで続く前提。",
-        "目標株価の引き下げが続いた。ウェルズ・ファーゴ220→190ドル（10/27）、ベアード230→223ドル（10/27）、バンク・オブ・アメリカ234→232ドル（10/26）、UBS274→265ドル（11/3）、バーンスタイン188→172ドル（11/20）。",
-        "FTC関連で売上高を9億ドル減額し、別に1億ドルの損失を見積もった。プライスラインはFTCと協議中だが和解に至っておらず、会社はFTCが10億ドルを超える返金・罰金を求めうると開示している。欧州委員会の調査も続いている。",
-        "AAAは感謝祭期間の旅行者を8,150万人（前年比0.1%減）と予測し、2023年から続いた増加が止まる。国内線の往復運賃は17%高い。",
-        "米国株の売りの原因は残っている。11/25はナスダック総合が一時4%超下げ、一般消費財の業種も約1%下げた。米国は14の貿易相手への関税案を示し、市場は12月と2027年初めの利上げを見込む。原油高も続く。"
-      ],
-      "upcoming": [
-        "米国株は11/26休場、11/27は短縮取引",
-        "ナスダックの投資家向け会議でCFOが登壇 2026-12-08（フィネクサスの報道）",
-        "配当（1株0.42ドル）の基準日 2026-12-11、支払日 2026-12-31",
-        "米FRBの12月会合（市場は利上げを見込む。日付は今回の資料では確認できなかった）",
-        "10〜12月期決算と2027年の見通しは2027年2月の見込み（日付は確認できなかった）"
-      ],
-      "sources": [
-        {
-          "title": "Booking Holdings Reports Financial Results for the 3rd Quarter of 2026（SEC 8-K 添付資料）",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001075531/000107553126000044/q3-26bkngearningsrelease.htm",
-          "date": "2026-11-03"
-        },
-        {
-          "title": "Booking Holdings Q3 Earnings Beat on Travel Growth, Revenues Miss（Zacks）",
-          "url": "https://www.zacks.com/stock/news/3023239/booking-holdings-q3-earnings-beat-on-travel-growth,-revenues-miss",
-          "date": "2026-11-04"
-        },
-        {
-          "title": "Booking Takes $1 Billion Hit Over Possible FTC Settlement, Sees 'Mixed' Travel Market（Skift）",
-          "url": "https://skift.com/2026/11/03/booking-takes-1-billion-hit-over-possible-ftc-settlement-sees-mixed-travel-market/",
-          "date": "2026-11-03"
-        },
-        {
-          "title": "Booking Holdings' Lowest Recent Target Still Implies 22% Upside（TIKR）",
-          "url": "https://www.tikr.com/blog/booking-holdings-price-target-upside-airbnb-growth-bkng",
-          "date": "2026-11-04"
-        },
-        {
-          "title": "Booking Holdings Inc.: Bernstein cuts target price to $172 from $188（rallies.ai）",
-          "url": "https://rallies.ai/news/booking-holdings-inc-bernstein-cuts-target-price-to-172-from-188-3e44dec9d060341c",
-          "date": "2026-11-20"
-        },
-        {
-          "title": "Can Booking Holdings Stock Rally 50% After This Dip?（Trefis）",
-          "url": "https://www.trefis.com/stock/bkng/articles/626681/can-booking-holdings-stock-rally-50-after-this-dip/2026-11-19",
-          "date": "2026-11-19"
-        },
-        {
-          "title": "Should You Be Worried About Booking Holdings Stock?（Trefis）",
-          "url": "https://www.trefis.com/stock/bkng/articles/623212/should-you-be-worried-about-booking-holdings-stock/2026-11-06",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "Booking Holdings Defies Market Rout …（Finexus。題名の一部を省略）",
-          "url": "https://api.finexus.net/api/news/earnings/129488/html",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "AAA forecasts first drop in Thanksgiving travelers since 2023 as high costs cool demand（Travel Market Report）",
-          "url": "https://www.travelmarketreport.com/air/articles/aaa-forecasts-first-drop-in-thanksgiving-travelers-since-2023-as-high-costs-cool-demand",
-          "date": "2026-11-17"
-        },
-        {
-          "title": "Nasdaq, S&P 500 end down, but well off lows as investors buy bargains（Reuters／Investing.com）",
-          "url": "https://www.investing.com/news/economy-news/nasdaq-futures-slide-over-2-on-fresh-us-tariff-concerns-inflation-data-in-focus-5050138",
-          "date": "2026-11-25"
-        }
-      ]
-    },
-    {
-      "ticker": "5020.T",
-      "name": "ＥＮＥＯＳホールディングス",
-      "verdict": "neutral",
-      "summary": "上期決算は大幅な増益で通期予想も引き上げられたが、株価を下げた原油安と株式市場全体の売りが収まったと資料で言えず、下期の前提（ドバイ原油95ドル）を下回る原油安は在庫影響の悪化につながるため、材料が混在している。11/11発表の上期は営業利益7,061億円（前年同期比323.5%増）で、うち在庫影響が2,623億円。通期の純利益予想は4,150億→6,150億円。決算後の目標株価の変更は確認できなかった。",
-      "why_cheap": "会社固有の悪材料ではなく、原油安と市場全体の売りが重なったとみられる。11/13〜11/20の週は東証33業種がすべて下げ、石油・石炭は8.51%安（下落率上位に出光興産、ＥＮＥＯＳ、コスモ）。11/24には石油関連株が原油安で売られたとの見出しがあった（本文は読めていない）。中東産原油は11/23〜24に数か月ぶりの安値と報じられた。終値は10/22の1,428円から11/26の1,158.5円へ18.9%下げた。",
-      "positives": [
-        "上期（4〜9月）は売上高6兆7,726億円（前年同期比19.0%増）、営業利益7,061億円（323.5%増）、純利益5,119億円（690.6%増）。在庫影響を除く営業利益も4,438億円と、前年の2,735億円から増えた。",
-        "通期予想を引き上げた（11/11）。営業利益6,100億→9,100億円、在庫影響を除く営業利益5,900億→7,700億円、純利益4,150億→6,150億円。年間配当は34円→38円。",
-        "アナリストの判断は強気5人・やや強気1人・中立1人（IFIS、11/26時点）。経常利益の予想平均は11/25時点で前の週より15.1%上がった。決算後の目標株価の引き下げは見つからなかった。",
-        "原油は3日続けて上げた（北海ブレント11/25に94.61ドル、11/26に96.57ドル）。11/26の東京市場では石油・石炭製品が上昇した業種に入った。",
-        "NIPPOの完全子会社化（11月完了予定）で、純利益が年約172億円増える試算（2025年度実績ベースの参考値）。"
-      ],
-      "negatives": [
-        "上期の営業利益のうち2,623億円は原油高による在庫影響（前年は1,068億円のマイナス）。下期の前提はドバイ原油95ドルで、中東産原油は11/23〜24に数か月ぶりの安値と報じられた（価格は確認できず）。原油安が続くと在庫影響は逆に働く。",
-        "新しい通期予想から上期実績を引くと、下期の純利益は1,031億円、営業利益は2,039億円にとどまる計算。数値チェックに出ている「予想EPSが実績EPSより62.1%低い」の根拠は確認できなかった。",
-        "再生可能エネルギー事業で1,118億円の減損を計上（2022年の買収に伴うのれんなど）。純利益への影響は978億円のマイナス。同事業は通期で1,120億円の営業損失の見込み。",
-        "原油高のきっかけは中東の攻撃の主張で、供給過剰の見方は消えていない。米国の原油在庫は3週続けて増えた。11/29のOPECプラスは2027年の方針を決める。",
-        "株式市場全体の売りの原因が残る。11/25の米国株はAI関連株の下げ、利上げ観測、関税案が重しになり、11/26の東京市場も日銀の追加利上げが意識されて伸び悩んだ（日経平均は487.54円高）。",
-        "11/13に決算短信の訂正が出ている（見出しのみ確認、内容は読めていない）。証券会社ごとの目標株価の変更（10月以降）は資料を開けず、確認できなかった。"
-      ],
-      "upcoming": [
-        "OPECプラス閣僚会合 2026-11-29（2027年の生産方針）",
-        "10〜12月期決算の発表日は確認できなかった"
-      ],
-      "sources": [
-        {
-          "title": "ENEOS、上期営業利益は7,061億円で前年の4.2倍 - 通期予想を上方修正、再エネ減損やNIPPO完全子会社化も説明（マイナビニュース TECH+）",
-          "url": "https://news.mynavi.jp/techplus/article/20261113-5310801/",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "ENEOS、通期純利益を2000億円上積み 原油高追い風も再エネで1118億円減損（BigGo ファイナンス）",
-          "url": "https://finance.biggo.jp/news/d47674b0-c07d-4139-9d9d-db75e6ab0369",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "週間ランキング【業種別 騰落率】(11月20日)（株探）",
-          "url": "https://s.kabutan.jp/news/n202611210177/",
-          "date": "2026-11-21"
-        },
-        {
-          "title": "5020 ＥＮＥＯＳホールディングス レーティング、目標株価（IFIS株予報）",
-          "url": "https://kabuyoho.ifis.co.jp/index.php?action=tp1&sa=report_pbr&bcode=5020",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "日経平均は反発、AI・半導体関連株に買い戻しも伸び悩む（フィスコ／財経新聞）",
-          "url": "https://www.zaikei.co.jp/article/20261126/879298.html",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "ＥＮＥＯＳホールディングス(株)【5020】株価時系列（Yahoo!ファイナンス）",
-          "url": "https://finance.yahoo.co.jp/quote/5020.T/history",
-          "date": "2026-10-22"
-        },
-        {
-          "title": "ＥＮＥＯＳ、今期最終を48％上方修正・5期ぶり最高益、配当も4円増額 ほかニュース一覧（みんかぶ／株探、見出しのみ）",
-          "url": "https://minkabu.jp/stock/5020/news",
-          "date": "2026-11-21"
-        },
-        {
-          "title": "East of Suez: Dubai extends slump, Singapore gasoline drops again（Quantum Commodity Intelligence、冒頭のみ）",
-          "url": "https://www.qcintel.com/article/east-of-suez-dubai-extends-slump-singapore-gasoline-drops-again-78103.html",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns（Reuters／Investing.com）",
-          "url": "https://au.investing.com/news/commodities-news/oil-rises-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-4797270",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "Nasdaq, S&P 500 ease, but off lows of the day as investors seek bargains（Reuters／The Korea Times）",
-          "url": "https://www.koreatimes.co.kr/world/20261126/nasdaq-sp-500-ease-but-off-lows-of-the-day-as-investors-seek-bargains",
-          "date": "2026-11-26"
-        }
-      ]
-    },
-    {
-      "ticker": "GNRC",
-      "name": "Generac",
-      "verdict": "neutral",
-      "summary": "会社の業績と見通しは良く、目標株価も直近は引き上げ（11/19 TDカウエン）だが、AIデータセンター投資への疑いによる売りが11/24〜25に強まり、新しい関税案と12月の利上げ観測も加わったため、追い風とは言えず材料が混在している。10/28発表の7〜9月期は売上16%増、データセンター向けの受注残は約45億ドル。11/24以降の会社固有の新しい材料は見つからなかった。",
-      "why_cheap": "業界全体の売りが中心。11/3の中間選挙の翌日、民主党の勝利でデータセンター建設が難しくなるとの懸念から電力・設備株が売られた（記事はジェネラックを名指ししていない）。テキサス州の次期知事は新しいデータセンターの一時停止を掲げている。会社側では、10/28の決算で売上高が予想に届かなかったことと、10/23と11/9のパイパー・サンドラーによる目標株価の引き下げがある。安値を付けた日そのものの材料は今回は確認できなかった。11/25の終値は203.99ドル（前日比2.84%高）。",
-      "positives": [
-        "7〜9月期の売上高は12.9億ドル（前年同期比16%増）で7〜9月期として過去最高。純利益は1.09億ドル（前年0.66億ドル）、調整後EBITDAは2.56億ドルで売上高比19.8%（前年17.3%）。",
-        "調整後1株利益2.54ドルは予想（2.38ドル）を上回った。粗利益率は39.9%（前年38.3%）。法人向けは約28%増の5.52億ドル、家庭向けは約9%増の7.43億ドル。",
-        "データセンター向けの受注残は約45億ドル。アマゾンとの長期供給契約は、2027〜28年の当初の納入が合計24億ドルの見込み。",
-        "2026年通期の調整後EBITDA比率の見通しを20.0〜21.0%→20.5〜21.0%に引き上げた。売上高の伸び率見通し（10%台半ば〜後半）は据え置き。",
-        "目標株価は決算後に引き上げが多い。TDカウエン285→295ドル（11/19）、スティーフェル290→325ドル、ニーダム283→288ドル、シティ232→235ドル（10/29）。10月以降の投資判断の引き下げは見つからなかった。",
-        "11/9に電力大手コンステレーションが通期見通しを上げ、データセンター建設停止への懸念がいったん和らいで関連株が反発した。11/25もS&P500の資本財セクターは0.83%高、米10年債利回りは4.85%に下がった。"
-      ],
-      "negatives": [
-        "AI関連の売りは11/24〜25に強まった。エヌビディアは11/24に5.9%安、11/25も約4%安。ナスダック100は一時、最高値から20%安に近づいた。借入に頼るデータセンター投資が見合うかが疑われている。",
-        "AI関連企業の信用リスクを示す指標（CDS）がコアウィーブ、エヌビディア、オラクルなどで過去最高。GPUの貸出料金の値下げや契約を更新しない例も報じられ、データセンター投資の減速懸念が残る。",
-        "データセンター規制の懸念は決着していない。テキサス州の次期知事（2027/1/19就任予定）は、州議会が規則を作るまで新しいデータセンターを止めることを掲げている。",
-        "11/25に米通商代表部が中国・EU・日本など14の国と地域への関税案を公表（中国は最大20%の上乗せ）。会社の粗利益率の改善には関税費用の減少が含まれていた。",
-        "10月の物価指標は年3.8%上昇（9月3.7%）で、12月の利上げ確率は97%、1月も63%とされた。恐怖指数は28.29に上がった。",
-        "売上高12.9億ドルは予想（13.1億〜13.2億ドル）に届かなかった。パイパー・サンドラーは目標株価を10/23に303→279ドル、11/9に279→266ドルへ下げた。"
-      ],
-      "upcoming": [
-        "米FOMC 2026-12-09（利上げの有無）",
-        "関税案の意見募集の締め切り 2027-01-05、公聴会 2027-01-25〜",
-        "テキサス州の次期知事の就任 2027-01-19（データセンターの一時停止の扱い）",
-        "10〜12月期決算の発表日は確認できなかった。電力設備に関する大統領令の最新の状況も今回は確認できなかった"
-      ],
-      "sources": [
-        {
-          "title": "Generac Reports Third Quarter 2026 Results（会社発表／GlobeNewswire・Morningstar 掲載）",
-          "url": "https://www.morningstar.com/news/globe-newswire/9854730/generac-reports-third-quarter-2026-results",
-          "date": "2026-10-28"
-        },
-        {
-          "title": "Generac Q3 Earnings Beat Estimates on C&I Strength, Revenues Miss（Zacks）",
-          "url": "https://www.zacks.com/stock/news/3017552/generac-q3-earnings-beat-estimates-on-ci-strength-revenues-miss",
-          "date": "2026-10-28"
-        },
-        {
-          "title": "TD Cowen raises Generac stock price target on data center growth（Investing.com）",
-          "url": "https://www.investing.com/news/analyst-ratings/td-cowen-raises-generac-stock-price-target-on-data-center-growth-93CH-5039417",
-          "date": "2026-11-19"
-        },
-        {
-          "title": "TD Cowen Adjusts Price Target on Generac Holdings to $295 From $285（MarketScreener）",
-          "url": "https://www.marketscreener.com/news/td-cowen-adjusts-price-target-on-generac-holdings-to-295-from-285-ce785ed2d888ff20",
-          "date": "2026-11-19"
-        },
-        {
-          "title": "GE Vernova Soars 7% as Constellation Raises Guidance, Easing Data-Center Moratorium Fears（TIKR／Yahoo Finance）",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-soars-7-constellation-154818525.html",
-          "date": "2026-11-09"
-        },
-        {
-          "title": "GE Vernova Sinks 12%, Vertiv Down 12% in a Week as Data Center Backlash Hits AI Power（TIKR）",
-          "url": "https://www.tikr.com/blog/ge-vernova-sinks-13-vertiv-down-18-in-a-week-as-data-center-backlash-hits-ai-power",
+          "title": "Ciena Announces Reporting Date for Fiscal Fourth Quarter and Year End 2026 Results（Business Wire／Finviz）",
+          "url": "https://finviz.com/news/421814/ciena-announces-reporting-date-and-web-broadcast-for-fiscal-fourth-quarter-and-year-end-2026-results",
           "date": "2026-11-12"
         },
         {
-          "title": "What a Democratic Texas Governor Means for the Data Center Boom（DaveManuel.com）",
-          "url": "https://www.davemanuel.com/2026/11/04/what-a-democratic-texas-governor-means-for-the-data-center-boom/",
-          "date": "2026-11-04"
+          "title": "Ciena stock: Evercore cuts price target to 375（ad-hoc-news）",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/ciena-stock-evercore-cuts-price-target-to-375/70564342",
+          "date": "2026-11-28"
         },
         {
-          "title": "Nasdaq Plunges 4% Before Thanksgiving as AI Sell-Off and New Tariff Plan Hit Wall Street（The Boston Report）",
-          "url": "https://thebostonreport.com/2026/11/25/nasdaq-plunges-ai-sell-off-tariffs-thanksgiving-november-25-2026",
-          "date": "2026-11-25"
+          "title": "What Wall Street analysts think of Ciena stock（Barchart／Yahoo Finance）",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-ciena-stock-113555177.html",
+          "date": "2026-11-17"
         },
         {
-          "title": "US stocks swing wildly before Thanksgiving: Nvidia placed on negative watch by S&P（BigGo Finance）",
-          "url": "https://finance.biggo.com/news/30542728-f3f2-43b3-a743-cadd611c27b1",
-          "date": "2026-11-26"
+          "title": "Lumentum Sinks 15% as AI Chip Selloff Deepens（TIKR）",
+          "url": "https://www.tikr.com/blog/lumentum-sinks-15-as-ai-chip-selloff-deepens",
+          "date": "2026-11-05"
         },
         {
-          "title": "Closing Look — Wednesday, November 25, 2026（Capp Notes）",
-          "url": "https://cappnotes.substack.com/p/closing-look-wednesday-november-25",
-          "date": "2026-11-25"
+          "title": "Ciena の11/20時点の値動き（TokenPost）",
+          "url": "https://www.tokenpost.com/news/investing/62001",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "Nvidia said to halt server shipments to four SE Asian countries amid tighter US export controls（TechNode Global）",
+          "url": "https://technode.global/2026/11/27/nvidia-said-to-halt-server-shipments-to-four-se-asian-countries-amid-tighter-us-export-controls-report/",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "Wall Street ends higher as battered AI stocks gain in volatile week（Reuters／Investing.com）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052",
+          "date": "2026-11-27"
         }
       ]
     },
     {
-      "ticker": "DVN",
-      "name": "Devon Energy",
-      "verdict": "neutral",
-      "summary": "会社の業績と見通しは悪化していないが、株価を下げてきた原油の供給過剰の見方が消えておらず、11/29にOPECプラスの2027年の方針決定を控えるため、材料が混在している。11/5発表の7〜9月期は実質的な1株利益が予想を上回り、合併効果の目標を引き上げた。売上の大幅増はコテラ・エナジーとの合併によるもので、1株利益（会計上）は19.3%減った。原油は3日続けて上げたが、きっかけは中東の攻撃の主張である。",
-      "why_cheap": "会社固有の悪材料は今回も見つからず、原油安による業界全体の売りと米国株全体の売りが重なった時期にあたる。中東産原油は11/23〜24に数か月ぶりの安値を付け、来年の供給過剰の見方が広がっていると報じられた（見出しと冒頭のみ確認）。ただし安値を付けた日の株価の理由を直接書いた資料は見つからず、時期の一致からの見立てにとどまる。",
+      "ticker": "VRT",
+      "name": "Vertiv",
+      "verdict": "headwind",
+      "summary": "11/23にベアードが格下げ（目標320→200ドル）、11/24にエバコアが目標を325→275ドルに下げ、引き下げが続いているため、向かい風とした。決算と通期見通しは良く、会社固有の受注取り消しは見つからなかったが、データセンター建設の停止を掲げる動きなど、売りの原因は収まっていない。",
+      "why_cheap": "会社固有の悪材料は見つからず、データセンター関連株全体の売りが主因。11/3の中間選挙で民主党が勝ち、テキサス州の次期知事がデータセンター建設の一時停止を公約していることから、11/4に13%、11/5に16%下げた。11/16はエヌビディアを巡る混乱で6.6%安。11/20は決算も会社の届け出もないまま10.1%安の166.24ドル（S&P500は3.7%安）。11/25朝は目標株価の引き下げと配当落ちで6.0%安と伝えられた。",
       "positives": [
-        "7〜9月期の実質的な1株利益（コア）は1.42ドルで、予想（1.24ドル）を14.5%上回った。営業キャッシュフローは28.1億ドル（前年同期比66.2%増）、調整後フリーキャッシュフローは20億ドル。",
-        "合併効果の目標を引き上げた。2026年末の年換算ベースで2億→約3.5億ドル、2027年平均で6億→約7億ドル。2027年末に年10億ドル以上の目標は変更なし。",
-        "2026年通期の生産と設備投資の見通しは変更なし。10〜12月期の自社株買いは10億ドル超の見込み（7〜9月期は4.14億ドル）。",
-        "イーグルフォードの資産を42億ドルで売却する（2027年初めに完了見込み、手取り約35億ドル）。負債は106億ドルで、2027年初めに90億ドルまで減らす計画。",
-        "11月中旬に目標株価の引き上げがあった（モルガン・スタンレー65ドルへ、バークレイズも引き上げ。いずれも見出しのみ確認）。投資判断の引き下げは見つからなかった。",
-        "原油は3日続けて上げた。北海ブレントは11/25に94.61ドル（3.51%高）、11/26に96.57ドル（1.96ドル高）。フーシ派によるサウジの製油所への攻撃の主張と、ホルムズ海峡近くでのタンカーの機雷被害の主張がきっかけ。"
+        "7〜9月期（10/28発表）の売上高は43.128億ドルで前年同期比61.2%増。調整後EPSは2.21ドル（前年同期1.24ドル）で、市場予想1.82ドルを上回った。受注は前年比100%超の伸び。",
+        "通期の売上高見通しを138〜142億ドル→144.5〜148.5億ドルに引き上げた。調整後EPSは7.10〜7.20ドルを見込む。",
+        "10〜12月期の会社見通しは売上高43.13〜45.13億ドル、調整後EPS2.22〜2.28ドル。11/13に年間配当を0.25→0.40ドルに増やすと発表した。",
+        "バーンスタインは11/11に目標376ドルを維持。RBCは決算後に323→351ドルに引き上げた。",
+        "アルファベットは2027年の設備投資が「大きく増える」、アマゾンは「かなり増える」としている（10/30時点のまとめ）。",
+        "11/23朝はエヌビディアのCEO復帰を受けて約14%高。11/27の米国株はS&P500が1.6%高だった。"
       ],
       "negatives": [
-        "会計上の1株利益は0.88ドル（前年1.09ドル、19.3%減）。商品デリバティブで9.14億ドルの損失が出た。",
-        "売上高68.6億ドル（58.4%増）は予想（73.3億ドル）を6.4%下回った。増収は合併によるもので、生産は日量166.8万バレル（原油換算）と95.5%増えた。",
-        "決算後に目標株価の引き下げも出た（UBS 62ドルへ、モルガン・スタンレー64ドルへ、シティ60ドルへ。いずれも見出しのみ確認）。11/24以降の新しい変更は見つからなかった。",
-        "原油高のきっかけは中東の攻撃の主張で、供給過剰の見方は消えていない。10月は小幅な供給過剰になりそうだとの分析があり、米国の原油在庫は3週続けて増えた（11/20の週に110万バレル増）。11/29のOPECプラスは2027年の方針を決める（1〜3月は据え置きとの関係者情報は未確認）。",
-        "米国株の売りの原因は残っている。11/25はナスダックが一時4%超下げ、ナスダック100は一時、最高値から約20%安の水準まで下げた。14の貿易相手への関税案と、12月・来年初めの利上げ観測が重しになった。11/26は休場。",
-        "天然ガスの12月物は11/25に3.269ドルで取引を終えた（1.6%安）。7〜9月期の生産のうち原油は日量55.3万バレルで、天然ガスなどの比重が大きい。"
+        "ベアードが11/23にOutperform→Neutralへ格下げ（目標320→200ドル、株価水準と実行面のリスクが理由）。エバコアは11/24に325→275ドル（判断は維持）。JPモルガンは11/11に中立・240ドルで再開した。",
+        "目標株価の平均は11/11時点で338ドル（30人）。7月中旬の381ドルから下がっている。",
+        "テキサス州は全米で計画中のデータセンター容量の4分の1近くを占めるとの推定がある。次期知事の就任は2027-01-19。連邦の建設停止法案には民主党の20人が署名したが成立していない。",
+        "マイクロソフトは外部データセンターの遅れで2026年の設備投資を約1,750億ドル→約1,700億ドルに下げた。",
+        "受注残の金額は決算資料になく、会社は受注を四半期ごとに開示しなくなっている（TIKR）。",
+        "11/27の米国株はS&P500が1.6%高、週間で5.6%高と反発したが、ロイターは11月の下げを取り戻していないと伝え、戻りは値ごろ感の買いと買い戻しによると説明。12/8〜9のFOMCでの利上げがほぼ織り込まれている。"
       ],
       "upcoming": [
-        "OPECプラス閣僚会合 2026-11-29（2027年の生産方針）",
-        "配当（1株0.32ドル）の基準日 2026-12-15、支払日 2026-12-30",
-        "10〜12月期決算の発表日は確認できなかった"
+        "米FOMC 2026-12-08〜09（利上げがほぼ織り込まれている）",
+        "テキサス州の送電網運営機関（ERCOT）による大口需要の監査結果 2026-12-10頃",
+        "次の決算（10〜12月期。2027年の見通しを初めて示す）は2027年2月の見込み（日付は確認できなかった）",
+        "テキサス州次期知事の就任 2027-01-19"
       ],
       "sources": [
         {
-          "title": "Devon Energy Reports Third-Quarter 2026 Results（8-K 添付資料）",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001090012/000119312526449884/d120646dex991.htm",
+          "title": "Vertiv 2026年第3四半期決算（SEC 8-K 添付資料）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001674101/000162828026067707/q32026exhibit991vrt10282026.htm",
+          "date": "2026-10-28"
+        },
+        {
+          "title": "Vertiv の決算と市場予想（StockStory）",
+          "url": "https://stockstory.org/us/stocks/nyse/vrt/news/earnings/vertiv-nysevrt-beats-expectations-in-strong-q3-2026-stock-jumps-152percent",
+          "date": "2026-10-28"
+        },
+        {
+          "title": "Why is Vertiv stock sliding today?（Investing.com）",
+          "url": "https://ca.investing.com/news/stock-market-news/why-is-vertiv-stock-sliding-today-93CH-4981295",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "Vertiv Beat Big, Then Got Crushed by the Midterms（TIKR）",
+          "url": "https://www.tikr.com/blog/vertiv-beat-big-then-got-crushed-by-the-midterms-why-bernstein-sees-82-upside",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "Vertiv Sinks Another 16% as Data Center Selloff Deepens（TIKR）",
+          "url": "https://www.tikr.com/blog/vertiv-sinks-another-16-as-data-center-selloff-deepens-forced-control-on-capex",
           "date": "2026-11-05"
         },
         {
-          "title": "Devon Q3 Earnings Outpace Estimates on Higher Output, Revenues Miss（Zacks）",
-          "url": "https://zacks.com/stock/news/3025712/devon-q3-earnings-outpace-estimates-on-higher-output-revenues-miss",
-          "date": "2026-11-06"
+          "title": "What Is Behind The Fall In Vertiv Stock?（Trefis）",
+          "url": "https://www.trefis.com/stock/vrt/articles/627712/what-is-behind-the-fall-in-vertiv-stock/2026-11-23",
+          "date": "2026-11-23"
         },
         {
-          "title": "East of Suez: Dubai extends slump, Singapore gasoline drops again（Quantum Commodity Intelligence、冒頭のみ）",
-          "url": "https://www.qcintel.com/article/east-of-suez-dubai-extends-slump-singapore-gasoline-drops-again-78103.html",
-          "date": "2026-11-24"
+          "title": "What Moved Vertiv Stock Nearly 7% Lower?（Trefis）",
+          "url": "https://www.trefis.com/stock/vrt/articles/625807/why-did-vertiv-stock-fall-nearly-7/2026-11-17",
+          "date": "2026-11-17"
         },
         {
-          "title": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns（Reuters／Investing.com）",
-          "url": "https://au.investing.com/news/commodities-news/oil-rises-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-4797270",
-          "date": "2026-11-26"
+          "title": "Hyperscaler capex Q3 2026（Luminix）",
+          "url": "https://www.useluminix.com/reports/industry-analysis/hyperscaler-capex-q3-2026",
+          "date": "2026-10-30"
         },
         {
-          "title": "Futures & Options — Market Report: Brent Settles Higher on Gulf Supply Claims as U.S. Markets Sit Closed for Thanksgiving (Nov 26, 2026)（The Library）",
-          "url": "https://thelibraryestate.com/futures-options-market-report-brent-settles-higher-on-gulf-supply-claims-as-u-s-markets-sit-closed-for-thanksgiving-nov-26-2026/",
-          "date": "2026-11-26"
+          "title": "11/27の米主要株価指数（AP通信）",
+          "url": "https://www.wral.com/news/ap/04dab-how-major-us-stock-indexes-fared-friday-11-27-2026/",
+          "date": "2026-11-27"
         },
         {
-          "title": "Nasdaq, S&P 500 ease, but off lows of the day as investors seek bargains（Reuters／The Korea Times）",
-          "url": "https://www.koreatimes.co.kr/world/20261126/nasdaq-sp-500-ease-but-off-lows-of-the-day-as-investors-seek-bargains",
-          "date": "2026-11-26"
+          "title": "Wall Street ends higher as battered AI stocks gain in volatile week（Reuters／Investing.com）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052",
+          "date": "2026-11-27"
         }
       ]
     }
