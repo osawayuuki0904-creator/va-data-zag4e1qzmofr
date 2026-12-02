@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:00:48+09:00",
+  "generated_at": "2026-12-03T07:19:13+09:00",
   "run_date": "2026-12-03",
   "price_date": "2026-12-03",
   "summary": {
@@ -44,15 +44,15 @@
         "min_trials": 10,
         "basis_next_open": 25,
         "with_excess": 25,
-        "excess_mean": 4.94,
-        "excess_median": 6.13,
+        "excess_mean": 5.7,
+        "excess_median": 7.22,
         "excess_wins": 20,
         "wins": 20,
         "win_rate": 76.9,
-        "mean": 3.49,
-        "median": 6.71,
-        "worst": -16.87,
-        "best": 11.93,
+        "mean": 4.54,
+        "median": 6.82,
+        "worst": -14.15,
+        "best": 15.68,
         "days_mean": 35.1,
         "exit_reasons": {},
         "with_extremes": 0
@@ -62,9 +62,9 @@
           "n": 31,
           "invested": 3100000,
           "realized": -155549,
-          "unrealized": 90723,
-          "net": -64826,
-          "net_pct": -2.09
+          "unrealized": 118018,
+          "net": -37531,
+          "net_pct": -1.21
         }
       }
     },
@@ -89,15 +89,15 @@
         "min_trials": 10,
         "basis_next_open": 7,
         "with_excess": 7,
-        "excess_mean": 6.2,
-        "excess_median": 4.36,
+        "excess_mean": 7.17,
+        "excess_median": 5.16,
         "excess_wins": 7,
         "wins": 7,
         "win_rate": 100.0,
-        "mean": 9.4,
-        "median": 8.42,
-        "worst": 5.27,
-        "best": 15.19,
+        "mean": 10.6,
+        "median": 9.1,
+        "worst": 5.92,
+        "best": 16.33,
         "days_mean": 7.4,
         "exit_reasons": {},
         "with_extremes": 0
@@ -107,9 +107,9 @@
           "n": 7,
           "invested": 700000,
           "realized": 0,
-          "unrealized": 65799,
-          "net": 65799,
-          "net_pct": 9.4
+          "unrealized": 74227,
+          "net": 74227,
+          "net_pct": 10.6
         }
       }
     },
@@ -134,15 +134,15 @@
         "min_trials": 10,
         "basis_next_open": 3,
         "with_excess": 3,
-        "excess_mean": 0.18,
-        "excess_median": 0.8,
+        "excess_mean": 0.6,
+        "excess_median": 1.66,
         "excess_wins": 2,
         "wins": 2,
         "win_rate": 66.7,
-        "mean": 0.9,
-        "median": 1.64,
-        "worst": -3.57,
-        "best": 4.63,
+        "mean": 1.54,
+        "median": 2.71,
+        "worst": -4.24,
+        "best": 6.15,
         "days_mean": 14,
         "exit_reasons": {},
         "with_extremes": 0
@@ -152,9 +152,9 @@
           "n": 3,
           "invested": 300000,
           "realized": 0,
-          "unrealized": 2688,
-          "net": 2688,
-          "net_pct": 0.9
+          "unrealized": 4621,
+          "net": 4621,
+          "net_pct": 1.54
         }
       }
     },
@@ -190,17 +190,17 @@
         "held_at_entry": 2,
         "enough_trials": true,
         "min_trials": 10,
-        "basis_next_open": 133,
-        "with_excess": 129,
-        "excess_mean": 6.26,
-        "excess_median": 5.48,
-        "excess_wins": 102,
-        "wins": 105,
-        "win_rate": 77.8,
-        "mean": 4.7,
-        "median": 5.24,
-        "worst": -16.56,
-        "best": 54.96,
+        "basis_next_open": 135,
+        "with_excess": 131,
+        "excess_mean": 5.42,
+        "excess_median": 4.51,
+        "excess_wins": 97,
+        "wins": 96,
+        "win_rate": 71.1,
+        "mean": 3.94,
+        "median": 4.71,
+        "worst": -18.73,
+        "best": 52.99,
         "days_mean": 33.8,
         "exit_reasons": {},
         "with_extremes": 0
@@ -210,9 +210,9 @@
           "n": 164,
           "invested": 16400000,
           "realized": 261297,
-          "unrealized": 635022,
-          "net": 896319,
-          "net_pct": 5.47
+          "unrealized": 531543,
+          "net": 792840,
+          "net_pct": 4.83
         }
       }
     },
@@ -237,15 +237,15 @@
         "min_trials": 10,
         "basis_next_open": 25,
         "with_excess": 25,
-        "excess_mean": 1.06,
-        "excess_median": 1.28,
-        "excess_wins": 15,
-        "wins": 20,
-        "win_rate": 80.0,
-        "mean": 3.32,
-        "median": 3.39,
-        "worst": -2.18,
-        "best": 12.03,
+        "excess_mean": 1.2,
+        "excess_median": 1.39,
+        "excess_wins": 17,
+        "wins": 21,
+        "win_rate": 84.0,
+        "mean": 3.42,
+        "median": 4.12,
+        "worst": -3.92,
+        "best": 13.15,
         "days_mean": 8.0,
         "exit_reasons": {},
         "with_extremes": 0
@@ -255,9 +255,9 @@
           "n": 25,
           "invested": 2500000,
           "realized": 0,
-          "unrealized": 83029,
-          "net": 83029,
-          "net_pct": 3.32
+          "unrealized": 85399,
+          "net": 85399,
+          "net_pct": 3.42
         }
       }
     },
@@ -280,17 +280,17 @@
         "held_at_entry": 0,
         "enough_trials": false,
         "min_trials": 10,
-        "basis_next_open": 5,
-        "with_excess": 5,
-        "excess_mean": 0.08,
-        "excess_median": -5.01,
-        "excess_wins": 2,
-        "wins": 2,
-        "win_rate": 28.6,
-        "mean": -1.84,
-        "median": 0.0,
-        "worst": -9.83,
-        "best": 6.71,
+        "basis_next_open": 7,
+        "with_excess": 7,
+        "excess_mean": 0.24,
+        "excess_median": -0.93,
+        "excess_wins": 3,
+        "wins": 3,
+        "win_rate": 42.9,
+        "mean": -1.64,
+        "median": -0.79,
+        "worst": -9.46,
+        "best": 8.78,
         "days_mean": 23.7,
         "exit_reasons": {},
         "with_extremes": 0
@@ -300,9 +300,9 @@
           "n": 7,
           "invested": 700000,
           "realized": 0,
-          "unrealized": -12858,
-          "net": -12858,
-          "net_pct": -1.84
+          "unrealized": -11487,
+          "net": -11487,
+          "net_pct": -1.64
         }
       }
     },
@@ -336,17 +336,17 @@
         "held_at_entry": 4,
         "enough_trials": true,
         "min_trials": 10,
-        "basis_next_open": 18,
-        "with_excess": 18,
-        "excess_mean": 7.77,
-        "excess_median": 7.46,
+        "basis_next_open": 19,
+        "with_excess": 19,
+        "excess_mean": 6.68,
+        "excess_median": 6.52,
         "excess_wins": 14,
-        "wins": 15,
-        "win_rate": 78.9,
-        "mean": 5.63,
-        "median": 5.52,
-        "worst": -11.76,
-        "best": 18.46,
+        "wins": 13,
+        "win_rate": 68.4,
+        "mean": 5.1,
+        "median": 6.07,
+        "worst": -11.1,
+        "best": 18.0,
         "days_mean": 37.1,
         "exit_reasons": {},
         "with_extremes": 0
@@ -356,17 +356,17 @@
           "n": 13,
           "invested": 1300000,
           "realized": 0,
-          "unrealized": 105545,
-          "net": 105545,
-          "net_pct": 8.12
+          "unrealized": 101132,
+          "net": 101132,
+          "net_pct": 7.78
         },
         "USD": {
           "n": 7,
           "invested": 700000,
           "realized": -30060,
-          "unrealized": 1391,
-          "net": -28669,
-          "net_pct": -4.1
+          "unrealized": -4281,
+          "net": -34341,
+          "net_pct": -4.91
         }
       }
     },
@@ -391,15 +391,15 @@
         "min_trials": 10,
         "basis_next_open": 7,
         "with_excess": 7,
-        "excess_mean": -0.55,
-        "excess_median": -1.29,
+        "excess_mean": -0.95,
+        "excess_median": -1.55,
         "excess_wins": 3,
         "wins": 5,
         "win_rate": 71.4,
-        "mean": 1.86,
-        "median": 2.19,
-        "worst": -10.07,
-        "best": 9.6,
+        "mean": 1.57,
+        "median": 2.2,
+        "worst": -9.39,
+        "best": 10.57,
         "days_mean": 10.6,
         "exit_reasons": {},
         "with_extremes": 0
@@ -409,17 +409,17 @@
           "n": 4,
           "invested": 400000,
           "realized": 0,
-          "unrealized": 22193,
-          "net": 22193,
-          "net_pct": 5.55
+          "unrealized": 23578,
+          "net": 23578,
+          "net_pct": 5.89
         },
         "USD": {
           "n": 3,
           "invested": 300000,
           "realized": 0,
-          "unrealized": -9176,
-          "net": -9176,
-          "net_pct": -3.06
+          "unrealized": -12578,
+          "net": -12578,
+          "net_pct": -4.19
         }
       }
     },
@@ -442,17 +442,17 @@
         "held_at_entry": 1,
         "enough_trials": false,
         "min_trials": 10,
-        "basis_next_open": 2,
-        "with_excess": 2,
-        "excess_mean": -1.64,
-        "excess_median": -1.64,
+        "basis_next_open": 3,
+        "with_excess": 3,
+        "excess_mean": -1.23,
+        "excess_median": -1.65,
         "excess_wins": 1,
         "wins": 2,
         "win_rate": 66.7,
-        "mean": 0.58,
-        "median": 0.68,
-        "worst": 0.0,
-        "best": 1.06,
+        "mean": 0.4,
+        "median": 1.68,
+        "worst": -2.23,
+        "best": 1.76,
         "days_mean": 17,
         "exit_reasons": {},
         "with_extremes": 0
@@ -462,9 +462,9 @@
           "n": 3,
           "invested": 300000,
           "realized": 0,
-          "unrealized": 1738,
-          "net": 1738,
-          "net_pct": 0.58
+          "unrealized": 1204,
+          "net": 1204,
+          "net_pct": 0.4
         }
       }
     }
@@ -491,15 +491,15 @@
         "min_trials": 10,
         "basis_next_open": 7,
         "with_excess": 7,
-        "excess_mean": 3.62,
-        "excess_median": 3.55,
+        "excess_mean": 5.54,
+        "excess_median": 3.95,
         "excess_wins": 7,
         "wins": 7,
         "win_rate": 100.0,
-        "mean": 6.72,
-        "median": 7.07,
-        "worst": 1.21,
-        "best": 10.84,
+        "mean": 8.87,
+        "median": 7.71,
+        "worst": 3.14,
+        "best": 15.68,
         "days_mean": 8.4,
         "exit_reasons": {},
         "with_extremes": 0
@@ -526,15 +526,15 @@
         "min_trials": 10,
         "basis_next_open": 4,
         "with_excess": 4,
-        "excess_mean": 5.65,
-        "excess_median": 3.95,
+        "excess_mean": 6.88,
+        "excess_median": 5.96,
         "excess_wins": 4,
         "wins": 4,
         "win_rate": 100.0,
-        "mean": 8.31,
-        "median": 6.44,
-        "worst": 5.27,
-        "best": 15.11,
+        "mean": 9.76,
+        "median": 8.4,
+        "worst": 5.92,
+        "best": 16.33,
         "days_mean": 7.8,
         "exit_reasons": {},
         "with_extremes": 0
@@ -561,15 +561,15 @@
         "min_trials": 10,
         "basis_next_open": 3,
         "with_excess": 3,
-        "excess_mean": 6.92,
-        "excess_median": 5.39,
+        "excess_mean": 7.57,
+        "excess_median": 5.16,
         "excess_wins": 3,
         "wins": 3,
         "win_rate": 100.0,
-        "mean": 10.85,
-        "median": 8.94,
-        "worst": 8.42,
-        "best": 15.19,
+        "mean": 11.73,
+        "median": 10.0,
+        "worst": 8.94,
+        "best": 16.24,
         "days_mean": 7,
         "exit_reasons": {},
         "with_extremes": 0
@@ -596,15 +596,15 @@
         "min_trials": 10,
         "basis_next_open": 1,
         "with_excess": 1,
-        "excess_mean": 0.8,
-        "excess_median": 0.8,
+        "excess_mean": 1.66,
+        "excess_median": 1.66,
         "excess_wins": 1,
         "wins": 1,
         "win_rate": 100.0,
-        "mean": 1.64,
-        "median": 1.64,
-        "worst": 1.64,
-        "best": 1.64,
+        "mean": 2.71,
+        "median": 2.71,
+        "worst": 2.71,
+        "best": 2.71,
         "days_mean": 2,
         "exit_reasons": {},
         "with_extremes": 0
@@ -631,15 +631,15 @@
         "min_trials": 10,
         "basis_next_open": 1,
         "with_excess": 1,
-        "excess_mean": 1.1,
-        "excess_median": 1.1,
+        "excess_mean": 2.4,
+        "excess_median": 2.4,
         "excess_wins": 1,
         "wins": 1,
         "win_rate": 100.0,
-        "mean": 4.63,
-        "median": 4.63,
-        "worst": 4.63,
-        "best": 4.63,
+        "mean": 6.15,
+        "median": 6.15,
+        "worst": 6.15,
+        "best": 6.15,
         "days_mean": 6,
         "exit_reasons": {},
         "with_extremes": 0
@@ -664,17 +664,17 @@
         "held_at_entry": 0,
         "enough_trials": true,
         "min_trials": 10,
-        "basis_next_open": 26,
-        "with_excess": 26,
-        "excess_mean": 4.03,
-        "excess_median": 3.75,
-        "excess_wins": 22,
-        "wins": 26,
-        "win_rate": 96.3,
-        "mean": 6.11,
-        "median": 6.08,
-        "worst": 0.0,
-        "best": 13.14,
+        "basis_next_open": 27,
+        "with_excess": 27,
+        "excess_mean": 2.77,
+        "excess_median": 3.1,
+        "excess_wins": 20,
+        "wins": 23,
+        "win_rate": 85.2,
+        "mean": 4.97,
+        "median": 5.4,
+        "worst": -2.49,
+        "best": 13.32,
         "days_mean": 6.9,
         "exit_reasons": {},
         "with_extremes": 0
@@ -699,17 +699,17 @@
         "held_at_entry": 1,
         "enough_trials": true,
         "min_trials": 10,
-        "basis_next_open": 21,
-        "with_excess": 21,
-        "excess_mean": 3.41,
-        "excess_median": 1.87,
+        "basis_next_open": 22,
+        "with_excess": 22,
+        "excess_mean": 2.8,
+        "excess_median": 1.52,
         "excess_wins": 16,
-        "wins": 19,
-        "win_rate": 86.4,
-        "mean": 5.3,
-        "median": 3.5,
-        "worst": -2.18,
-        "best": 18.4,
+        "wins": 17,
+        "win_rate": 77.3,
+        "mean": 4.81,
+        "median": 3.56,
+        "worst": -2.77,
+        "best": 15.16,
         "days_mean": 6.8,
         "exit_reasons": {},
         "with_extremes": 0
@@ -736,15 +736,15 @@
         "min_trials": 10,
         "basis_next_open": 15,
         "with_excess": 15,
-        "excess_mean": 1.13,
-        "excess_median": 2.35,
-        "excess_wins": 9,
-        "wins": 12,
-        "win_rate": 80.0,
-        "mean": 3.53,
-        "median": 3.57,
-        "worst": -2.06,
-        "best": 7.71,
+        "excess_mean": 0.6,
+        "excess_median": 1.8,
+        "excess_wins": 10,
+        "wins": 13,
+        "win_rate": 86.7,
+        "mean": 2.95,
+        "median": 4.13,
+        "worst": -3.92,
+        "best": 7.93,
         "days_mean": 7.9,
         "exit_reasons": {},
         "with_extremes": 0
@@ -771,15 +771,15 @@
         "min_trials": 10,
         "basis_next_open": 9,
         "with_excess": 9,
-        "excess_mean": -0.43,
-        "excess_median": 0.64,
-        "excess_wins": 5,
+        "excess_mean": 0.71,
+        "excess_median": 1.08,
+        "excess_wins": 6,
         "wins": 7,
         "win_rate": 77.8,
-        "mean": 2.0,
-        "median": 2.32,
-        "worst": -2.18,
-        "best": 6.23,
+        "mean": 3.11,
+        "median": 2.99,
+        "worst": -1.39,
+        "best": 6.8,
         "days_mean": 6.8,
         "exit_reasons": {},
         "with_extremes": 0
@@ -804,17 +804,17 @@
         "held_at_entry": 0,
         "enough_trials": false,
         "min_trials": 10,
-        "basis_next_open": 0,
-        "with_excess": 0,
-        "excess_mean": null,
-        "excess_median": null,
-        "excess_wins": null,
-        "wins": 0,
-        "win_rate": 0.0,
-        "mean": 0.0,
-        "median": 0.0,
-        "worst": 0.0,
-        "best": 0.0,
+        "basis_next_open": 2,
+        "with_excess": 2,
+        "excess_mean": -0.06,
+        "excess_median": -0.06,
+        "excess_wins": 1,
+        "wins": 1,
+        "win_rate": 50.0,
+        "mean": 0.09,
+        "median": 0.09,
+        "worst": -0.79,
+        "best": 0.96,
         "days_mean": 1,
         "exit_reasons": {},
         "with_extremes": 0
@@ -839,17 +839,17 @@
         "held_at_entry": 1,
         "enough_trials": false,
         "min_trials": 10,
-        "basis_next_open": 5,
-        "with_excess": 5,
-        "excess_mean": 1.42,
-        "excess_median": 1.27,
+        "basis_next_open": 6,
+        "with_excess": 6,
+        "excess_mean": 0.4,
+        "excess_median": -0.17,
         "excess_wins": 3,
         "wins": 4,
         "win_rate": 66.7,
-        "mean": 3.62,
-        "median": 3.06,
-        "worst": -1.08,
-        "best": 9.6,
+        "mean": 3.02,
+        "median": 3.35,
+        "worst": -3.92,
+        "best": 10.57,
         "days_mean": 8.3,
         "exit_reasons": {},
         "with_extremes": 0
@@ -876,15 +876,15 @@
         "min_trials": 10,
         "basis_next_open": 6,
         "with_excess": 6,
-        "excess_mean": 0.79,
-        "excess_median": -0.01,
+        "excess_mean": 0.2,
+        "excess_median": 0.03,
         "excess_wins": 3,
         "wins": 5,
         "win_rate": 83.3,
-        "mean": 3.85,
-        "median": 3.06,
-        "worst": -1.08,
-        "best": 9.6,
+        "mean": 3.4,
+        "median": 3.35,
+        "worst": -3.92,
+        "best": 10.57,
         "days_mean": 9.2,
         "exit_reasons": {},
         "with_extremes": 0
@@ -909,17 +909,17 @@
         "held_at_entry": 0,
         "enough_trials": false,
         "min_trials": 10,
-        "basis_next_open": 0,
-        "with_excess": 0,
-        "excess_mean": null,
-        "excess_median": null,
-        "excess_wins": null,
+        "basis_next_open": 1,
+        "with_excess": 1,
+        "excess_mean": -1.65,
+        "excess_median": -1.65,
+        "excess_wins": 0,
         "wins": 0,
         "win_rate": 0.0,
-        "mean": 0.0,
-        "median": 0.0,
-        "worst": 0.0,
-        "best": 0.0,
+        "mean": -2.23,
+        "median": -2.23,
+        "worst": -2.23,
+        "best": -2.23,
         "days_mean": 1,
         "exit_reasons": {},
         "with_extremes": 0
@@ -948,15 +948,15 @@
         "min_trials": 10,
         "basis_next_open": 1,
         "with_excess": 1,
-        "excess_mean": 6.13,
-        "excess_median": 6.13,
+        "excess_mean": 9.53,
+        "excess_median": 9.53,
         "excess_wins": 1,
         "wins": 1,
         "win_rate": 100.0,
-        "mean": 10.84,
-        "median": 10.84,
-        "worst": 10.84,
-        "best": 10.84,
+        "mean": 14.47,
+        "median": 14.47,
+        "worst": 14.47,
+        "best": 14.47,
         "days_mean": 8,
         "exit_reasons": {},
         "with_extremes": 0
@@ -983,15 +983,15 @@
         "min_trials": 10,
         "basis_next_open": 1,
         "with_excess": 1,
-        "excess_mean": 5.51,
-        "excess_median": 5.51,
+        "excess_mean": 11.19,
+        "excess_median": 11.19,
         "excess_wins": 1,
         "wins": 1,
         "win_rate": 100.0,
-        "mean": 9.77,
-        "median": 9.77,
-        "worst": 9.77,
-        "best": 9.77,
+        "mean": 15.68,
+        "median": 15.68,
+        "worst": 15.68,
+        "best": 15.68,
         "days_mean": 13,
         "exit_reasons": {},
         "with_extremes": 0
@@ -1018,15 +1018,15 @@
         "min_trials": 10,
         "basis_next_open": 2,
         "with_excess": 2,
-        "excess_mean": 7.64,
-        "excess_median": 7.64,
+        "excess_mean": 8.81,
+        "excess_median": 8.81,
         "excess_wins": 2,
         "wins": 2,
         "win_rate": 100.0,
-        "mean": 11.76,
-        "median": 11.76,
-        "worst": 8.42,
-        "best": 15.11,
+        "mean": 13.16,
+        "median": 13.16,
+        "worst": 10.0,
+        "best": 16.33,
         "days_mean": 7,
         "exit_reasons": {},
         "with_extremes": 0
@@ -1053,15 +1053,15 @@
         "min_trials": 10,
         "basis_next_open": 1,
         "with_excess": 1,
-        "excess_mean": 0.8,
-        "excess_median": 0.8,
+        "excess_mean": 1.66,
+        "excess_median": 1.66,
         "excess_wins": 1,
         "wins": 1,
         "win_rate": 100.0,
-        "mean": 1.64,
-        "median": 1.64,
-        "worst": 1.64,
-        "best": 1.64,
+        "mean": 2.71,
+        "median": 2.71,
+        "worst": 2.71,
+        "best": 2.71,
         "days_mean": 2,
         "exit_reasons": {},
         "with_extremes": 0
@@ -1088,15 +1088,15 @@
         "min_trials": 10,
         "basis_next_open": 1,
         "with_excess": 1,
-        "excess_mean": 1.1,
-        "excess_median": 1.1,
+        "excess_mean": 2.4,
+        "excess_median": 2.4,
         "excess_wins": 1,
         "wins": 1,
         "win_rate": 100.0,
-        "mean": 4.63,
-        "median": 4.63,
-        "worst": 4.63,
-        "best": 4.63,
+        "mean": 6.15,
+        "median": 6.15,
+        "worst": 6.15,
+        "best": 6.15,
         "days_mean": 6,
         "exit_reasons": {},
         "with_extremes": 0
@@ -1123,15 +1123,15 @@
         "min_trials": 10,
         "basis_next_open": 5,
         "with_excess": 5,
-        "excess_mean": 1.92,
-        "excess_median": 1.74,
-        "excess_wins": 3,
+        "excess_mean": 1.85,
+        "excess_median": -0.11,
+        "excess_wins": 2,
         "wins": 5,
         "win_rate": 100.0,
-        "mean": 4.94,
-        "median": 1.95,
-        "worst": 0.16,
-        "best": 13.14,
+        "mean": 4.83,
+        "median": 4.12,
+        "worst": 0.05,
+        "best": 13.32,
         "days_mean": 9.2,
         "exit_reasons": {},
         "with_extremes": 0
@@ -1158,15 +1158,15 @@
         "min_trials": 10,
         "basis_next_open": 4,
         "with_excess": 4,
-        "excess_mean": 3.57,
-        "excess_median": 1.51,
-        "excess_wins": 3,
-        "wins": 4,
-        "win_rate": 100.0,
-        "mean": 4.67,
-        "median": 2.5,
-        "worst": 1.64,
-        "best": 12.03,
+        "excess_mean": 2.25,
+        "excess_median": -1.79,
+        "excess_wins": 1,
+        "wins": 2,
+        "win_rate": 50.0,
+        "mean": 3.31,
+        "median": 0.85,
+        "worst": -1.61,
+        "best": 13.15,
         "days_mean": 7.8,
         "exit_reasons": {},
         "with_extremes": 0
@@ -1193,15 +1193,15 @@
         "min_trials": 10,
         "basis_next_open": 4,
         "with_excess": 4,
-        "excess_mean": -1.05,
-        "excess_median": -1.69,
+        "excess_mean": -1.03,
+        "excess_median": -1.18,
         "excess_wins": 1,
-        "wins": 2,
-        "win_rate": 50.0,
-        "mean": 1.19,
-        "median": 0.01,
-        "worst": -1.08,
-        "best": 5.84,
+        "wins": 3,
+        "win_rate": 75.0,
+        "mean": 1.17,
+        "median": 2.19,
+        "worst": -3.92,
+        "best": 4.23,
         "days_mean": 9,
         "exit_reasons": {},
         "with_extremes": 0
@@ -1228,15 +1228,15 @@
         "min_trials": 10,
         "basis_next_open": 7,
         "with_excess": 7,
-        "excess_mean": 2.23,
-        "excess_median": 1.64,
+        "excess_mean": 2.53,
+        "excess_median": 2.22,
         "excess_wins": 5,
         "wins": 6,
         "win_rate": 85.7,
-        "mean": 4.28,
-        "median": 3.59,
-        "worst": -2.06,
-        "best": 12.03,
+        "mean": 4.54,
+        "median": 4.13,
+        "worst": -1.81,
+        "best": 13.15,
         "days_mean": 10,
         "exit_reasons": {},
         "with_extremes": 0
@@ -1263,15 +1263,15 @@
         "min_trials": 10,
         "basis_next_open": 1,
         "with_excess": 1,
-        "excess_mean": -1.29,
-        "excess_median": -1.29,
+        "excess_mean": -4.09,
+        "excess_median": -4.09,
         "excess_wins": 0,
         "wins": 0,
         "win_rate": 0.0,
-        "mean": -1.08,
-        "median": -1.08,
-        "worst": -1.08,
-        "best": -1.08,
+        "mean": -3.92,
+        "median": -3.92,
+        "worst": -3.92,
+        "best": -3.92,
         "days_mean": 14,
         "exit_reasons": {},
         "with_extremes": 0
@@ -1298,15 +1298,15 @@
         "min_trials": 10,
         "basis_next_open": 2,
         "with_excess": 2,
-        "excess_mean": -4.95,
-        "excess_median": -4.95,
+        "excess_mean": -5.99,
+        "excess_median": -5.99,
         "excess_wins": 0,
         "wins": 0,
         "win_rate": 0.0,
-        "mean": -5.58,
-        "median": -5.58,
-        "worst": -10.07,
-        "best": -1.08,
+        "mean": -6.66,
+        "median": -6.66,
+        "worst": -9.39,
+        "best": -3.92,
         "days_mean": 16.5,
         "exit_reasons": {},
         "with_extremes": 0
@@ -1333,15 +1333,15 @@
         "min_trials": 10,
         "basis_next_open": 1,
         "with_excess": 1,
-        "excess_mean": 2.94,
-        "excess_median": 2.94,
+        "excess_mean": 2.54,
+        "excess_median": 2.54,
         "excess_wins": 1,
         "wins": 1,
         "win_rate": 100.0,
-        "mean": 6.47,
-        "median": 6.47,
-        "worst": 6.47,
-        "best": 6.47,
+        "mean": 6.3,
+        "median": 6.3,
+        "worst": 6.3,
+        "best": 6.3,
         "days_mean": 6,
         "exit_reasons": {},
         "with_extremes": 0
@@ -2272,8 +2272,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 7242.0,
-      "return_pct": 11.93,
+      "current_price": 7304.0,
+      "return_pct": 12.89,
       "days": 78,
       "status": "保有中",
       "held_at_entry": false,
@@ -2282,8 +2282,8 @@
       "fill_date": "2026-09-16",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -2.81,
-      "excess_pct": 14.75
+      "bench_return_pct": -2.6,
+      "excess_pct": 15.49
     },
     {
       "outlook": "",
@@ -2298,8 +2298,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 160.0,
-      "return_pct": 5.64,
+      "current_price": 158.60000610351562,
+      "return_pct": 4.71,
       "days": 78,
       "status": "保有中",
       "held_at_entry": false,
@@ -2308,8 +2308,8 @@
       "fill_date": "2026-09-15",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.73,
-      "excess_pct": 8.37
+      "bench_return_pct": -2.77,
+      "excess_pct": 7.49
     },
     {
       "outlook": "",
@@ -2324,8 +2324,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 3220.989990234375,
-      "return_pct": 8.59,
+      "current_price": 3175.1298828125,
+      "return_pct": 7.04,
       "days": 78,
       "status": "保有中",
       "held_at_entry": false,
@@ -2334,8 +2334,8 @@
       "fill_date": "2026-09-15",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.73,
-      "excess_pct": 11.32
+      "bench_return_pct": -2.77,
+      "excess_pct": 9.82
     },
     {
       "outlook": "",
@@ -2350,8 +2350,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 80.26000213623047,
-      "return_pct": 0.35,
+      "current_price": 79.51000213623047,
+      "return_pct": -0.59,
       "days": 78,
       "status": "保有中",
       "held_at_entry": false,
@@ -2360,8 +2360,8 @@
       "fill_date": "2026-09-15",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.73,
-      "excess_pct": 3.08
+      "bench_return_pct": -2.77,
+      "excess_pct": 2.18
     },
     {
       "outlook": "",
@@ -2376,8 +2376,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 225.17999267578125,
-      "return_pct": -1.74,
+      "current_price": 227.92999267578125,
+      "return_pct": -0.54,
       "days": 77,
       "status": "保有中",
       "held_at_entry": false,
@@ -2386,8 +2386,8 @@
       "fill_date": "2026-09-17",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.98,
-      "excess_pct": 1.24
+      "bench_return_pct": -3.02,
+      "excess_pct": 2.48
     },
     {
       "outlook": "",
@@ -2402,8 +2402,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 802.719970703125,
-      "return_pct": -16.56,
+      "current_price": 819.280029296875,
+      "return_pct": -14.84,
       "days": 77,
       "status": "保有中",
       "held_at_entry": false,
@@ -2412,8 +2412,8 @@
       "fill_date": "2026-09-17",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.98,
-      "excess_pct": -13.58
+      "bench_return_pct": -3.02,
+      "excess_pct": -11.82
     },
     {
       "outlook": "",
@@ -2428,8 +2428,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 72.41999816894531,
-      "return_pct": -2.57,
+      "current_price": 69.76000213623047,
+      "return_pct": -6.15,
       "days": 77,
       "status": "保有中",
       "held_at_entry": false,
@@ -2438,8 +2438,8 @@
       "fill_date": "2026-09-16",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.59,
-      "excess_pct": 0.02
+      "bench_return_pct": -2.63,
+      "excess_pct": -3.52
     },
     {
       "outlook": "",
@@ -2454,8 +2454,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 97.91000366210938,
-      "return_pct": -9.79,
+      "current_price": 98.13999938964844,
+      "return_pct": -9.58,
       "days": 77,
       "status": "保有中",
       "held_at_entry": false,
@@ -2464,8 +2464,8 @@
       "fill_date": "2026-09-16",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.59,
-      "excess_pct": -7.2
+      "bench_return_pct": -2.63,
+      "excess_pct": -6.95
     },
     {
       "outlook": "",
@@ -2480,8 +2480,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 20.709999084472656,
-      "return_pct": -7.25,
+      "current_price": 20.610000610351562,
+      "return_pct": -7.7,
       "days": 77,
       "status": "保有中",
       "held_at_entry": false,
@@ -2490,8 +2490,8 @@
       "fill_date": "2026-09-16",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.59,
-      "excess_pct": -4.66
+      "bench_return_pct": -2.63,
+      "excess_pct": -5.07
     },
     {
       "outlook": "",
@@ -2506,8 +2506,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 267.9200134277344,
-      "return_pct": 7.14,
+      "current_price": 266.4599914550781,
+      "return_pct": 6.55,
       "days": 77,
       "status": "保有中",
       "held_at_entry": false,
@@ -2516,8 +2516,8 @@
       "fill_date": "2026-09-16",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.59,
-      "excess_pct": 9.73
+      "bench_return_pct": -2.63,
+      "excess_pct": 9.19
     },
     {
       "outlook": "",
@@ -2532,8 +2532,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 3309.0,
-      "return_pct": 10.47,
+      "current_price": 3291.0,
+      "return_pct": 9.86,
       "days": 76,
       "status": "保有中",
       "held_at_entry": false,
@@ -2542,8 +2542,8 @@
       "fill_date": "2026-09-18",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -4.22,
-      "excess_pct": 14.68
+      "bench_return_pct": -4.01,
+      "excess_pct": 13.87
     },
     {
       "outlook": "",
@@ -2558,8 +2558,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 3476.0,
-      "return_pct": 7.75,
+      "current_price": 3466.0,
+      "return_pct": 7.44,
       "days": 76,
       "status": "保有中",
       "held_at_entry": false,
@@ -2568,8 +2568,8 @@
       "fill_date": "2026-09-18",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -4.22,
-      "excess_pct": 11.97
+      "bench_return_pct": -4.01,
+      "excess_pct": 11.45
     },
     {
       "outlook": "",
@@ -2584,8 +2584,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 4074.0,
-      "return_pct": 10.77,
+      "current_price": 3977.0,
+      "return_pct": 8.13,
       "days": 76,
       "status": "保有中",
       "held_at_entry": false,
@@ -2594,8 +2594,8 @@
       "fill_date": "2026-09-18",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -4.22,
-      "excess_pct": 14.98
+      "bench_return_pct": -4.01,
+      "excess_pct": 12.14
     },
     {
       "outlook": "",
@@ -2610,8 +2610,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 24510.0,
-      "return_pct": 7.38,
+      "current_price": 25070.0,
+      "return_pct": 9.84,
       "days": 76,
       "status": "保有中",
       "held_at_entry": false,
@@ -2620,8 +2620,8 @@
       "fill_date": "2026-09-18",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -4.22,
-      "excess_pct": 11.6
+      "bench_return_pct": -4.01,
+      "excess_pct": 13.84
     },
     {
       "outlook": "",
@@ -2636,8 +2636,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 44890.0,
-      "return_pct": -14.36,
+      "current_price": 46360.0,
+      "return_pct": -11.56,
       "days": 75,
       "status": "保有中",
       "held_at_entry": false,
@@ -2662,8 +2662,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1425.77001953125,
-      "return_pct": 20.27,
+      "current_price": 1371.5999755859375,
+      "return_pct": 15.7,
       "days": 75,
       "status": "保有中",
       "held_at_entry": false,
@@ -2672,8 +2672,8 @@
       "fill_date": "2026-09-18",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.3,
-      "excess_pct": 23.57
+      "bench_return_pct": -3.34,
+      "excess_pct": 19.04
     },
     {
       "outlook": "",
@@ -2688,8 +2688,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 312.1300048828125,
-      "return_pct": 10.71,
+      "current_price": 307.1000061035156,
+      "return_pct": 8.93,
       "days": 75,
       "status": "保有中",
       "held_at_entry": false,
@@ -2698,8 +2698,8 @@
       "fill_date": "2026-09-18",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.3,
-      "excess_pct": 14.02
+      "bench_return_pct": -3.34,
+      "excess_pct": 12.27
     },
     {
       "outlook": "",
@@ -2714,8 +2714,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 230.5399932861328,
-      "return_pct": 10.03,
+      "current_price": 229.94000244140625,
+      "return_pct": 9.75,
       "days": 75,
       "status": "保有中",
       "held_at_entry": false,
@@ -2724,8 +2724,8 @@
       "fill_date": "2026-09-18",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.3,
-      "excess_pct": 13.34
+      "bench_return_pct": -3.34,
+      "excess_pct": 13.09
     },
     {
       "outlook": "",
@@ -2740,8 +2740,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 32.2400016784668,
-      "return_pct": -6.96,
+      "current_price": 31.299999237060547,
+      "return_pct": -9.67,
       "days": 75,
       "status": "保有中",
       "held_at_entry": false,
@@ -2750,8 +2750,8 @@
       "fill_date": "2026-09-18",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.3,
-      "excess_pct": -3.65
+      "bench_return_pct": -3.34,
+      "excess_pct": -6.33
     },
     {
       "outlook": "",
@@ -2766,8 +2766,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 136.3300018310547,
-      "return_pct": 7.84,
+      "current_price": 136.6199951171875,
+      "return_pct": 8.07,
       "days": 75,
       "status": "保有中",
       "held_at_entry": false,
@@ -2776,8 +2776,8 @@
       "fill_date": "2026-09-18",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.3,
-      "excess_pct": 11.14
+      "bench_return_pct": -3.34,
+      "excess_pct": 11.41
     },
     {
       "outlook": "",
@@ -2792,8 +2792,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 691.5499877929688,
-      "return_pct": 13.71,
+      "current_price": 701.8599853515625,
+      "return_pct": 15.41,
       "days": 75,
       "status": "保有中",
       "held_at_entry": false,
@@ -2802,8 +2802,8 @@
       "fill_date": "2026-09-18",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.3,
-      "excess_pct": 17.02
+      "bench_return_pct": -3.34,
+      "excess_pct": 18.75
     },
     {
       "outlook": "",
@@ -2818,8 +2818,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 95.79000091552734,
-      "return_pct": 8.73,
+      "current_price": 93.86000061035156,
+      "return_pct": 6.54,
       "days": 71,
       "status": "保有中",
       "held_at_entry": false,
@@ -2828,8 +2828,8 @@
       "fill_date": "2026-09-22",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.72,
-      "excess_pct": 13.45
+      "bench_return_pct": -4.76,
+      "excess_pct": 11.29
     },
     {
       "outlook": "",
@@ -2844,8 +2844,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 53.369998931884766,
-      "return_pct": -3.28,
+      "current_price": 54.630001068115234,
+      "return_pct": -1.0,
       "days": 71,
       "status": "保有中",
       "held_at_entry": false,
@@ -2854,8 +2854,8 @@
       "fill_date": "2026-09-22",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.72,
-      "excess_pct": 1.44
+      "bench_return_pct": -4.76,
+      "excess_pct": 3.76
     },
     {
       "outlook": "",
@@ -2870,8 +2870,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1194.0999755859375,
-      "return_pct": 6.67,
+      "current_price": 1203.280029296875,
+      "return_pct": 7.49,
       "days": 71,
       "status": "保有中",
       "held_at_entry": false,
@@ -2880,8 +2880,8 @@
       "fill_date": "2026-09-22",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.72,
-      "excess_pct": 11.39
+      "bench_return_pct": -4.76,
+      "excess_pct": 12.24
     },
     {
       "outlook": "",
@@ -2896,8 +2896,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 38.310001373291016,
-      "return_pct": -14.81,
+      "current_price": 37.209999084472656,
+      "return_pct": -17.26,
       "days": 69,
       "status": "保有中",
       "held_at_entry": false,
@@ -2906,8 +2906,8 @@
       "fill_date": "2026-09-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.43,
-      "excess_pct": -11.38
+      "bench_return_pct": -3.47,
+      "excess_pct": -13.79
     },
     {
       "outlook": "",
@@ -2922,8 +2922,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 173.57000732421875,
-      "return_pct": -12.61,
+      "current_price": 172.89999389648438,
+      "return_pct": -12.95,
       "days": 69,
       "status": "保有中",
       "held_at_entry": false,
@@ -2932,8 +2932,8 @@
       "fill_date": "2026-09-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.43,
-      "excess_pct": -9.18
+      "bench_return_pct": -3.47,
+      "excess_pct": -9.48
     },
     {
       "outlook": "",
@@ -2948,8 +2948,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 58.880001068115234,
-      "return_pct": 0.14,
+      "current_price": 58.7599983215332,
+      "return_pct": -0.07,
       "days": 69,
       "status": "保有中",
       "held_at_entry": false,
@@ -2958,8 +2958,8 @@
       "fill_date": "2026-09-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.43,
-      "excess_pct": 3.56
+      "bench_return_pct": -3.47,
+      "excess_pct": 3.4
     },
     {
       "outlook": "",
@@ -2974,8 +2974,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 3484.0,
-      "return_pct": 2.77,
+      "current_price": 3383.0,
+      "return_pct": -0.21,
       "days": 68,
       "status": "保有中",
       "held_at_entry": true,
@@ -2984,8 +2984,8 @@
       "fill_date": "2026-09-28",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -4.71,
-      "excess_pct": 7.48
+      "bench_return_pct": -4.5,
+      "excess_pct": 4.29
     },
     {
       "outlook": "",
@@ -3000,8 +3000,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 170.30999755859375,
-      "return_pct": 2.83,
+      "current_price": 173.6199951171875,
+      "return_pct": 4.82,
       "days": 66,
       "status": "保有中",
       "held_at_entry": false,
@@ -3010,8 +3010,8 @@
       "fill_date": "2026-09-28",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.11,
-      "excess_pct": 6.94
+      "bench_return_pct": -4.15,
+      "excess_pct": 8.97
     },
     {
       "outlook": "",
@@ -3026,8 +3026,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 150.77999877929688,
-      "return_pct": -7.29,
+      "current_price": 151.39999389648438,
+      "return_pct": -6.91,
       "days": 66,
       "status": "保有中",
       "held_at_entry": false,
@@ -3036,8 +3036,8 @@
       "fill_date": "2026-09-28",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.11,
-      "excess_pct": -3.17
+      "bench_return_pct": -4.15,
+      "excess_pct": -2.76
     },
     {
       "outlook": "",
@@ -3052,8 +3052,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 81.0,
-      "return_pct": -9.51,
+      "current_price": 84.19999694824219,
+      "return_pct": -5.93,
       "days": 66,
       "status": "保有中",
       "held_at_entry": false,
@@ -3062,8 +3062,8 @@
       "fill_date": "2026-09-28",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.11,
-      "excess_pct": -5.4
+      "bench_return_pct": -4.15,
+      "excess_pct": -1.78
     },
     {
       "outlook": "",
@@ -3078,8 +3078,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 540.030029296875,
-      "return_pct": 9.41,
+      "current_price": 541.5999755859375,
+      "return_pct": 9.73,
       "days": 65,
       "status": "保有中",
       "held_at_entry": false,
@@ -3088,8 +3088,8 @@
       "fill_date": "2026-09-29",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.84,
-      "excess_pct": 13.25
+      "bench_return_pct": -3.87,
+      "excess_pct": 13.6
     },
     {
       "outlook": "",
@@ -3104,8 +3104,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 83.31999969482422,
-      "return_pct": 7.86,
+      "current_price": 83.26000213623047,
+      "return_pct": 7.78,
       "days": 65,
       "status": "保有中",
       "held_at_entry": false,
@@ -3114,8 +3114,8 @@
       "fill_date": "2026-09-29",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.84,
-      "excess_pct": 11.69
+      "bench_return_pct": -3.87,
+      "excess_pct": 11.65
     },
     {
       "outlook": "",
@@ -3130,8 +3130,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 87.77999877929688,
-      "return_pct": 2.76,
+      "current_price": 87.66000366210938,
+      "return_pct": 2.62,
       "days": 62,
       "status": "保有中",
       "held_at_entry": false,
@@ -3140,8 +3140,8 @@
       "fill_date": "2026-10-02",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.17,
-      "excess_pct": 6.93
+      "bench_return_pct": -4.21,
+      "excess_pct": 6.83
     },
     {
       "outlook": "",
@@ -3156,8 +3156,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 52.47999954223633,
-      "return_pct": 5.21,
+      "current_price": 52.810001373291016,
+      "return_pct": 5.87,
       "days": 62,
       "status": "保有中",
       "held_at_entry": false,
@@ -3166,8 +3166,8 @@
       "fill_date": "2026-10-02",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.17,
-      "excess_pct": 9.38
+      "bench_return_pct": -4.21,
+      "excess_pct": 10.08
     },
     {
       "outlook": "",
@@ -3182,8 +3182,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 155.66000366210938,
-      "return_pct": -10.95,
+      "current_price": 151.82000732421875,
+      "return_pct": -13.15,
       "days": 59,
       "status": "保有中",
       "held_at_entry": false,
@@ -3192,8 +3192,8 @@
       "fill_date": "2026-10-05",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.23,
-      "excess_pct": -6.72
+      "bench_return_pct": -4.26,
+      "excess_pct": -8.88
     },
     {
       "outlook": "",
@@ -3208,8 +3208,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 14.430000305175781,
-      "return_pct": 17.22,
+      "current_price": 14.640000343322754,
+      "return_pct": 18.93,
       "days": 59,
       "status": "保有中",
       "held_at_entry": false,
@@ -3218,8 +3218,8 @@
       "fill_date": "2026-10-05",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.23,
-      "excess_pct": 21.45
+      "bench_return_pct": -4.26,
+      "excess_pct": 23.19
     },
     {
       "outlook": "",
@@ -3234,8 +3234,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 456.1700134277344,
-      "return_pct": -13.18,
+      "current_price": 449.2200012207031,
+      "return_pct": -14.5,
       "days": 59,
       "status": "保有中",
       "held_at_entry": false,
@@ -3244,8 +3244,8 @@
       "fill_date": "2026-10-05",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.23,
-      "excess_pct": -8.95
+      "bench_return_pct": -4.26,
+      "excess_pct": -10.24
     },
     {
       "outlook": "",
@@ -3260,8 +3260,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 170.64999389648438,
-      "return_pct": 10.9,
+      "current_price": 166.8000030517578,
+      "return_pct": 8.4,
       "days": 59,
       "status": "保有中",
       "held_at_entry": false,
@@ -3270,8 +3270,8 @@
       "fill_date": "2026-10-05",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.23,
-      "excess_pct": 15.12
+      "bench_return_pct": -4.26,
+      "excess_pct": 12.66
     },
     {
       "outlook": "",
@@ -3286,8 +3286,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1958.5,
-      "return_pct": 5.52,
+      "current_price": 1970.5,
+      "return_pct": 6.17,
       "days": 58,
       "status": "保有中",
       "held_at_entry": false,
@@ -3296,8 +3296,8 @@
       "fill_date": "2026-10-06",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -5.99,
-      "excess_pct": 11.52
+      "bench_return_pct": -5.79,
+      "excess_pct": 11.96
     },
     {
       "outlook": "",
@@ -3312,8 +3312,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 101.52999877929688,
-      "return_pct": 0.52,
+      "current_price": 101.77999877929688,
+      "return_pct": 0.77,
       "days": 58,
       "status": "保有中",
       "held_at_entry": false,
@@ -3322,8 +3322,8 @@
       "fill_date": "2026-10-06",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -5.15,
-      "excess_pct": 5.67
+      "bench_return_pct": -5.18,
+      "excess_pct": 5.96
     },
     {
       "outlook": "",
@@ -3338,8 +3338,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 176.3000030517578,
-      "return_pct": 8.49,
+      "current_price": 177.2899932861328,
+      "return_pct": 9.1,
       "days": 58,
       "status": "保有中",
       "held_at_entry": false,
@@ -3348,8 +3348,8 @@
       "fill_date": "2026-10-06",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -5.15,
-      "excess_pct": 13.64
+      "bench_return_pct": -5.18,
+      "excess_pct": 14.29
     },
     {
       "outlook": "",
@@ -3364,8 +3364,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 182.5399932861328,
-      "return_pct": -6.97,
+      "current_price": 182.8800048828125,
+      "return_pct": -6.8,
       "days": 58,
       "status": "保有中",
       "held_at_entry": false,
@@ -3374,8 +3374,8 @@
       "fill_date": "2026-10-06",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -5.15,
-      "excess_pct": -1.82
+      "bench_return_pct": -5.18,
+      "excess_pct": -1.61
     },
     {
       "outlook": "",
@@ -3390,8 +3390,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1775.0,
-      "return_pct": 11.15,
+      "current_price": 1794.0,
+      "return_pct": 12.34,
       "days": 57,
       "status": "保有中",
       "held_at_entry": true,
@@ -3400,8 +3400,8 @@
       "fill_date": "2026-10-07",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -6.38,
-      "excess_pct": 17.52
+      "bench_return_pct": -6.17,
+      "excess_pct": 18.51
     },
     {
       "outlook": "",
@@ -3416,8 +3416,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 12870.0,
-      "return_pct": 11.33,
+      "current_price": 12935.0,
+      "return_pct": 11.89,
       "days": 57,
       "status": "保有中",
       "held_at_entry": false,
@@ -3426,8 +3426,8 @@
       "fill_date": "2026-10-07",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -6.38,
-      "excess_pct": 17.71
+      "bench_return_pct": -6.17,
+      "excess_pct": 18.07
     },
     {
       "outlook": "",
@@ -3442,8 +3442,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 136.49000549316406,
-      "return_pct": 5.72,
+      "current_price": 136.05999755859375,
+      "return_pct": 5.38,
       "days": 57,
       "status": "保有中",
       "held_at_entry": false,
@@ -3452,8 +3452,8 @@
       "fill_date": "2026-10-07",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.99,
-      "excess_pct": 10.7
+      "bench_return_pct": -5.03,
+      "excess_pct": 10.41
     },
     {
       "outlook": "",
@@ -3468,8 +3468,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 24.479999542236328,
-      "return_pct": 7.65,
+      "current_price": 24.510000228881836,
+      "return_pct": 7.78,
       "days": 57,
       "status": "保有中",
       "held_at_entry": false,
@@ -3478,8 +3478,8 @@
       "fill_date": "2026-10-07",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.99,
-      "excess_pct": 12.64
+      "bench_return_pct": -5.03,
+      "excess_pct": 12.81
     },
     {
       "outlook": "",
@@ -3494,8 +3494,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 554.9500122070312,
-      "return_pct": 14.52,
+      "current_price": 565.6099853515625,
+      "return_pct": 16.72,
       "days": 57,
       "status": "保有中",
       "held_at_entry": false,
@@ -3504,8 +3504,8 @@
       "fill_date": "2026-10-07",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.99,
-      "excess_pct": 19.51
+      "bench_return_pct": -5.03,
+      "excess_pct": 21.75
     },
     {
       "outlook": "",
@@ -3520,8 +3520,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 123.52999877929688,
-      "return_pct": 7.97,
+      "current_price": 122.79000091552734,
+      "return_pct": 7.32,
       "days": 57,
       "status": "保有中",
       "held_at_entry": false,
@@ -3530,8 +3530,8 @@
       "fill_date": "2026-10-07",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.99,
-      "excess_pct": 12.96
+      "bench_return_pct": -5.03,
+      "excess_pct": 12.35
     },
     {
       "outlook": "",
@@ -3546,8 +3546,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 427.82000732421875,
-      "return_pct": 54.96,
+      "current_price": 422.3699951171875,
+      "return_pct": 52.99,
       "days": 56,
       "status": "保有中",
       "held_at_entry": false,
@@ -3556,8 +3556,8 @@
       "fill_date": "2026-10-08",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.81,
-      "excess_pct": 59.77
+      "bench_return_pct": -4.85,
+      "excess_pct": 57.84
     },
     {
       "outlook": "",
@@ -3572,8 +3572,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 4377.0,
-      "return_pct": 18.46,
+      "current_price": 4360.0,
+      "return_pct": 18.0,
       "days": 55,
       "status": "保有中",
       "held_at_entry": false,
@@ -3582,8 +3582,8 @@
       "fill_date": "2026-10-09",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -4.2,
-      "excess_pct": 22.65
+      "bench_return_pct": -3.99,
+      "excess_pct": 21.98
     },
     {
       "outlook": "",
@@ -3598,8 +3598,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 2335.5,
-      "return_pct": 7.88,
+      "current_price": 2317.5,
+      "return_pct": 7.04,
       "days": 55,
       "status": "保有中",
       "held_at_entry": false,
@@ -3608,8 +3608,8 @@
       "fill_date": "2026-10-09",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -4.2,
-      "excess_pct": 12.07
+      "bench_return_pct": -3.99,
+      "excess_pct": 11.03
     },
     {
       "outlook": "",
@@ -3624,8 +3624,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1524.0,
-      "return_pct": 5.43,
+      "current_price": 1513.5,
+      "return_pct": 4.7,
       "days": 55,
       "status": "保有中",
       "held_at_entry": false,
@@ -3634,8 +3634,8 @@
       "fill_date": "2026-10-09",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -4.2,
-      "excess_pct": 9.63
+      "bench_return_pct": -3.99,
+      "excess_pct": 8.69
     },
     {
       "outlook": "",
@@ -3650,8 +3650,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 302.5899963378906,
-      "return_pct": 13.91,
+      "current_price": 306.5199890136719,
+      "return_pct": 15.39,
       "days": 55,
       "status": "保有中",
       "held_at_entry": false,
@@ -3660,8 +3660,8 @@
       "fill_date": "2026-10-09",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.91,
-      "excess_pct": 18.82
+      "bench_return_pct": -4.95,
+      "excess_pct": 20.34
     },
     {
       "outlook": "",
@@ -3676,8 +3676,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 38.34000015258789,
-      "return_pct": 17.93,
+      "current_price": 38.0099983215332,
+      "return_pct": 16.92,
       "days": 55,
       "status": "保有中",
       "held_at_entry": false,
@@ -3686,8 +3686,8 @@
       "fill_date": "2026-10-09",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.91,
-      "excess_pct": 22.84
+      "bench_return_pct": -4.95,
+      "excess_pct": 21.86
     },
     {
       "outlook": "",
@@ -3702,8 +3702,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1775.0,
-      "return_pct": 11.92,
+      "current_price": 1794.0,
+      "return_pct": 13.11,
       "days": 54,
       "status": "保有中",
       "held_at_entry": true,
@@ -3712,8 +3712,8 @@
       "fill_date": "2026-10-13",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -4.62,
-      "excess_pct": 16.54
+      "bench_return_pct": -4.41,
+      "excess_pct": 17.52
     },
     {
       "outlook": "",
@@ -3728,8 +3728,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 44.31999969482422,
-      "return_pct": 2.83,
+      "current_price": 44.09000015258789,
+      "return_pct": 2.3,
       "days": 54,
       "status": "保有中",
       "held_at_entry": false,
@@ -3738,8 +3738,8 @@
       "fill_date": "2026-10-12",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -5.23,
-      "excess_pct": 8.06
+      "bench_return_pct": -5.27,
+      "excess_pct": 7.57
     },
     {
       "outlook": "",
@@ -3754,8 +3754,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 96.31999969482422,
-      "return_pct": 6.29,
+      "current_price": 96.16000366210938,
+      "return_pct": 6.11,
       "days": 54,
       "status": "保有中",
       "held_at_entry": false,
@@ -3764,8 +3764,8 @@
       "fill_date": "2026-10-12",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -5.23,
-      "excess_pct": 11.52
+      "bench_return_pct": -5.27,
+      "excess_pct": 11.38
     },
     {
       "outlook": "",
@@ -3780,8 +3780,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 37.86000061035156,
-      "return_pct": 3.73,
+      "current_price": 36.380001068115234,
+      "return_pct": -0.33,
       "days": 51,
       "status": "保有中",
       "held_at_entry": false,
@@ -3790,8 +3790,8 @@
       "fill_date": "2026-10-13",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -5.02,
-      "excess_pct": 8.74
+      "bench_return_pct": -5.05,
+      "excess_pct": 4.73
     },
     {
       "outlook": "",
@@ -3806,8 +3806,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 83.83000183105469,
-      "return_pct": 11.51,
+      "current_price": 82.2699966430664,
+      "return_pct": 9.43,
       "days": 50,
       "status": "保有中",
       "held_at_entry": false,
@@ -3816,8 +3816,8 @@
       "fill_date": "2026-10-14",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.76,
-      "excess_pct": 16.26
+      "bench_return_pct": -4.8,
+      "excess_pct": 14.23
     },
     {
       "outlook": "",
@@ -3832,8 +3832,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 41.59000015258789,
-      "return_pct": 1.86,
+      "current_price": 41.20000076293945,
+      "return_pct": 0.91,
       "days": 50,
       "status": "保有中",
       "held_at_entry": false,
@@ -3858,8 +3858,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 80.26000213623047,
-      "return_pct": 3.04,
+      "current_price": 79.51000213623047,
+      "return_pct": 2.08,
       "days": 48,
       "status": "保有中",
       "held_at_entry": false,
@@ -3868,8 +3868,8 @@
       "fill_date": "2026-10-16",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.4,
-      "excess_pct": 7.45
+      "bench_return_pct": -4.44,
+      "excess_pct": 6.52
     },
     {
       "outlook": "",
@@ -3884,8 +3884,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 150.77999877929688,
-      "return_pct": -9.83,
+      "current_price": 151.39999389648438,
+      "return_pct": -9.46,
       "days": 48,
       "status": "保有中",
       "held_at_entry": false,
@@ -3894,8 +3894,8 @@
       "fill_date": "2026-10-16",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.4,
-      "excess_pct": -5.42
+      "bench_return_pct": -4.44,
+      "excess_pct": -5.01
     },
     {
       "outlook": "",
@@ -3910,8 +3910,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 202.72999572753906,
-      "return_pct": 14.55,
+      "current_price": 203.77999877929688,
+      "return_pct": 15.14,
       "days": 48,
       "status": "保有中",
       "held_at_entry": false,
@@ -3920,8 +3920,8 @@
       "fill_date": "2026-10-16",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.4,
-      "excess_pct": 18.95
+      "bench_return_pct": -4.44,
+      "excess_pct": 19.59
     },
     {
       "outlook": "",
@@ -3936,8 +3936,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 20.709999084472656,
-      "return_pct": 6.26,
+      "current_price": 20.610000610351562,
+      "return_pct": 5.75,
       "days": 47,
       "status": "保有中",
       "held_at_entry": false,
@@ -3946,8 +3946,8 @@
       "fill_date": "2026-10-16",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.4,
-      "excess_pct": 10.66
+      "bench_return_pct": -4.44,
+      "excess_pct": 10.19
     },
     {
       "outlook": "",
@@ -3962,8 +3962,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 225.17999267578125,
-      "return_pct": 1.91,
+      "current_price": 227.92999267578125,
+      "return_pct": 3.15,
       "days": 45,
       "status": "保有中",
       "held_at_entry": false,
@@ -3988,8 +3988,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 3309.0,
-      "return_pct": 15.7,
+      "current_price": 3291.0,
+      "return_pct": 15.07,
       "days": 44,
       "status": "保有中",
       "held_at_entry": false,
@@ -3998,8 +3998,8 @@
       "fill_date": "2026-10-20",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -3.57,
-      "excess_pct": 19.27
+      "bench_return_pct": -3.36,
+      "excess_pct": 18.43
     },
     {
       "outlook": "",
@@ -4014,8 +4014,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 44890.0,
-      "return_pct": -16.87,
+      "current_price": 46360.0,
+      "return_pct": -14.15,
       "days": 42,
       "status": "保有中",
       "held_at_entry": false,
@@ -4024,8 +4024,8 @@
       "fill_date": "2026-10-22",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -3.57,
-      "excess_pct": -13.3
+      "bench_return_pct": -3.36,
+      "excess_pct": -10.79
     },
     {
       "outlook": "",
@@ -4040,8 +4040,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 96.5,
-      "return_pct": 8.55,
+      "current_price": 94.97000122070312,
+      "return_pct": 6.83,
       "days": 41,
       "status": "保有中",
       "held_at_entry": false,
@@ -4066,8 +4066,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 202.64999389648438,
-      "return_pct": -0.47,
+      "current_price": 202.97000122070312,
+      "return_pct": -0.31,
       "days": 41,
       "status": "保有中",
       "held_at_entry": false,
@@ -4092,8 +4092,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 3443.0,
-      "return_pct": 12.08,
+      "current_price": 3409.0,
+      "return_pct": 10.97,
       "days": 40,
       "status": "保有中",
       "held_at_entry": true,
@@ -4102,8 +4102,8 @@
       "fill_date": "2026-10-26",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -1.25,
-      "excess_pct": 13.33
+      "bench_return_pct": -1.03,
+      "excess_pct": 12.0
     },
     {
       "outlook": "",
@@ -4118,8 +4118,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 20.709999084472656,
-      "return_pct": 4.65,
+      "current_price": 20.610000610351562,
+      "return_pct": 4.14,
       "days": 40,
       "status": "保有中",
       "held_at_entry": false,
@@ -4128,8 +4128,8 @@
       "fill_date": "2026-10-23",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.05,
-      "excess_pct": 7.7
+      "bench_return_pct": -3.09,
+      "excess_pct": 7.23
     },
     {
       "outlook": "",
@@ -4144,8 +4144,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 195.7100067138672,
-      "return_pct": 8.37,
+      "current_price": 198.8800048828125,
+      "return_pct": 10.12,
       "days": 37,
       "status": "保有中",
       "held_at_entry": false,
@@ -4154,8 +4154,8 @@
       "fill_date": "2026-10-27",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.83,
-      "excess_pct": 12.2
+      "bench_return_pct": -3.87,
+      "excess_pct": 13.99
     },
     {
       "outlook": "",
@@ -4170,8 +4170,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 80.88999938964844,
-      "return_pct": -9.62,
+      "current_price": 79.05000305175781,
+      "return_pct": -11.68,
       "days": 36,
       "status": "保有中",
       "held_at_entry": false,
@@ -4180,8 +4180,8 @@
       "fill_date": "2026-10-28",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.28,
-      "excess_pct": -5.34
+      "bench_return_pct": -4.32,
+      "excess_pct": -7.35
     },
     {
       "outlook": "",
@@ -4196,8 +4196,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 152.66000366210938,
-      "return_pct": -1.86,
+      "current_price": 146.9600067138672,
+      "return_pct": -5.53,
       "days": 36,
       "status": "保有中",
       "held_at_entry": false,
@@ -4206,8 +4206,8 @@
       "fill_date": "2026-10-28",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.28,
-      "excess_pct": 2.42
+      "bench_return_pct": -4.32,
+      "excess_pct": -1.21
     },
     {
       "outlook": "",
@@ -4222,8 +4222,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 207.13999938964844,
-      "return_pct": -15.46,
+      "current_price": 199.11000061035156,
+      "return_pct": -18.73,
       "days": 36,
       "status": "保有中",
       "held_at_entry": false,
@@ -4232,8 +4232,8 @@
       "fill_date": "2026-10-28",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.28,
-      "excess_pct": -11.17
+      "bench_return_pct": -4.32,
+      "excess_pct": -14.41
     },
     {
       "outlook": "",
@@ -4248,8 +4248,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1425.77001953125,
-      "return_pct": 16.47,
+      "current_price": 1371.5999755859375,
+      "return_pct": 12.05,
       "days": 36,
       "status": "保有中",
       "held_at_entry": false,
@@ -4258,8 +4258,8 @@
       "fill_date": "2026-10-28",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.28,
-      "excess_pct": 20.75
+      "bench_return_pct": -4.32,
+      "excess_pct": 16.37
     },
     {
       "outlook": "",
@@ -4274,8 +4274,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 38.310001373291016,
-      "return_pct": -12.55,
+      "current_price": 37.209999084472656,
+      "return_pct": -15.07,
       "days": 36,
       "status": "保有中",
       "held_at_entry": false,
@@ -4284,8 +4284,8 @@
       "fill_date": "2026-10-28",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.28,
-      "excess_pct": -8.27
+      "bench_return_pct": -4.32,
+      "excess_pct": -10.74
     },
     {
       "outlook": "",
@@ -4300,8 +4300,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 119.77999877929688,
-      "return_pct": -1.23,
+      "current_price": 117.1500015258789,
+      "return_pct": -3.4,
       "days": 36,
       "status": "保有中",
       "held_at_entry": false,
@@ -4310,8 +4310,8 @@
       "fill_date": "2026-10-28",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.28,
-      "excess_pct": 3.05
+      "bench_return_pct": -4.32,
+      "excess_pct": 0.92
     },
     {
       "outlook": "",
@@ -4326,8 +4326,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 95.79000091552734,
-      "return_pct": 11.64,
+      "current_price": 93.86000061035156,
+      "return_pct": 9.39,
       "days": 36,
       "status": "保有中",
       "held_at_entry": false,
@@ -4336,8 +4336,8 @@
       "fill_date": "2026-10-28",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.28,
-      "excess_pct": 15.93
+      "bench_return_pct": -4.32,
+      "excess_pct": 13.72
     },
     {
       "outlook": "",
@@ -4352,8 +4352,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 802.719970703125,
-      "return_pct": -8.4,
+      "current_price": 819.280029296875,
+      "return_pct": -6.52,
       "days": 36,
       "status": "保有中",
       "held_at_entry": false,
@@ -4362,8 +4362,8 @@
       "fill_date": "2026-10-28",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.28,
-      "excess_pct": -4.12
+      "bench_return_pct": -4.32,
+      "excess_pct": -2.19
     },
     {
       "outlook": "",
@@ -4378,8 +4378,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 83.80999755859375,
-      "return_pct": 1.12,
+      "current_price": 81.86000061035156,
+      "return_pct": -1.23,
       "days": 36,
       "status": "保有中",
       "held_at_entry": false,
@@ -4388,8 +4388,8 @@
       "fill_date": "2026-10-28",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -4.28,
-      "excess_pct": 5.41
+      "bench_return_pct": -4.32,
+      "excess_pct": 3.09
     },
     {
       "outlook": "",
@@ -4404,8 +4404,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 2548.5,
-      "return_pct": -8.66,
+      "current_price": 2575.5,
+      "return_pct": -7.69,
       "days": 35,
       "status": "保有中",
       "held_at_entry": false,
@@ -4414,8 +4414,8 @@
       "fill_date": "2026-10-29",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -2.12,
-      "excess_pct": -6.54
+      "bench_return_pct": -1.91,
+      "excess_pct": -5.78
     },
     {
       "outlook": "",
@@ -4430,8 +4430,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 60860.0,
-      "return_pct": -6.11,
+      "current_price": 62020.0,
+      "return_pct": -4.32,
       "days": 35,
       "status": "保有中",
       "held_at_entry": false,
@@ -4440,8 +4440,8 @@
       "fill_date": "2026-10-29",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -2.12,
-      "excess_pct": -3.99
+      "bench_return_pct": -1.91,
+      "excess_pct": -2.41
     },
     {
       "outlook": "",
@@ -4456,8 +4456,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 118.16999816894531,
-      "return_pct": -8.37,
+      "current_price": 115.7300033569336,
+      "return_pct": -10.26,
       "days": 35,
       "status": "保有中",
       "held_at_entry": false,
@@ -4466,8 +4466,8 @@
       "fill_date": "2026-10-29",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.84,
-      "excess_pct": -4.53
+      "bench_return_pct": -3.87,
+      "excess_pct": -6.38
     },
     {
       "outlook": "",
@@ -4482,8 +4482,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 299.9800109863281,
-      "return_pct": 4.57,
+      "current_price": 291.6300048828125,
+      "return_pct": 1.66,
       "days": 35,
       "status": "保有中",
       "held_at_entry": false,
@@ -4492,8 +4492,8 @@
       "fill_date": "2026-10-29",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.84,
-      "excess_pct": 8.4
+      "bench_return_pct": -3.87,
+      "excess_pct": 5.53
     },
     {
       "outlook": "",
@@ -4508,8 +4508,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 296.6000061035156,
-      "return_pct": 4.5,
+      "current_price": 288.489990234375,
+      "return_pct": 1.64,
       "days": 35,
       "status": "保有中",
       "held_at_entry": false,
@@ -4518,8 +4518,8 @@
       "fill_date": "2026-10-29",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.84,
-      "excess_pct": 8.33
+      "bench_return_pct": -3.87,
+      "excess_pct": 5.51
     },
     {
       "outlook": "",
@@ -4534,8 +4534,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 12.319999694824219,
-      "return_pct": 4.67,
+      "current_price": 11.470000267028809,
+      "return_pct": -2.55,
       "days": 35,
       "status": "保有中",
       "held_at_entry": false,
@@ -4544,8 +4544,8 @@
       "fill_date": "2026-10-29",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -3.84,
-      "excess_pct": 8.51
+      "bench_return_pct": -3.87,
+      "excess_pct": 1.33
     },
     {
       "outlook": "",
@@ -4560,8 +4560,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 25.350000381469727,
-      "return_pct": 10.84,
+      "current_price": 25.290000915527344,
+      "return_pct": 10.58,
       "days": 34,
       "status": "保有中",
       "held_at_entry": false,
@@ -4570,8 +4570,8 @@
       "fill_date": "2026-10-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.97,
-      "excess_pct": 13.82
+      "bench_return_pct": -3.01,
+      "excess_pct": 13.59
     },
     {
       "outlook": "",
@@ -4586,8 +4586,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1524.0,
-      "return_pct": -3.57,
+      "current_price": 1513.5,
+      "return_pct": -4.24,
       "days": 34,
       "status": "保有中",
       "held_at_entry": false,
@@ -4596,8 +4596,8 @@
       "fill_date": "2026-10-30",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -2.21,
-      "excess_pct": -1.36
+      "bench_return_pct": -2.0,
+      "excess_pct": -2.24
     },
     {
       "outlook": "",
@@ -4612,8 +4612,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 170.30999755859375,
-      "return_pct": 13.54,
+      "current_price": 173.6199951171875,
+      "return_pct": 15.75,
       "days": 34,
       "status": "保有中",
       "held_at_entry": false,
@@ -4622,8 +4622,8 @@
       "fill_date": "2026-10-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.97,
-      "excess_pct": 16.51
+      "bench_return_pct": -3.01,
+      "excess_pct": 18.76
     },
     {
       "outlook": "",
@@ -4638,8 +4638,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 34.34000015258789,
-      "return_pct": 19.11,
+      "current_price": 33.41999816894531,
+      "return_pct": 15.92,
       "days": 34,
       "status": "保有中",
       "held_at_entry": false,
@@ -4648,8 +4648,8 @@
       "fill_date": "2026-10-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.97,
-      "excess_pct": 22.09
+      "bench_return_pct": -3.01,
+      "excess_pct": 18.93
     },
     {
       "outlook": "",
@@ -4664,8 +4664,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 4074.0,
-      "return_pct": 6.57,
+      "current_price": 3977.0,
+      "return_pct": 4.03,
       "days": 33,
       "status": "保有中",
       "held_at_entry": false,
@@ -4674,8 +4674,8 @@
       "fill_date": "2026-11-02",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -0.75,
-      "excess_pct": 7.31
+      "bench_return_pct": -0.53,
+      "excess_pct": 4.56
     },
     {
       "outlook": "",
@@ -4690,8 +4690,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 3476.0,
-      "return_pct": 6.86,
+      "current_price": 3466.0,
+      "return_pct": 6.55,
       "days": 30,
       "status": "保有中",
       "held_at_entry": false,
@@ -4700,8 +4700,8 @@
       "fill_date": "2026-11-04",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -0.89,
-      "excess_pct": 7.75
+      "bench_return_pct": -0.68,
+      "excess_pct": 7.22
     },
     {
       "outlook": "",
@@ -4716,8 +4716,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 150.77999877929688,
-      "return_pct": -2.72,
+      "current_price": 151.39999389648438,
+      "return_pct": -2.32,
       "days": 30,
       "status": "保有中",
       "held_at_entry": false,
@@ -4726,8 +4726,8 @@
       "fill_date": "2026-11-03",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.97,
-      "excess_pct": -0.75
+      "bench_return_pct": -2.01,
+      "excess_pct": -0.31
     },
     {
       "outlook": "",
@@ -4742,8 +4742,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 65.95999908447266,
-      "return_pct": -1.18,
+      "current_price": 66.12999725341797,
+      "return_pct": -0.92,
       "days": 30,
       "status": "保有中",
       "held_at_entry": false,
@@ -4752,8 +4752,8 @@
       "fill_date": "2026-11-03",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.97,
-      "excess_pct": 0.79
+      "bench_return_pct": -2.01,
+      "excess_pct": 1.09
     },
     {
       "outlook": "",
@@ -4768,8 +4768,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 170.30999755859375,
-      "return_pct": 6.71,
+      "current_price": 173.6199951171875,
+      "return_pct": 8.78,
       "days": 30,
       "status": "保有中",
       "held_at_entry": false,
@@ -4778,8 +4778,8 @@
       "fill_date": "2026-11-03",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.97,
-      "excess_pct": 8.68
+      "bench_return_pct": -2.01,
+      "excess_pct": 10.79
     },
     {
       "outlook": "",
@@ -4794,8 +4794,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1775.0,
-      "return_pct": 0.68,
+      "current_price": 1794.0,
+      "return_pct": 1.76,
       "days": 27,
       "status": "保有中",
       "held_at_entry": true,
@@ -4804,8 +4804,8 @@
       "fill_date": "2026-11-06",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 4.79,
-      "excess_pct": -4.11
+      "bench_return_pct": 5.02,
+      "excess_pct": -3.26
     },
     {
       "outlook": "",
@@ -4820,8 +4820,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1958.5,
-      "return_pct": 1.06,
+      "current_price": 1970.5,
+      "return_pct": 1.68,
       "days": 23,
       "status": "保有中",
       "held_at_entry": false,
@@ -4830,8 +4830,8 @@
       "fill_date": "2026-11-10",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 0.22,
-      "excess_pct": 0.84
+      "bench_return_pct": 0.44,
+      "excess_pct": 1.24
     },
     {
       "outlook": "",
@@ -4846,8 +4846,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 3601.0,
-      "return_pct": 3.57,
+      "current_price": 3643.0,
+      "return_pct": 4.77,
       "days": 23,
       "status": "保有中",
       "held_at_entry": false,
@@ -4856,8 +4856,8 @@
       "fill_date": "2026-11-10",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 0.22,
-      "excess_pct": 3.35
+      "bench_return_pct": 0.44,
+      "excess_pct": 4.34
     },
     {
       "outlook": "",
@@ -4872,8 +4872,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 153.6699981689453,
-      "return_pct": 2.47,
+      "current_price": 153.9199981689453,
+      "return_pct": 2.63,
       "days": 23,
       "status": "保有中",
       "held_at_entry": false,
@@ -4882,8 +4882,8 @@
       "fill_date": "2026-11-10",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.45,
-      "excess_pct": 3.92
+      "bench_return_pct": -1.49,
+      "excess_pct": 4.12
     },
     {
       "outlook": "",
@@ -4898,8 +4898,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 296.1099853515625,
-      "return_pct": 12.37,
+      "current_price": 291.3399963378906,
+      "return_pct": 10.56,
       "days": 23,
       "status": "保有中",
       "held_at_entry": false,
@@ -4908,8 +4908,8 @@
       "fill_date": "2026-11-10",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.45,
-      "excess_pct": 13.82
+      "bench_return_pct": -1.49,
+      "excess_pct": 12.05
     },
     {
       "outlook": "",
@@ -4924,8 +4924,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 580.3499755859375,
-      "return_pct": -9.53,
+      "current_price": 587.3200073242188,
+      "return_pct": -8.45,
       "days": 23,
       "status": "保有中",
       "held_at_entry": false,
@@ -4934,8 +4934,8 @@
       "fill_date": "2026-11-11",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.4,
-      "excess_pct": -7.13
+      "bench_return_pct": -2.44,
+      "excess_pct": -6.0
     },
     {
       "outlook": "",
@@ -4950,8 +4950,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 101.52999877929688,
-      "return_pct": 7.0,
+      "current_price": 101.77999877929688,
+      "return_pct": 7.26,
       "days": 23,
       "status": "保有中",
       "held_at_entry": false,
@@ -4960,8 +4960,8 @@
       "fill_date": "2026-11-10",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.45,
-      "excess_pct": 8.45
+      "bench_return_pct": -1.49,
+      "excess_pct": 8.75
     },
     {
       "outlook": "",
@@ -4976,8 +4976,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 341.8599853515625,
-      "return_pct": 7.94,
+      "current_price": 340.3599853515625,
+      "return_pct": 7.47,
       "days": 23,
       "status": "保有中",
       "held_at_entry": true,
@@ -4986,8 +4986,8 @@
       "fill_date": "2026-11-10",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.45,
-      "excess_pct": 9.39
+      "bench_return_pct": -1.49,
+      "excess_pct": 8.96
     },
     {
       "outlook": "",
@@ -5002,8 +5002,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 265.8599853515625,
-      "return_pct": 23.71,
+      "current_price": 260.6400146484375,
+      "return_pct": 21.28,
       "days": 23,
       "status": "保有中",
       "held_at_entry": false,
@@ -5012,8 +5012,8 @@
       "fill_date": "2026-11-10",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.45,
-      "excess_pct": 25.16
+      "bench_return_pct": -1.49,
+      "excess_pct": 22.77
     },
     {
       "outlook": "",
@@ -5028,8 +5028,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 62.540000915527344,
-      "return_pct": 7.9,
+      "current_price": 60.5,
+      "return_pct": 4.38,
       "days": 23,
       "status": "保有中",
       "held_at_entry": false,
@@ -5038,8 +5038,8 @@
       "fill_date": "2026-11-10",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.45,
-      "excess_pct": 9.35
+      "bench_return_pct": -1.49,
+      "excess_pct": 5.87
     },
     {
       "outlook": "",
@@ -5054,8 +5054,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 230.5399932861328,
-      "return_pct": 26.88,
+      "current_price": 229.94000244140625,
+      "return_pct": 26.55,
       "days": 23,
       "status": "保有中",
       "held_at_entry": false,
@@ -5064,8 +5064,8 @@
       "fill_date": "2026-11-10",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.45,
-      "excess_pct": 28.33
+      "bench_return_pct": -1.49,
+      "excess_pct": 28.04
     },
     {
       "outlook": "",
@@ -5080,8 +5080,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 300.2900085449219,
-      "return_pct": -2.38,
+      "current_price": 298.8699951171875,
+      "return_pct": -2.84,
       "days": 23,
       "status": "保有中",
       "held_at_entry": false,
@@ -5090,8 +5090,8 @@
       "fill_date": "2026-11-11",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.4,
-      "excess_pct": 0.03
+      "bench_return_pct": -2.44,
+      "excess_pct": -0.39
     },
     {
       "outlook": "",
@@ -5106,8 +5106,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 72.41999816894531,
-      "return_pct": 7.45,
+      "current_price": 69.76000213623047,
+      "return_pct": 3.5,
       "days": 23,
       "status": "保有中",
       "held_at_entry": false,
@@ -5116,8 +5116,8 @@
       "fill_date": "2026-11-10",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.45,
-      "excess_pct": 8.9
+      "bench_return_pct": -1.49,
+      "excess_pct": 4.99
     },
     {
       "outlook": "",
@@ -5132,8 +5132,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 119.77999877929688,
-      "return_pct": -7.41,
+      "current_price": 117.1500015258789,
+      "return_pct": -9.45,
       "days": 23,
       "status": "保有中",
       "held_at_entry": false,
@@ -5142,8 +5142,8 @@
       "fill_date": "2026-11-11",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.4,
-      "excess_pct": -5.01
+      "bench_return_pct": -2.44,
+      "excess_pct": -7.0
     },
     {
       "outlook": "",
@@ -5158,8 +5158,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 93.56999969482422,
-      "return_pct": -6.98,
+      "current_price": 94.87000274658203,
+      "return_pct": -5.69,
       "days": 23,
       "status": "保有中",
       "held_at_entry": false,
@@ -5168,8 +5168,8 @@
       "fill_date": "2026-11-10",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.45,
-      "excess_pct": -5.53
+      "bench_return_pct": -1.49,
+      "excess_pct": -4.2
     },
     {
       "outlook": "",
@@ -5184,8 +5184,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 3235.0,
-      "return_pct": -9.94,
+      "current_price": 3135.0,
+      "return_pct": -12.72,
       "days": 22,
       "status": "保有中",
       "held_at_entry": false,
@@ -5194,8 +5194,8 @@
       "fill_date": "2026-11-11",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 0.22,
-      "excess_pct": -10.16
+      "bench_return_pct": 0.44,
+      "excess_pct": -13.16
     },
     {
       "outlook": "",
@@ -5210,8 +5210,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 8605.0,
-      "return_pct": -5.44,
+      "current_price": 8777.0,
+      "return_pct": -3.55,
       "days": 22,
       "status": "保有中",
       "held_at_entry": false,
@@ -5220,8 +5220,8 @@
       "fill_date": "2026-11-11",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 0.22,
-      "excess_pct": -5.66
+      "bench_return_pct": 0.44,
+      "excess_pct": -3.99
     },
     {
       "outlook": "",
@@ -5236,8 +5236,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 5372.0,
-      "return_pct": 8.57,
+      "current_price": 5545.0,
+      "return_pct": 12.07,
       "days": 22,
       "status": "保有中",
       "held_at_entry": false,
@@ -5246,8 +5246,8 @@
       "fill_date": "2026-11-11",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 0.22,
-      "excess_pct": 8.35
+      "bench_return_pct": 0.44,
+      "excess_pct": 11.63
     },
     {
       "outlook": "",
@@ -5272,8 +5272,8 @@
       "fill_date": "2026-11-11",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 0.22,
-      "excess_pct": 6.88
+      "bench_return_pct": 0.44,
+      "excess_pct": 6.66
     },
     {
       "outlook": "",
@@ -5288,8 +5288,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 44.4900016784668,
-      "return_pct": 1.21,
+      "current_price": 44.7599983215332,
+      "return_pct": 1.82,
       "days": 22,
       "status": "保有中",
       "held_at_entry": false,
@@ -5298,8 +5298,8 @@
       "fill_date": "2026-11-11",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.4,
-      "excess_pct": 3.61
+      "bench_return_pct": -2.44,
+      "excess_pct": 4.26
     },
     {
       "outlook": "",
@@ -5314,8 +5314,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 101.68000030517578,
-      "return_pct": 1.91,
+      "current_price": 101.44000244140625,
+      "return_pct": 1.67,
       "days": 22,
       "status": "保有中",
       "held_at_entry": false,
@@ -5324,8 +5324,8 @@
       "fill_date": "2026-11-11",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.4,
-      "excess_pct": 4.32
+      "bench_return_pct": -2.44,
+      "excess_pct": 4.12
     },
     {
       "outlook": "",
@@ -5340,8 +5340,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 55.529998779296875,
-      "return_pct": 1.28,
+      "current_price": 55.310001373291016,
+      "return_pct": 0.88,
       "days": 22,
       "status": "保有中",
       "held_at_entry": false,
@@ -5350,8 +5350,8 @@
       "fill_date": "2026-11-11",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -2.4,
-      "excess_pct": 3.68
+      "bench_return_pct": -2.44,
+      "excess_pct": 3.32
     },
     {
       "outlook": "",
@@ -5366,8 +5366,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1251.0,
-      "return_pct": -1.3,
+      "current_price": 1249.0,
+      "return_pct": -1.46,
       "days": 21,
       "status": "保有中",
       "held_at_entry": false,
@@ -5376,8 +5376,8 @@
       "fill_date": "2026-11-12",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -1.01,
-      "excess_pct": -0.29
+      "bench_return_pct": -0.79,
+      "excess_pct": -0.66
     },
     {
       "outlook": "",
@@ -5392,8 +5392,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 26.709999084472656,
-      "return_pct": -11.76,
+      "current_price": 26.90999984741211,
+      "return_pct": -11.1,
       "days": 21,
       "status": "保有中",
       "held_at_entry": false,
@@ -5402,8 +5402,8 @@
       "fill_date": "2026-11-12",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.94,
-      "excess_pct": -9.82
+      "bench_return_pct": -1.98,
+      "excess_pct": -9.12
     },
     {
       "outlook": "",
@@ -5418,8 +5418,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 4816.0,
-      "return_pct": 5.87,
+      "current_price": 4886.0,
+      "return_pct": 7.41,
       "days": 21,
       "status": "保有中",
       "held_at_entry": false,
@@ -5428,8 +5428,8 @@
       "fill_date": "2026-11-12",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": -1.01,
-      "excess_pct": 6.88
+      "bench_return_pct": -0.79,
+      "excess_pct": 8.2
     },
     {
       "outlook": "",
@@ -5444,8 +5444,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 353.010009765625,
-      "return_pct": 5.03,
+      "current_price": 357.1499938964844,
+      "return_pct": 6.27,
       "days": 21,
       "status": "保有中",
       "held_at_entry": false,
@@ -5454,8 +5454,8 @@
       "fill_date": "2026-11-12",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.94,
-      "excess_pct": 6.98
+      "bench_return_pct": -1.98,
+      "excess_pct": 8.25
     },
     {
       "outlook": "",
@@ -5470,8 +5470,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 49.52000045776367,
-      "return_pct": 1.06,
+      "current_price": 49.20000076293945,
+      "return_pct": 0.41,
       "days": 21,
       "status": "保有中",
       "held_at_entry": false,
@@ -5480,8 +5480,8 @@
       "fill_date": "2026-11-12",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.94,
-      "excess_pct": 3.0
+      "bench_return_pct": -1.98,
+      "excess_pct": 2.39
     },
     {
       "outlook": "",
@@ -5496,8 +5496,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 186.77000427246094,
-      "return_pct": 3.54,
+      "current_price": 187.77000427246094,
+      "return_pct": 4.09,
       "days": 21,
       "status": "保有中",
       "held_at_entry": false,
@@ -5506,8 +5506,8 @@
       "fill_date": "2026-11-12",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.94,
-      "excess_pct": 5.48
+      "bench_return_pct": -1.98,
+      "excess_pct": 6.07
     },
     {
       "outlook": "",
@@ -5522,8 +5522,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 26.709999084472656,
-      "return_pct": -10.07,
+      "current_price": 26.90999984741211,
+      "return_pct": -9.39,
       "days": 19,
       "status": "保有中",
       "held_at_entry": false,
@@ -5532,8 +5532,8 @@
       "fill_date": "2026-11-16",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.46,
-      "excess_pct": -8.61
+      "bench_return_pct": -1.5,
+      "excess_pct": -7.89
     },
     {
       "outlook": "",
@@ -5548,8 +5548,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 351.44000244140625,
-      "return_pct": 12.03,
+      "current_price": 354.95001220703125,
+      "return_pct": 13.15,
       "days": 19,
       "status": "保有中",
       "held_at_entry": false,
@@ -5558,8 +5558,8 @@
       "fill_date": "2026-11-16",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.46,
-      "excess_pct": 13.49
+      "bench_return_pct": -1.5,
+      "excess_pct": 14.65
     },
     {
       "outlook": "",
@@ -5574,8 +5574,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 351.44000244140625,
-      "return_pct": 12.03,
+      "current_price": 354.95001220703125,
+      "return_pct": 13.15,
       "days": 19,
       "status": "保有中",
       "held_at_entry": false,
@@ -5584,8 +5584,8 @@
       "fill_date": "2026-11-16",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": -1.46,
-      "excess_pct": 13.49
+      "bench_return_pct": -1.5,
+      "excess_pct": 14.65
     },
     {
       "outlook": "concern",
@@ -5600,8 +5600,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 6856.0,
-      "return_pct": 3.94,
+      "current_price": 6893.0,
+      "return_pct": 4.5,
       "days": 14,
       "status": "保有中",
       "held_at_entry": false,
@@ -5610,8 +5610,8 @@
       "fill_date": "2026-11-19",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 2.67,
-      "excess_pct": 1.27
+      "bench_return_pct": 2.9,
+      "excess_pct": 1.6
     },
     {
       "outlook": "concern",
@@ -5626,8 +5626,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 6856.0,
-      "return_pct": 3.94,
+      "current_price": 6893.0,
+      "return_pct": 4.5,
       "days": 14,
       "status": "保有中",
       "held_at_entry": false,
@@ -5636,8 +5636,8 @@
       "fill_date": "2026-11-19",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 2.67,
-      "excess_pct": 1.27
+      "bench_return_pct": 2.9,
+      "excess_pct": 1.6
     },
     {
       "outlook": "concern",
@@ -5652,8 +5652,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 38.310001373291016,
-      "return_pct": -1.08,
+      "current_price": 37.209999084472656,
+      "return_pct": -3.92,
       "days": 14,
       "status": "保有中",
       "held_at_entry": true,
@@ -5662,8 +5662,8 @@
       "fill_date": "2026-11-19",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 0.2,
-      "excess_pct": -1.29
+      "bench_return_pct": 0.16,
+      "excess_pct": -4.09
     },
     {
       "outlook": "concern",
@@ -5678,8 +5678,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 38.310001373291016,
-      "return_pct": -1.08,
+      "current_price": 37.209999084472656,
+      "return_pct": -3.92,
       "days": 14,
       "status": "保有中",
       "held_at_entry": true,
@@ -5688,8 +5688,8 @@
       "fill_date": "2026-11-19",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 0.2,
-      "excess_pct": -1.29
+      "bench_return_pct": 0.16,
+      "excess_pct": -4.09
     },
     {
       "outlook": "concern",
@@ -5704,8 +5704,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 4380.0,
-      "return_pct": 5.8,
+      "current_price": 4385.0,
+      "return_pct": 5.92,
       "days": 14,
       "status": "保有中",
       "held_at_entry": false,
@@ -5714,8 +5714,8 @@
       "fill_date": "2026-11-19",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 2.67,
-      "excess_pct": 3.12
+      "bench_return_pct": 2.9,
+      "excess_pct": 3.02
     },
     {
       "outlook": "concern",
@@ -5730,8 +5730,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 4380.0,
-      "return_pct": 5.8,
+      "current_price": 4385.0,
+      "return_pct": 5.92,
       "days": 14,
       "status": "保有中",
       "held_at_entry": false,
@@ -5740,8 +5740,8 @@
       "fill_date": "2026-11-19",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 2.67,
-      "excess_pct": 3.12
+      "bench_return_pct": 2.9,
+      "excess_pct": 3.02
     },
     {
       "outlook": "concern",
@@ -5756,8 +5756,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 38.310001373291016,
-      "return_pct": -1.08,
+      "current_price": 37.209999084472656,
+      "return_pct": -3.92,
       "days": 14,
       "status": "保有中",
       "held_at_entry": true,
@@ -5766,8 +5766,8 @@
       "fill_date": "2026-11-19",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 0.2,
-      "excess_pct": -1.29
+      "bench_return_pct": 0.16,
+      "excess_pct": -4.09
     },
     {
       "outlook": "concern",
@@ -5782,8 +5782,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 83.83000183105469,
-      "return_pct": 1.95,
+      "current_price": 82.2699966430664,
+      "return_pct": 0.05,
       "days": 14,
       "status": "保有中",
       "held_at_entry": false,
@@ -5792,8 +5792,8 @@
       "fill_date": "2026-11-19",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 0.2,
-      "excess_pct": 1.74
+      "bench_return_pct": 0.16,
+      "excess_pct": -0.11
     },
     {
       "outlook": "concern",
@@ -5808,8 +5808,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 101.68000030517578,
-      "return_pct": 2.72,
+      "current_price": 101.44000244140625,
+      "return_pct": 2.48,
       "days": 14,
       "status": "保有中",
       "held_at_entry": false,
@@ -5818,8 +5818,8 @@
       "fill_date": "2026-11-19",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 0.2,
-      "excess_pct": 2.52
+      "bench_return_pct": 0.16,
+      "excess_pct": 2.31
     },
     {
       "outlook": "good",
@@ -5834,8 +5834,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 225.17999267578125,
-      "return_pct": 0.59,
+      "current_price": 227.92999267578125,
+      "return_pct": 1.82,
       "days": 14,
       "status": "保有中",
       "held_at_entry": false,
@@ -5844,8 +5844,8 @@
       "fill_date": "2026-11-19",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 0.2,
-      "excess_pct": 0.39
+      "bench_return_pct": 0.16,
+      "excess_pct": 1.66
     },
     {
       "outlook": "concern",
@@ -5860,8 +5860,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 34590.0,
-      "return_pct": 9.77,
+      "current_price": 36450.0,
+      "return_pct": 15.68,
       "days": 13,
       "status": "保有中",
       "held_at_entry": false,
@@ -5870,8 +5870,8 @@
       "fill_date": "2026-11-20",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 4.26,
-      "excess_pct": 5.51
+      "bench_return_pct": 4.49,
+      "excess_pct": 11.19
     },
     {
       "outlook": "good",
@@ -5886,8 +5886,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 337.2200012207031,
-      "return_pct": 17.5,
+      "current_price": 323.20001220703125,
+      "return_pct": 12.61,
       "days": 9,
       "status": "保有中",
       "held_at_entry": false,
@@ -5896,8 +5896,8 @@
       "fill_date": "2026-11-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 3.23,
-      "excess_pct": 14.27
+      "bench_return_pct": 3.19,
+      "excess_pct": 9.42
     },
     {
       "outlook": "good",
@@ -5912,8 +5912,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 593.6500244140625,
-      "return_pct": 18.4,
+      "current_price": 577.3800048828125,
+      "return_pct": 15.16,
       "days": 9,
       "status": "保有中",
       "held_at_entry": false,
@@ -5922,8 +5922,8 @@
       "fill_date": "2026-11-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 3.23,
-      "excess_pct": 15.17
+      "bench_return_pct": 3.19,
+      "excess_pct": 11.97
     },
     {
       "outlook": "concern",
@@ -5938,8 +5938,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 202.64999389648438,
-      "return_pct": 13.14,
+      "current_price": 202.97000122070312,
+      "return_pct": 13.32,
       "days": 9,
       "status": "保有中",
       "held_at_entry": false,
@@ -5948,8 +5948,8 @@
       "fill_date": "2026-11-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 3.23,
-      "excess_pct": 9.91
+      "bench_return_pct": 3.19,
+      "excess_pct": 10.13
     },
     {
       "outlook": "concern",
@@ -5964,8 +5964,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 345.55999755859375,
-      "return_pct": 3.3,
+      "current_price": 331.2300109863281,
+      "return_pct": -0.98,
       "days": 9,
       "status": "保有中",
       "held_at_entry": false,
@@ -5974,8 +5974,8 @@
       "fill_date": "2026-11-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 3.23,
-      "excess_pct": 0.07
+      "bench_return_pct": 3.19,
+      "excess_pct": -4.18
     },
     {
       "outlook": "good",
@@ -5990,8 +5990,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 184.8699951171875,
-      "return_pct": 11.68,
+      "current_price": 188.0,
+      "return_pct": 13.57,
       "days": 9,
       "status": "保有中",
       "held_at_entry": false,
@@ -6000,8 +6000,8 @@
       "fill_date": "2026-11-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 3.23,
-      "excess_pct": 8.44
+      "bench_return_pct": 3.19,
+      "excess_pct": 10.38
     },
     {
       "outlook": "good",
@@ -6016,8 +6016,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 169.16000366210938,
-      "return_pct": 5.96,
+      "current_price": 175.69000244140625,
+      "return_pct": 10.05,
       "days": 9,
       "status": "保有中",
       "held_at_entry": false,
@@ -6026,8 +6026,8 @@
       "fill_date": "2026-11-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 3.23,
-      "excess_pct": 2.72
+      "bench_return_pct": 3.19,
+      "excess_pct": 6.86
     },
     {
       "outlook": "concern",
@@ -6042,8 +6042,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 590.010009765625,
-      "return_pct": 9.31,
+      "current_price": 586.1599731445312,
+      "return_pct": 8.59,
       "days": 9,
       "status": "保有中",
       "held_at_entry": false,
@@ -6052,8 +6052,8 @@
       "fill_date": "2026-11-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 3.23,
-      "excess_pct": 6.07
+      "bench_return_pct": 3.19,
+      "excess_pct": 5.4
     },
     {
       "outlook": "concern",
@@ -6068,8 +6068,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 46.66999816894531,
-      "return_pct": 10.17,
+      "current_price": 46.130001068115234,
+      "return_pct": 8.9,
       "days": 9,
       "status": "保有中",
       "held_at_entry": false,
@@ -6078,8 +6078,8 @@
       "fill_date": "2026-11-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 3.23,
-      "excess_pct": 6.94
+      "bench_return_pct": 3.19,
+      "excess_pct": 5.71
     },
     {
       "outlook": "concern",
@@ -6094,8 +6094,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 456.1700134277344,
-      "return_pct": 8.56,
+      "current_price": 449.2200012207031,
+      "return_pct": 6.91,
       "days": 9,
       "status": "保有中",
       "held_at_entry": false,
@@ -6104,8 +6104,8 @@
       "fill_date": "2026-11-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 3.23,
-      "excess_pct": 5.33
+      "bench_return_pct": 3.19,
+      "excess_pct": 3.71
     },
     {
       "outlook": "good",
@@ -6120,8 +6120,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 64.41999816894531,
-      "return_pct": 10.68,
+      "current_price": 61.83000183105469,
+      "return_pct": 6.23,
       "days": 9,
       "status": "保有中",
       "held_at_entry": false,
@@ -6130,8 +6130,8 @@
       "fill_date": "2026-11-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 3.23,
-      "excess_pct": 7.44
+      "bench_return_pct": 3.19,
+      "excess_pct": 3.04
     },
     {
       "outlook": "concern",
@@ -6146,8 +6146,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 41.59000015258789,
-      "return_pct": 5.99,
+      "current_price": 41.20000076293945,
+      "return_pct": 4.99,
       "days": 9,
       "status": "保有中",
       "held_at_entry": false,
@@ -6156,8 +6156,8 @@
       "fill_date": "2026-11-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 3.23,
-      "excess_pct": 2.76
+      "bench_return_pct": 3.19,
+      "excess_pct": 1.8
     },
     {
       "outlook": "concern",
@@ -6172,8 +6172,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 41.59000015258789,
-      "return_pct": 5.99,
+      "current_price": 41.20000076293945,
+      "return_pct": 4.99,
       "days": 9,
       "status": "保有中",
       "held_at_entry": false,
@@ -6182,8 +6182,8 @@
       "fill_date": "2026-11-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 3.23,
-      "excess_pct": 2.76
+      "bench_return_pct": 3.19,
+      "excess_pct": 1.8
     },
     {
       "outlook": "concern",
@@ -6198,8 +6198,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 676.8699951171875,
-      "return_pct": 6.53,
+      "current_price": 687.0,
+      "return_pct": 8.12,
       "days": 9,
       "status": "保有中",
       "held_at_entry": false,
@@ -6208,8 +6208,8 @@
       "fill_date": "2026-11-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 3.23,
-      "excess_pct": 3.3
+      "bench_return_pct": 3.19,
+      "excess_pct": 4.93
     },
     {
       "outlook": "good",
@@ -6224,8 +6224,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 53.369998931884766,
-      "return_pct": 3.89,
+      "current_price": 54.630001068115234,
+      "return_pct": 6.35,
       "days": 9,
       "status": "保有中",
       "held_at_entry": false,
@@ -6234,8 +6234,8 @@
       "fill_date": "2026-11-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 3.23,
-      "excess_pct": 0.66
+      "bench_return_pct": 3.19,
+      "excess_pct": 3.15
     },
     {
       "outlook": "good",
@@ -6250,8 +6250,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 53.369998931884766,
-      "return_pct": 3.89,
+      "current_price": 54.630001068115234,
+      "return_pct": 6.35,
       "days": 9,
       "status": "保有中",
       "held_at_entry": false,
@@ -6260,8 +6260,8 @@
       "fill_date": "2026-11-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 3.23,
-      "excess_pct": 0.66
+      "bench_return_pct": 3.19,
+      "excess_pct": 3.15
     },
     {
       "outlook": "concern",
@@ -6276,8 +6276,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 136.49000549316406,
-      "return_pct": 5.79,
+      "current_price": 136.05999755859375,
+      "return_pct": 5.46,
       "days": 9,
       "status": "保有中",
       "held_at_entry": false,
@@ -6286,8 +6286,8 @@
       "fill_date": "2026-11-24",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 3.23,
-      "excess_pct": 2.56
+      "bench_return_pct": 3.19,
+      "excess_pct": 2.26
     },
     {
       "outlook": "concern",
@@ -6302,8 +6302,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 2524.5,
-      "return_pct": 7.11,
+      "current_price": 2500.0,
+      "return_pct": 6.07,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6312,8 +6312,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 4.71,
-      "excess_pct": 2.39
+      "bench_return_pct": 4.94,
+      "excess_pct": 1.12
     },
     {
       "outlook": "concern",
@@ -6328,8 +6328,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 8.260000228881836,
-      "return_pct": 1.98,
+      "current_price": 8.15999984741211,
+      "return_pct": 0.74,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6338,8 +6338,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 4.87,
-      "excess_pct": -2.9
+      "bench_return_pct": 4.83,
+      "excess_pct": -4.09
     },
     {
       "outlook": "concern",
@@ -6354,8 +6354,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 44890.0,
-      "return_pct": 10.84,
+      "current_price": 46360.0,
+      "return_pct": 14.47,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6364,8 +6364,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 4.71,
-      "excess_pct": 6.13
+      "bench_return_pct": 4.94,
+      "excess_pct": 9.53
     },
     {
       "outlook": "good",
@@ -6380,8 +6380,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 4816.0,
-      "return_pct": 8.42,
+      "current_price": 4886.0,
+      "return_pct": 10.0,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6390,8 +6390,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 4.71,
-      "excess_pct": 3.71
+      "bench_return_pct": 4.94,
+      "excess_pct": 5.05
     },
     {
       "outlook": "concern",
@@ -6406,8 +6406,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 2524.5,
-      "return_pct": 7.11,
+      "current_price": 2500.0,
+      "return_pct": 6.07,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6416,8 +6416,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 4.71,
-      "excess_pct": 2.39
+      "bench_return_pct": 4.94,
+      "excess_pct": 1.12
     },
     {
       "outlook": "concern",
@@ -6432,8 +6432,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 155.66000366210938,
-      "return_pct": 7.99,
+      "current_price": 151.82000732421875,
+      "return_pct": 5.32,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6442,8 +6442,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 4.87,
-      "excess_pct": 3.12
+      "bench_return_pct": 4.83,
+      "excess_pct": 0.5
     },
     {
       "outlook": "concern",
@@ -6458,8 +6458,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 8.260000228881836,
-      "return_pct": 1.98,
+      "current_price": 8.15999984741211,
+      "return_pct": 0.74,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6468,8 +6468,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 4.87,
-      "excess_pct": -2.9
+      "bench_return_pct": 4.83,
+      "excess_pct": -4.09
     },
     {
       "outlook": "concern",
@@ -6484,8 +6484,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 350.6000061035156,
-      "return_pct": 3.57,
+      "current_price": 359.25,
+      "return_pct": 6.13,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6494,8 +6494,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 4.87,
-      "excess_pct": -1.3
+      "bench_return_pct": 4.83,
+      "excess_pct": 1.3
     },
     {
       "outlook": "concern",
@@ -6510,8 +6510,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 350.6000061035156,
-      "return_pct": 3.57,
+      "current_price": 359.25,
+      "return_pct": 6.13,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6520,8 +6520,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 4.87,
-      "excess_pct": -1.3
+      "bench_return_pct": 4.83,
+      "excess_pct": 1.3
     },
     {
       "outlook": "concern",
@@ -6536,8 +6536,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 182.5399932861328,
-      "return_pct": 2.64,
+      "current_price": 182.8800048828125,
+      "return_pct": 2.83,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6546,8 +6546,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 4.87,
-      "excess_pct": -2.23
+      "bench_return_pct": 4.83,
+      "excess_pct": -1.99
     },
     {
       "outlook": "concern",
@@ -6562,8 +6562,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 182.5399932861328,
-      "return_pct": 2.64,
+      "current_price": 182.8800048828125,
+      "return_pct": 2.83,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6572,8 +6572,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 4.87,
-      "excess_pct": -2.23
+      "bench_return_pct": 4.83,
+      "excess_pct": -1.99
     },
     {
       "outlook": "good",
@@ -6588,8 +6588,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 79.51000213623047,
-      "return_pct": 9.07,
+      "current_price": 79.80999755859375,
+      "return_pct": 9.48,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6598,8 +6598,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 4.87,
-      "excess_pct": 4.2
+      "bench_return_pct": 4.83,
+      "excess_pct": 4.65
     },
     {
       "outlook": "good",
@@ -6614,8 +6614,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 81.0,
-      "return_pct": 0.16,
+      "current_price": 84.19999694824219,
+      "return_pct": 4.12,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6624,8 +6624,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 4.87,
-      "excess_pct": -4.71
+      "bench_return_pct": 4.83,
+      "excess_pct": -0.71
     },
     {
       "outlook": "good",
@@ -6640,8 +6640,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 81.0,
-      "return_pct": 0.16,
+      "current_price": 84.19999694824219,
+      "return_pct": 4.12,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6650,8 +6650,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 4.87,
-      "excess_pct": -4.71
+      "bench_return_pct": 4.83,
+      "excess_pct": -0.71
     },
     {
       "outlook": "good",
@@ -6666,8 +6666,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 186.77000427246094,
-      "return_pct": 6.23,
+      "current_price": 187.77000427246094,
+      "return_pct": 6.8,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6676,8 +6676,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 4.87,
-      "excess_pct": 1.36
+      "bench_return_pct": 4.83,
+      "excess_pct": 1.97
     },
     {
       "outlook": "concern",
@@ -6692,8 +6692,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 52.47999954223633,
-      "return_pct": 7.26,
+      "current_price": 52.810001373291016,
+      "return_pct": 7.93,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6702,8 +6702,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 4.87,
-      "excess_pct": 2.38
+      "bench_return_pct": 4.83,
+      "excess_pct": 3.1
     },
     {
       "outlook": "concern",
@@ -6718,8 +6718,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 52.47999954223633,
-      "return_pct": 7.26,
+      "current_price": 52.810001373291016,
+      "return_pct": 7.93,
       "days": 8,
       "status": "保有中",
       "held_at_entry": false,
@@ -6728,8 +6728,8 @@
       "fill_date": "2026-11-25",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 4.87,
-      "excess_pct": 2.38
+      "bench_return_pct": 4.83,
+      "excess_pct": 3.1
     },
     {
       "outlook": "concern",
@@ -6744,8 +6744,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1679.0,
-      "return_pct": 9.6,
+      "current_price": 1694.0,
+      "return_pct": 10.57,
       "days": 7,
       "status": "保有中",
       "held_at_entry": false,
@@ -6754,8 +6754,8 @@
       "fill_date": "2026-11-26",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 3.55,
-      "excess_pct": 6.04
+      "bench_return_pct": 3.78,
+      "excess_pct": 6.8
     },
     {
       "outlook": "concern",
@@ -6770,8 +6770,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1679.0,
-      "return_pct": 9.6,
+      "current_price": 1694.0,
+      "return_pct": 10.57,
       "days": 7,
       "status": "保有中",
       "held_at_entry": false,
@@ -6780,8 +6780,8 @@
       "fill_date": "2026-11-26",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 3.55,
-      "excess_pct": 6.04
+      "bench_return_pct": 3.78,
+      "excess_pct": 6.8
     },
     {
       "outlook": "good",
@@ -6806,8 +6806,8 @@
       "fill_date": "2026-11-26",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 3.55,
-      "excess_pct": 5.39
+      "bench_return_pct": 3.78,
+      "excess_pct": 5.16
     },
     {
       "outlook": "good",
@@ -6822,8 +6822,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 83.1500015258789,
-      "return_pct": -1.82,
+      "current_price": 83.70999908447266,
+      "return_pct": -1.16,
       "days": 7,
       "status": "保有中",
       "held_at_entry": false,
@@ -6832,8 +6832,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.95,
-      "excess_pct": -3.77
+      "bench_return_pct": 1.91,
+      "excess_pct": -3.07
     },
     {
       "outlook": "good",
@@ -6848,8 +6848,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 83.1500015258789,
-      "return_pct": -1.82,
+      "current_price": 83.70999908447266,
+      "return_pct": -1.16,
       "days": 7,
       "status": "保有中",
       "held_at_entry": false,
@@ -6858,8 +6858,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.95,
-      "excess_pct": -3.77
+      "bench_return_pct": 1.91,
+      "excess_pct": -3.07
     },
     {
       "outlook": "concern",
@@ -6874,8 +6874,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 49.52000045776367,
-      "return_pct": 4.8,
+      "current_price": 49.20000076293945,
+      "return_pct": 4.13,
       "days": 7,
       "status": "保有中",
       "held_at_entry": false,
@@ -6884,8 +6884,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.95,
-      "excess_pct": 2.85
+      "bench_return_pct": 1.91,
+      "excess_pct": 2.22
     },
     {
       "outlook": "concern",
@@ -6900,8 +6900,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 65.95999908447266,
-      "return_pct": -2.06,
+      "current_price": 66.12999725341797,
+      "return_pct": -1.81,
       "days": 7,
       "status": "保有中",
       "held_at_entry": false,
@@ -6910,8 +6910,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.95,
-      "excess_pct": -4.01
+      "bench_return_pct": 1.91,
+      "excess_pct": -3.72
     },
     {
       "outlook": "concern",
@@ -6926,8 +6926,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 456.1700134277344,
-      "return_pct": 5.84,
+      "current_price": 449.2200012207031,
+      "return_pct": 4.23,
       "days": 7,
       "status": "保有中",
       "held_at_entry": false,
@@ -6936,8 +6936,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.95,
-      "excess_pct": 3.89
+      "bench_return_pct": 1.91,
+      "excess_pct": 2.32
     },
     {
       "outlook": "concern",
@@ -6952,8 +6952,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 150.77999877929688,
-      "return_pct": -0.15,
+      "current_price": 151.39999389648438,
+      "return_pct": 0.26,
       "days": 7,
       "status": "保有中",
       "held_at_entry": false,
@@ -6962,8 +6962,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.95,
-      "excess_pct": -2.1
+      "bench_return_pct": 1.91,
+      "excess_pct": -1.64
     },
     {
       "outlook": "concern",
@@ -6978,8 +6978,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 44.4900016784668,
-      "return_pct": 3.59,
+      "current_price": 44.7599983215332,
+      "return_pct": 4.21,
       "days": 7,
       "status": "保有中",
       "held_at_entry": false,
@@ -6988,8 +6988,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.95,
-      "excess_pct": 1.64
+      "bench_return_pct": 1.91,
+      "excess_pct": 2.31
     },
     {
       "outlook": "good",
@@ -7004,8 +7004,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 76.0,
-      "return_pct": -2.18,
+      "current_price": 76.61000061035156,
+      "return_pct": -1.39,
       "days": 7,
       "status": "保有中",
       "held_at_entry": false,
@@ -7014,8 +7014,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.95,
-      "excess_pct": -4.12
+      "bench_return_pct": 1.91,
+      "excess_pct": -3.3
     },
     {
       "outlook": "good",
@@ -7030,8 +7030,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 76.0,
-      "return_pct": -2.18,
+      "current_price": 76.61000061035156,
+      "return_pct": -1.39,
       "days": 7,
       "status": "保有中",
       "held_at_entry": false,
@@ -7040,8 +7040,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.95,
-      "excess_pct": -4.12
+      "bench_return_pct": 1.91,
+      "excess_pct": -3.3
     },
     {
       "outlook": "concern",
@@ -7056,8 +7056,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 87.77999877929688,
-      "return_pct": 1.48,
+      "current_price": 87.66000366210938,
+      "return_pct": 1.34,
       "days": 7,
       "status": "保有中",
       "held_at_entry": false,
@@ -7066,8 +7066,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.95,
-      "excess_pct": -0.47
+      "bench_return_pct": 1.91,
+      "excess_pct": -0.57
     },
     {
       "outlook": "good",
@@ -7082,8 +7082,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 647.969970703125,
-      "return_pct": 3.12,
+      "current_price": 646.2999877929688,
+      "return_pct": 2.85,
       "days": 7,
       "status": "保有中",
       "held_at_entry": false,
@@ -7092,8 +7092,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.95,
-      "excess_pct": 1.17
+      "bench_return_pct": 1.91,
+      "excess_pct": 0.94
     },
     {
       "outlook": "concern",
@@ -7108,8 +7108,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 32.2400016784668,
-      "return_pct": 0.44,
+      "current_price": 31.299999237060547,
+      "return_pct": -2.49,
       "days": 7,
       "status": "保有中",
       "held_at_entry": false,
@@ -7118,8 +7118,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.95,
-      "excess_pct": -1.51
+      "bench_return_pct": 1.91,
+      "excess_pct": -4.4
     },
     {
       "outlook": "good",
@@ -7134,8 +7134,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 55.86000061035156,
-      "return_pct": 2.59,
+      "current_price": 56.08000183105469,
+      "return_pct": 2.99,
       "days": 7,
       "status": "保有中",
       "held_at_entry": false,
@@ -7144,8 +7144,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.95,
-      "excess_pct": 0.64
+      "bench_return_pct": 1.91,
+      "excess_pct": 1.08
     },
     {
       "outlook": "good",
@@ -7160,8 +7160,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 55.86000061035156,
-      "return_pct": 2.59,
+      "current_price": 56.08000183105469,
+      "return_pct": 2.99,
       "days": 7,
       "status": "保有中",
       "held_at_entry": false,
@@ -7170,8 +7170,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.95,
-      "excess_pct": 0.64
+      "bench_return_pct": 1.91,
+      "excess_pct": 1.08
     },
     {
       "outlook": "concern",
@@ -7186,8 +7186,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1251.0,
-      "return_pct": 6.47,
+      "current_price": 1249.0,
+      "return_pct": 6.3,
       "days": 6,
       "status": "保有中",
       "held_at_entry": false,
@@ -7196,8 +7196,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 3.53,
-      "excess_pct": 2.94
+      "bench_return_pct": 3.75,
+      "excess_pct": 2.54
     },
     {
       "outlook": "concern",
@@ -7212,8 +7212,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 6866.0,
-      "return_pct": 2.19,
+      "current_price": 6867.0,
+      "return_pct": 2.2,
       "days": 6,
       "status": "保有中",
       "held_at_entry": false,
@@ -7222,8 +7222,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 3.53,
-      "excess_pct": -1.34
+      "bench_return_pct": 3.75,
+      "excess_pct": -1.55
     },
     {
       "outlook": "concern",
@@ -7238,8 +7238,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 6866.0,
-      "return_pct": 2.19,
+      "current_price": 6867.0,
+      "return_pct": 2.2,
       "days": 6,
       "status": "保有中",
       "held_at_entry": false,
@@ -7248,8 +7248,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 3.53,
-      "excess_pct": -1.34
+      "bench_return_pct": 3.75,
+      "excess_pct": -1.55
     },
     {
       "outlook": "good",
@@ -7264,8 +7264,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1486.0,
-      "return_pct": 15.19,
+      "current_price": 1499.5,
+      "return_pct": 16.24,
       "days": 6,
       "status": "保有中",
       "held_at_entry": true,
@@ -7274,8 +7274,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 3.53,
-      "excess_pct": 11.67
+      "bench_return_pct": 3.75,
+      "excess_pct": 12.49
     },
     {
       "outlook": "concern",
@@ -7290,8 +7290,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 2548.5,
-      "return_pct": 15.11,
+      "current_price": 2575.5,
+      "return_pct": 16.33,
       "days": 6,
       "status": "保有中",
       "held_at_entry": false,
@@ -7300,8 +7300,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 3.53,
-      "excess_pct": 11.58
+      "bench_return_pct": 3.75,
+      "excess_pct": 12.57
     },
     {
       "outlook": "concern",
@@ -7316,8 +7316,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1097.5,
-      "return_pct": 7.07,
+      "current_price": 1104.0,
+      "return_pct": 7.71,
       "days": 6,
       "status": "保有中",
       "held_at_entry": false,
@@ -7326,8 +7326,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 3.53,
-      "excess_pct": 3.55
+      "bench_return_pct": 3.75,
+      "excess_pct": 3.95
     },
     {
       "outlook": "concern",
@@ -7342,8 +7342,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1097.5,
-      "return_pct": 7.07,
+      "current_price": 1104.0,
+      "return_pct": 7.71,
       "days": 6,
       "status": "保有中",
       "held_at_entry": false,
@@ -7352,8 +7352,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 3.53,
-      "excess_pct": 3.55
+      "bench_return_pct": 3.75,
+      "excess_pct": 3.95
     },
     {
       "outlook": "good",
@@ -7368,8 +7368,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 4816.0,
-      "return_pct": 4.63,
+      "current_price": 4886.0,
+      "return_pct": 6.15,
       "days": 6,
       "status": "保有中",
       "held_at_entry": false,
@@ -7378,8 +7378,8 @@
       "fill_date": "2026-11-27",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 3.53,
-      "excess_pct": 1.1
+      "bench_return_pct": 3.75,
+      "excess_pct": 2.4
     },
     {
       "outlook": "concern",
@@ -7394,8 +7394,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 2898.5,
-      "return_pct": 5.27,
+      "current_price": 3004.0,
+      "return_pct": 9.1,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7404,8 +7404,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 0.91,
-      "excess_pct": 4.36
+      "bench_return_pct": 1.13,
+      "excess_pct": 7.97
     },
     {
       "outlook": "concern",
@@ -7420,8 +7420,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 2898.5,
-      "return_pct": 5.27,
+      "current_price": 3004.0,
+      "return_pct": 9.1,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7430,8 +7430,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 0.91,
-      "excess_pct": 4.36
+      "bench_return_pct": 1.13,
+      "excess_pct": 7.97
     },
     {
       "outlook": "concern",
@@ -7446,8 +7446,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 60860.0,
-      "return_pct": 1.21,
+      "current_price": 62020.0,
+      "return_pct": 3.14,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7456,8 +7456,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 0.91,
-      "excess_pct": 0.31
+      "bench_return_pct": 1.13,
+      "excess_pct": 2.01
     },
     {
       "outlook": "good",
@@ -7472,8 +7472,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 109.2300033569336,
-      "return_pct": 0.92,
+      "current_price": 107.19000244140625,
+      "return_pct": -0.96,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7482,8 +7482,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": -0.11
+      "bench_return_pct": 1.0,
+      "excess_pct": -1.96
     },
     {
       "outlook": "concern",
@@ -7498,8 +7498,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 80.88999938964844,
-      "return_pct": 12.07,
+      "current_price": 79.05000305175781,
+      "return_pct": 9.52,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7508,8 +7508,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 11.03
+      "bench_return_pct": 1.0,
+      "excess_pct": 8.52
     },
     {
       "outlook": "concern",
@@ -7524,8 +7524,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 248.6699981689453,
-      "return_pct": 8.7,
+      "current_price": 241.0,
+      "return_pct": 5.34,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7534,8 +7534,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 7.66
+      "bench_return_pct": 1.0,
+      "excess_pct": 4.35
     },
     {
       "outlook": "concern",
@@ -7550,8 +7550,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 109.58999633789062,
-      "return_pct": 3.39,
+      "current_price": 108.0999984741211,
+      "return_pct": 1.98,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7560,8 +7560,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 2.35
+      "bench_return_pct": 1.0,
+      "excess_pct": 0.99
     },
     {
       "outlook": "concern",
@@ -7576,8 +7576,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 109.58999633789062,
-      "return_pct": 3.39,
+      "current_price": 108.0999984741211,
+      "return_pct": 1.98,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7586,8 +7586,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 2.35
+      "bench_return_pct": 1.0,
+      "excess_pct": 0.99
     },
     {
       "outlook": "concern",
@@ -7602,8 +7602,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 118.16999816894531,
-      "return_pct": 10.26,
+      "current_price": 115.7300033569336,
+      "return_pct": 7.99,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7612,8 +7612,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 9.23
+      "bench_return_pct": 1.0,
+      "excess_pct": 6.99
     },
     {
       "outlook": "concern",
@@ -7628,8 +7628,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 93.56999969482422,
-      "return_pct": 5.97,
+      "current_price": 94.87000274658203,
+      "return_pct": 7.44,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7638,8 +7638,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 4.93
+      "bench_return_pct": 1.0,
+      "excess_pct": 6.44
     },
     {
       "outlook": "concern",
@@ -7654,8 +7654,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 802.719970703125,
-      "return_pct": 6.08,
+      "current_price": 819.280029296875,
+      "return_pct": 8.27,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7664,8 +7664,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 5.04
+      "bench_return_pct": 1.0,
+      "excess_pct": 7.27
     },
     {
       "outlook": "concern",
@@ -7680,8 +7680,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 119.77999877929688,
-      "return_pct": 5.24,
+      "current_price": 117.1500015258789,
+      "return_pct": 2.93,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7690,8 +7690,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 4.2
+      "bench_return_pct": 1.0,
+      "excess_pct": 1.93
     },
     {
       "outlook": "good",
@@ -7706,8 +7706,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 152.66000366210938,
-      "return_pct": 5.33,
+      "current_price": 146.9600067138672,
+      "return_pct": 1.39,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7716,8 +7716,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 4.29
+      "bench_return_pct": 1.0,
+      "excess_pct": 0.4
     },
     {
       "outlook": "concern",
@@ -7732,8 +7732,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 463.70001220703125,
-      "return_pct": 6.77,
+      "current_price": 457.75,
+      "return_pct": 5.4,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7742,8 +7742,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 5.74
+      "bench_return_pct": 1.0,
+      "excess_pct": 4.41
     },
     {
       "outlook": "concern",
@@ -7758,8 +7758,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 463.70001220703125,
-      "return_pct": 6.77,
+      "current_price": 457.75,
+      "return_pct": 5.4,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7768,8 +7768,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 5.74
+      "bench_return_pct": 1.0,
+      "excess_pct": 4.41
     },
     {
       "outlook": "good",
@@ -7784,8 +7784,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1425.77001953125,
-      "return_pct": 9.67,
+      "current_price": 1371.5999755859375,
+      "return_pct": 5.51,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7794,8 +7794,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 8.64
+      "bench_return_pct": 1.0,
+      "excess_pct": 4.51
     },
     {
       "outlook": "concern",
@@ -7810,8 +7810,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 299.9800109863281,
-      "return_pct": 7.71,
+      "current_price": 291.6300048828125,
+      "return_pct": 4.71,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7820,8 +7820,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 6.67
+      "bench_return_pct": 1.0,
+      "excess_pct": 3.71
     },
     {
       "outlook": "concern",
@@ -7836,8 +7836,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 299.9800109863281,
-      "return_pct": 7.71,
+      "current_price": 291.6300048828125,
+      "return_pct": 4.71,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7846,8 +7846,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 6.67
+      "bench_return_pct": 1.0,
+      "excess_pct": 3.71
     },
     {
       "outlook": "good",
@@ -7862,8 +7862,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 351.3599853515625,
-      "return_pct": 5.94,
+      "current_price": 352.1099853515625,
+      "return_pct": 6.16,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7872,8 +7872,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 4.9
+      "bench_return_pct": 1.0,
+      "excess_pct": 5.17
     },
     {
       "outlook": "good",
@@ -7888,8 +7888,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 351.3599853515625,
-      "return_pct": 5.94,
+      "current_price": 352.1099853515625,
+      "return_pct": 6.16,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7898,8 +7898,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 4.9
+      "bench_return_pct": 1.0,
+      "excess_pct": 5.17
     },
     {
       "outlook": "good",
@@ -7914,8 +7914,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 195.7100067138672,
-      "return_pct": 9.51,
+      "current_price": 198.8800048828125,
+      "return_pct": 11.28,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7924,8 +7924,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 8.47
+      "bench_return_pct": 1.0,
+      "excess_pct": 10.28
     },
     {
       "outlook": "concern",
@@ -7940,8 +7940,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 83.80999755859375,
-      "return_pct": 9.17,
+      "current_price": 81.86000061035156,
+      "return_pct": 6.63,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7950,8 +7950,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 8.13
+      "bench_return_pct": 1.0,
+      "excess_pct": 5.63
     },
     {
       "outlook": "good",
@@ -7966,8 +7966,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 169.92999267578125,
-      "return_pct": 0.9,
+      "current_price": 171.25999450683594,
+      "return_pct": 1.69,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -7976,8 +7976,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": -0.13
+      "bench_return_pct": 1.0,
+      "excess_pct": 0.7
     },
     {
       "outlook": "good",
@@ -7992,8 +7992,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 169.92999267578125,
-      "return_pct": 0.9,
+      "current_price": 171.25999450683594,
+      "return_pct": 1.69,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -8002,8 +8002,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": -0.13
+      "bench_return_pct": 1.0,
+      "excess_pct": 0.7
     },
     {
       "outlook": "good",
@@ -8018,8 +8018,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 119.08999633789062,
-      "return_pct": 2.32,
+      "current_price": 119.16999816894531,
+      "return_pct": 2.39,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -8028,8 +8028,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 1.28
+      "bench_return_pct": 1.0,
+      "excess_pct": 1.39
     },
     {
       "outlook": "good",
@@ -8044,8 +8044,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 119.08999633789062,
-      "return_pct": 2.32,
+      "current_price": 119.16999816894531,
+      "return_pct": 2.39,
       "days": 5,
       "status": "保有中",
       "held_at_entry": false,
@@ -8054,8 +8054,8 @@
       "fill_date": "2026-11-30",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 1.04,
-      "excess_pct": 1.28
+      "bench_return_pct": 1.0,
+      "excess_pct": 1.39
     },
     {
       "outlook": "concern",
@@ -8070,8 +8070,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 2548.5,
-      "return_pct": 1.64,
+      "current_price": 2575.5,
+      "return_pct": 2.71,
       "days": 2,
       "status": "保有中",
       "held_at_entry": false,
@@ -8080,8 +8080,8 @@
       "fill_date": "2026-12-01",
       "basis": "next_open",
       "bench_ticker": "1306.T",
-      "bench_return_pct": 0.83,
-      "excess_pct": 0.8
+      "bench_return_pct": 1.05,
+      "excess_pct": 1.66
     },
     {
       "outlook": "good",
@@ -8096,8 +8096,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 207.13999938964844,
-      "return_pct": 2.36,
+      "current_price": 199.11000061035156,
+      "return_pct": -1.61,
       "days": 2,
       "status": "保有中",
       "held_at_entry": false,
@@ -8106,8 +8106,8 @@
       "fill_date": "2026-12-01",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 0.48,
-      "excess_pct": 1.87
+      "bench_return_pct": 0.44,
+      "excess_pct": -2.06
     },
     {
       "outlook": "concern",
@@ -8122,8 +8122,8 @@
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 296.6000061035156,
-      "return_pct": 1.64,
+      "current_price": 288.489990234375,
+      "return_pct": -1.14,
       "days": 2,
       "status": "保有中",
       "held_at_entry": false,
@@ -8132,8 +8132,8 @@
       "fill_date": "2026-12-01",
       "basis": "next_open",
       "bench_ticker": "^GSPC",
-      "bench_return_pct": 0.48,
-      "excess_pct": 1.16
+      "bench_return_pct": 0.44,
+      "excess_pct": -1.58
     },
     {
       "outlook": "concern",
@@ -8144,22 +8144,22 @@
       "entry_rule": "value_screen",
       "currency": "JPY",
       "entry_date": "2026-12-02",
-      "entry_price": 1251.0,
+      "entry_price": 1277.5,
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 1251.0,
-      "return_pct": 0.0,
+      "current_price": 1249.0,
+      "return_pct": -2.23,
       "days": 1,
       "status": "保有中",
       "held_at_entry": false,
       "signal_price": 1251.0,
       "timing_mode": "double_bottom",
-      "fill_date": null,
-      "basis": "signal_close",
-      "bench_ticker": null,
-      "bench_return_pct": null,
-      "excess_pct": null
+      "fill_date": "2026-12-02",
+      "basis": "next_open",
+      "bench_ticker": "1306.T",
+      "bench_return_pct": -0.58,
+      "excess_pct": -1.65
     },
     {
       "outlook": "concern",
@@ -8170,22 +8170,22 @@
       "entry_rule": "value_screen",
       "currency": "USD",
       "entry_date": "2026-12-02",
-      "entry_price": 8.260000228881836,
+      "entry_price": 8.270000457763672,
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 8.260000228881836,
-      "return_pct": 0.0,
+      "current_price": 8.15999984741211,
+      "return_pct": -1.33,
       "days": 1,
       "status": "保有中",
       "held_at_entry": false,
       "signal_price": 8.260000228881836,
       "timing_mode": "confirm",
-      "fill_date": null,
-      "basis": "signal_close",
-      "bench_ticker": null,
-      "bench_return_pct": null,
-      "excess_pct": null
+      "fill_date": "2026-12-02",
+      "basis": "next_open",
+      "bench_ticker": "^GSPC",
+      "bench_return_pct": 0.14,
+      "excess_pct": -1.47
     },
     {
       "outlook": "concern",
@@ -8196,22 +8196,22 @@
       "entry_rule": "analyst_gap_us",
       "currency": "USD",
       "entry_date": "2026-12-02",
-      "entry_price": 80.88999938964844,
+      "entry_price": 79.68000030517578,
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 80.88999938964844,
-      "return_pct": 0.0,
+      "current_price": 79.05000305175781,
+      "return_pct": -0.79,
       "days": 1,
       "status": "保有中",
       "held_at_entry": false,
       "signal_price": 80.88999938964844,
       "timing_mode": "double_bottom",
-      "fill_date": null,
-      "basis": "signal_close",
-      "bench_ticker": null,
-      "bench_return_pct": null,
-      "excess_pct": null
+      "fill_date": "2026-12-02",
+      "basis": "next_open",
+      "bench_ticker": "^GSPC",
+      "bench_return_pct": 0.14,
+      "excess_pct": -0.93
     },
     {
       "outlook": "concern",
@@ -8222,22 +8222,22 @@
       "entry_rule": "analyst_gap_us",
       "currency": "USD",
       "entry_date": "2026-12-02",
-      "entry_price": 296.1099853515625,
+      "entry_price": 288.55999755859375,
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 296.1099853515625,
-      "return_pct": 0.0,
+      "current_price": 291.3399963378906,
+      "return_pct": 0.96,
       "days": 1,
       "status": "保有中",
       "held_at_entry": false,
       "signal_price": 296.1099853515625,
       "timing_mode": "double_bottom",
-      "fill_date": null,
-      "basis": "signal_close",
-      "bench_ticker": null,
-      "bench_return_pct": null,
-      "excess_pct": null
+      "fill_date": "2026-12-02",
+      "basis": "next_open",
+      "bench_ticker": "^GSPC",
+      "bench_return_pct": 0.14,
+      "excess_pct": 0.82
     },
     {
       "outlook": "concern",
@@ -8248,22 +8248,22 @@
       "entry_rule": "analyst_gap_us",
       "currency": "USD",
       "entry_date": "2026-12-02",
-      "entry_price": 8.260000228881836,
+      "entry_price": 8.270000457763672,
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 8.260000228881836,
-      "return_pct": 0.0,
+      "current_price": 8.15999984741211,
+      "return_pct": -1.33,
       "days": 1,
       "status": "保有中",
       "held_at_entry": false,
       "signal_price": 8.260000228881836,
       "timing_mode": "confirm",
-      "fill_date": null,
-      "basis": "signal_close",
-      "bench_ticker": null,
-      "bench_return_pct": null,
-      "excess_pct": null
+      "fill_date": "2026-12-02",
+      "basis": "next_open",
+      "bench_ticker": "^GSPC",
+      "bench_return_pct": 0.14,
+      "excess_pct": -1.47
     },
     {
       "outlook": "good",
@@ -8274,22 +8274,22 @@
       "entry_rule": "analyst_gap_us",
       "currency": "USD",
       "entry_date": "2026-12-02",
-      "entry_price": 38.310001373291016,
+      "entry_price": 38.27000045776367,
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
-      "current_price": 38.310001373291016,
-      "return_pct": 0.0,
+      "current_price": 37.209999084472656,
+      "return_pct": -2.77,
       "days": 1,
       "status": "保有中",
       "held_at_entry": true,
       "signal_price": 38.310001373291016,
       "timing_mode": "confirm",
-      "fill_date": null,
-      "basis": "signal_close",
-      "bench_ticker": null,
-      "bench_return_pct": null,
-      "excess_pct": null
+      "fill_date": "2026-12-02",
+      "basis": "next_open",
+      "bench_ticker": "^GSPC",
+      "bench_return_pct": 0.14,
+      "excess_pct": -2.91
     }
   ]
 }
