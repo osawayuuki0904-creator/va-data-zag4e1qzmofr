@@ -1,22 +1,25 @@
 {
-  "generated_at": "2026-12-03T07:19:13+09:00",
-  "run_date": "2026-12-03",
+  "generated_at": "2026-12-04T06:58:36+09:00",
+  "run_date": "2026-12-04",
   "data_dates": {
     "JP": [
-      "2026-12-02"
+      "2026-12-03"
     ],
     "US": [
-      "2026-12-02"
+      "2026-12-03"
     ]
   },
   "summary": {
-    "total": 66,
-    "triggered": 0,
-    "waiting": 19,
-    "none": 47,
+    "total": 67,
+    "triggered": 3,
+    "waiting": 20,
+    "none": 44,
     "unavailable": 0,
-    "by_rule": {},
-    "paper_open": 61,
+    "by_rule": {
+      "value_screen": 1,
+      "analyst_gap_jp": 2
+    },
+    "paper_open": 59,
     "timing_mode": "double_bottom"
   },
   "thresholds": {
@@ -75,20 +78,225 @@
   },
   "candidates": [
     {
+      "ticker": "6146.T",
+      "name": "ディスコ",
+      "entry_rule": "analyst_gap_jp",
+      "timing": "成立",
+      "timing_reason": "1番底 18日前 / 2番底 6日前（安値 40,590.00）、ネックライン 47,580.00 を上抜け",
+      "price": 48900.0,
+      "currency": "JPY",
+      "as_of": "2026-12-03",
+      "gap_pct": 51.9,
+      "target_mean_price": 74255.0,
+      "target_low_price": 54900.0,
+      "num_analyst_opinions": 20,
+      "pbr": 8.441417,
+      "per": 33.25309,
+      "payout_ratio": 0.3822,
+      "equity_ratio": 0.7906242853876058,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "成立",
+          "reason": "1番底 18日前 / 2番底 6日前（安値 40,590.00）、ネックライン 47,580.00 を上抜け"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "5日線 45,900.00 を上回っているが、上抜けた日ではない"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "5日線 45,900.00 を上回っているが、上抜けた日ではない"
+        }
+      },
+      "chart_ric": "6146.T",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "target_trend",
+          "forecast"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "concern",
+            "value": -2.6,
+            "detail": "目標株価（平均）が14日前から -2.6%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 36.4,
+            "detail": "売上が前年同期比 +36.4%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 44.0,
+            "detail": "利益が前年同期比 +44.0%"
+          },
+          {
+            "key": "forecast",
+            "state": "concern",
+            "value": -7.5,
+            "detail": "予想EPS が実績EPS から -7.5%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "6273.T",
+      "name": "ＳＭＣ",
+      "entry_rule": "analyst_gap_jp",
+      "timing": "成立",
+      "timing_reason": "1番底 18日前 / 2番底 6日前（安値 55,290.00）、ネックライン 62,320.00 を上抜け",
+      "price": 63650.0,
+      "currency": "JPY",
+      "as_of": "2026-12-03",
+      "gap_pct": 34.4,
+      "target_mean_price": 85575.0,
+      "target_low_price": 69000.0,
+      "num_analyst_opinions": 16,
+      "pbr": 1.8444293,
+      "per": 18.566162,
+      "payout_ratio": 0.2917,
+      "equity_ratio": 0.9148966081056823,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "成立",
+          "reason": "1番底 18日前 / 2番底 6日前（安値 55,290.00）、ネックライン 62,320.00 を上抜け"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "5日線 61,152.00 を上回っているが、上抜けた日ではない"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "5日線 61,152.00 を上回っているが、上抜けた日ではない"
+        }
+      },
+      "chart_ric": "6273.T",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "forecast"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": 0.0,
+            "detail": "目標株価（平均）が14日前から +0.0%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 41.3,
+            "detail": "売上が前年同期比 +41.3%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 39.2,
+            "detail": "利益が前年同期比 +39.2%"
+          },
+          {
+            "key": "forecast",
+            "state": "concern",
+            "value": -4.2,
+            "detail": "予想EPS が実績EPS から -4.2%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "5020.T",
+      "name": "ＥＮＥＯＳホールディングス",
+      "entry_rule": "value_screen",
+      "timing": "成立",
+      "timing_reason": "1番底 18日前 / 2番底 6日前（安値 1,144.00）、ネックライン 1,249.50 を上抜け",
+      "price": 1267.0,
+      "currency": "JPY",
+      "as_of": "2026-12-03",
+      "gap_pct": 34.3,
+      "target_mean_price": 1701.6666,
+      "target_low_price": 1500.0,
+      "num_analyst_opinions": 6,
+      "pbr": 0.8848822,
+      "per": 4.8110876,
+      "payout_ratio": 0.1367,
+      "equity_ratio": 0.3705364692707993,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "成立",
+          "reason": "1番底 18日前 / 2番底 6日前（安値 1,144.00）、ネックライン 1,249.50 を上抜け"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "5日線 1,239.10 を上回っているが、上抜けた日ではない"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "5日線 1,239.10 を上回っているが、上抜けた日ではない"
+        }
+      },
+      "chart_ric": "5020.T",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "forecast"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": 2.2,
+            "detail": "目標株価（平均）が14日前から +2.2%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 19.2,
+            "detail": "売上が前年同期比 +19.2%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 24.1,
+            "detail": "利益が前年同期比 +24.1%"
+          },
+          {
+            "key": "forecast",
+            "state": "concern",
+            "value": -62.2,
+            "detail": "予想EPS が実績EPS から -62.2%"
+          }
+        ]
+      }
+    },
+    {
       "ticker": "ORCL",
       "name": "Oracle Corporation",
       "entry_rule": "analyst_gap_us",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
-      "price": 107.19000244140625,
+      "price": 107.69000244140625,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 120.3,
+      "as_of": "2026-12-03",
+      "gap_pct": 119.3,
       "target_mean_price": 236.184,
       "target_low_price": 110.0,
       "num_analyst_opinions": 40,
-      "pbr": 5.243103,
-      "per": 16.987322,
+      "pbr": 5.26756,
+      "per": 16.87931,
       "payout_ratio": 0.31350002,
       "equity_ratio": 0.16239365217623844,
       "operating_cf_ok": true,
@@ -101,11 +309,11 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "60日安値から 7日。5日線 107.57 の上抜け待ち"
+          "reason": "60日安値から 8日。5日線 108.34 の上抜け待ち"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "60日安値から 7日。5日線 107.57 の上抜け待ち"
+          "reason": "60日安値から 8日。5日線 108.34 の上抜け待ち"
         }
       },
       "chart_ric": "ORCL.N",
@@ -134,8 +342,8 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 75.3,
-            "detail": "予想EPS が実績EPS から +75.3%"
+            "value": 73.3,
+            "detail": "予想EPS が実績EPS から +73.3%"
           }
         ]
       }
@@ -146,15 +354,15 @@
       "entry_rule": "analyst_gap_jp",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
-      "price": 1499.5,
+      "price": 1592.5,
       "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 114.2,
+      "as_of": "2026-12-03",
+      "gap_pct": 101.7,
       "target_mean_price": 3211.818,
       "target_low_price": 2500.0,
       "num_analyst_opinions": 11,
-      "pbr": 1.6267633,
-      "per": 14.637836,
+      "pbr": 1.7276564,
+      "per": 15.953716,
       "payout_ratio": 1.303,
       "equity_ratio": 0.5686425128903695,
       "operating_cf_ok": true,
@@ -167,11 +375,11 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 1,417.00 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 1,478.80 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 1,417.00 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 1,478.80 を上回っているが、上抜けた日ではない"
         }
       },
       "chart_ric": "5802.T",
@@ -200,8 +408,8 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 115.8,
-            "detail": "予想EPS が実績EPS から +115.8%"
+            "value": 121.4,
+            "detail": "予想EPS が実績EPS から +121.4%"
           }
         ]
       }
@@ -212,15 +420,15 @@
       "entry_rule": "analyst_gap_jp",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 3135.0,
+      "price": 3409.0,
       "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 112.7,
+      "as_of": "2026-12-03",
+      "gap_pct": 95.6,
       "target_mean_price": 6667.3613,
       "target_low_price": 4000.0,
       "num_analyst_opinions": 18,
-      "pbr": 1.0896964,
-      "per": 13.281084,
+      "pbr": 1.1849363,
+      "per": 15.124224,
       "payout_ratio": 0.048800003,
       "equity_ratio": 0.290073323509721,
       "operating_cf_ok": false,
@@ -233,11 +441,11 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 3,067.50 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 3,170.50 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 3,067.50 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 3,170.50 を上回っているが、上抜けた日ではない"
         }
       },
       "chart_ric": "9984.T",
@@ -268,8 +476,77 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 25.1,
-            "detail": "予想EPS が実績EPS から +25.1%"
+            "value": 31.0,
+            "detail": "予想EPS が実績EPS から +31.0%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "entry_rule": "analyst_gap_us",
+      "timing": "待機中",
+      "timing_reason": "安値圏 97.38 にいる（タッチ 1回目）。2番底の形成待ち",
+      "price": 97.37999725341797,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 92.8,
+      "target_mean_price": 187.74055,
+      "target_low_price": 110.0,
+      "num_analyst_opinions": 36,
+      "pbr": 1.8494673,
+      "per": null,
+      "payout_ratio": 0.0,
+      "equity_ratio": 0.4985555998025333,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "待機中",
+          "reason": "安値圏 97.38 にいる（タッチ 1回目）。2番底の形成待ち"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "60日安値 97.38 を更新。5日線の上抜け待ち"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "60日安値 97.38 を更新。5日線の上抜け待ち"
+        }
+      },
+      "chart_ric": "COIN.O",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "target_trend",
+          "revenue"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "concern",
+            "value": -3.7,
+            "detail": "目標株価（平均）が14日前から -3.7%"
+          },
+          {
+            "key": "revenue",
+            "state": "concern",
+            "value": -34.2,
+            "detail": "売上が前年同期比 -34.2%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 67.4,
+            "detail": "利益が前年同期比 +67.4%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": null,
+            "detail": "実績EPS -2.77（赤字）→ 予想EPS 2.53"
           }
         ]
       }
@@ -279,16 +556,16 @@
       "name": "Flex Ltd.",
       "entry_rule": "analyst_gap_us",
       "timing": "待機中",
-      "timing_reason": "1番底 18日前 / 2番底 5日前（安値 66.24）、ネックライン 78.97 を上回っているが、上抜けた日ではない",
-      "price": 79.05000305175781,
+      "timing_reason": "1番底 19日前 / 2番底 6日前（安値 66.24）、ネックライン 78.97 を上回っているが、上抜けた日ではない",
+      "price": 80.13999938964844,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 83.2,
+      "as_of": "2026-12-03",
+      "gap_pct": 80.7,
       "target_mean_price": 144.81818,
       "target_low_price": 84.0,
       "num_analyst_opinions": 11,
-      "pbr": 5.029266,
-      "per": 28.435253,
+      "pbr": 5.098613,
+      "per": 28.827337,
       "payout_ratio": 0.0,
       "equity_ratio": 0.23318223028105167,
       "operating_cf_ok": true,
@@ -297,15 +574,15 @@
       "timing_modes": {
         "double_bottom": {
           "state": "待機中",
-          "reason": "1番底 18日前 / 2番底 5日前（安値 66.24）、ネックライン 78.97 を上回っているが、上抜けた日ではない"
+          "reason": "1番底 19日前 / 2番底 6日前（安値 66.24）、ネックライン 78.97 を上回っているが、上抜けた日ではない"
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 74.44 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 77.02 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 74.44 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 77.02 を上回っているが、上抜けた日ではない"
         }
       },
       "chart_ric": "FLEX.O",
@@ -347,16 +624,16 @@
       "name": "Lam Research",
       "entry_rule": "analyst_gap_us",
       "timing": "待機中",
-      "timing_reason": "1番底 18日前 / 2番底 4日前（安値 183.27）、ネックライン 235.88。ネックライン上抜け待ち",
-      "price": 199.11000061035156,
+      "timing_reason": "1番底 19日前 / 2番底 5日前（安値 183.27）、ネックライン 235.88。ネックライン上抜け待ち",
+      "price": 210.94000244140625,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 81.0,
-      "target_mean_price": 360.43332,
-      "target_low_price": 255.0,
+      "as_of": "2026-12-03",
+      "gap_pct": 69.4,
+      "target_mean_price": 357.4,
+      "target_low_price": 248.0,
       "num_analyst_opinions": 30,
-      "pbr": 17.88306,
-      "per": 29.673622,
+      "pbr": 18.945572,
+      "per": 31.436663,
       "payout_ratio": 0.16540001,
       "equity_ratio": 0.5300066813309435,
       "operating_cf_ok": true,
@@ -365,27 +642,29 @@
       "timing_modes": {
         "double_bottom": {
           "state": "待機中",
-          "reason": "1番底 18日前 / 2番底 4日前（安値 183.27）、ネックライン 235.88。ネックライン上抜け待ち"
+          "reason": "1番底 19日前 / 2番底 5日前（安値 183.27）、ネックライン 235.88。ネックライン上抜け待ち"
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 196.41 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 201.59 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 196.41 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 201.59 を上回っているが、上抜けた日ではない"
         }
       },
       "chart_ric": "LRCX.O",
       "outlook": {
-        "state": "good",
-        "concerns": [],
+        "state": "concern",
+        "concerns": [
+          "target_trend"
+        ],
         "checks": [
           {
             "key": "target_trend",
-            "state": "ok",
-            "value": -0.5,
-            "detail": "目標株価（平均）が14日前から -0.5%"
+            "state": "concern",
+            "value": -1.3,
+            "detail": "目標株価（平均）が14日前から -1.3%"
           },
           {
             "key": "revenue",
@@ -414,14 +693,14 @@
       "entry_rule": "analyst_gap_us",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 587.3200073242188,
+      "price": 612.6400146484375,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 74.1,
-      "target_mean_price": 1022.37885,
+      "as_of": "2026-12-03",
+      "gap_pct": 67.5,
+      "target_mean_price": 1026.0327,
       "target_low_price": 638.0,
       "num_analyst_opinions": 26,
-      "pbr": 11.637012,
+      "pbr": 12.138697,
       "per": null,
       "payout_ratio": 0.0,
       "equity_ratio": 0.6354977762572699,
@@ -435,11 +714,11 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 541.92 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 569.14 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 541.92 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 569.14 を上回っているが、上抜けた日ではない"
         }
       },
       "chart_ric": "LITE.O",
@@ -452,8 +731,8 @@
           {
             "key": "target_trend",
             "state": "concern",
-            "value": -4.0,
-            "detail": "目標株価（平均）が14日前から -4.0%"
+            "value": -3.6,
+            "detail": "目標株価（平均）が14日前から -3.6%"
           },
           {
             "key": "revenue",
@@ -477,289 +756,20 @@
       }
     },
     {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "entry_rule": "analyst_gap_us",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
-      "price": 108.0999984741211,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 73.7,
-      "target_mean_price": 187.74055,
-      "target_low_price": 110.0,
-      "num_analyst_opinions": 36,
-      "pbr": 2.0530643,
-      "per": null,
-      "payout_ratio": 0.0,
-      "equity_ratio": 0.4985555998025333,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 2回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 106.47 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 106.47 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "COIN.O",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "target_trend",
-          "revenue"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "concern",
-            "value": -3.7,
-            "detail": "目標株価（平均）が14日前から -3.7%"
-          },
-          {
-            "key": "revenue",
-            "state": "concern",
-            "value": -34.2,
-            "detail": "売上が前年同期比 -34.2%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 67.4,
-            "detail": "利益が前年同期比 +67.4%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": null,
-            "detail": "実績EPS -2.77（赤字）→ 予想EPS 2.53"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "8035.T",
-      "name": "東京エレクトロン",
-      "entry_rule": "analyst_gap_jp",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 8777.0,
-      "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 71.3,
-      "target_mean_price": 15036.363,
-      "target_low_price": 10800.0,
-      "num_analyst_opinions": 22,
-      "pbr": 9.052485,
-      "per": 49.937416,
-      "payout_ratio": 0.59400004,
-      "equity_ratio": 0.7235219051260802,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 8,439.20 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 8,439.20 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "8035.T",
-      "outlook": {
-        "state": "good",
-        "concerns": [],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": -0.6,
-            "detail": "目標株価（平均）が14日前から -0.6%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 48.4,
-            "detail": "売上が前年同期比 +48.4%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 73.9,
-            "detail": "利益が前年同期比 +73.9%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 628.4,
-            "detail": "予想EPS が実績EPS から +628.4%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "7011.T",
-      "name": "三菱重工業",
-      "entry_rule": "analyst_gap_jp",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 3004.0,
-      "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 69.0,
-      "target_mean_price": 5078.125,
-      "target_low_price": 3110.0,
-      "num_analyst_opinions": 16,
-      "pbr": 3.1388645,
-      "per": 32.80192,
-      "payout_ratio": 0.29479998,
-      "equity_ratio": 0.37347931505708,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 2,818.50 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 2,818.50 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "7011.T",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "target_trend"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "concern",
-            "value": -4.4,
-            "detail": "目標株価（平均）が14日前から -4.4%"
-          },
-          {
-            "key": "revenue",
-            "state": "unknown",
-            "value": null,
-            "detail": "売上の前年同期比が取れない"
-          },
-          {
-            "key": "earnings",
-            "state": "unknown",
-            "value": null,
-            "detail": "利益の前年同期比が取れない"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 1.2,
-            "detail": "予想EPS が実績EPS から +1.2%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "AMAT",
-      "name": "Applied Materials",
-      "entry_rule": "analyst_gap_us",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
-      "price": 331.2300109863281,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 68.3,
-      "target_mean_price": 557.37146,
-      "target_low_price": 358.0,
-      "num_analyst_opinions": 35,
-      "pbr": 10.061358,
-      "per": 25.188595,
-      "payout_ratio": 0.16479999,
-      "equity_ratio": 0.562412187663572,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 2回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 328.33 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 328.33 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "AMAT.O",
-      "outlook": {
-        "state": "good",
-        "concerns": [],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": -0.8,
-            "detail": "目標株価（平均）が14日前から -0.8%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 53.1,
-            "detail": "売上が前年同期比 +53.1%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 43.1,
-            "detail": "利益が前年同期比 +43.1%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 88.4,
-            "detail": "予想EPS が実績EPS から +88.4%"
-          }
-        ]
-      }
-    },
-    {
       "ticker": "CIEN",
       "name": "Ciena",
       "entry_rule": "analyst_gap_us",
       "timing": "待機中",
-      "timing_reason": "1番底 18日前 / 2番底 7日前（安値 230.81）、ネックライン 296.04。ネックライン上抜け待ち",
-      "price": 291.3399963378906,
+      "timing_reason": "1番底 19日前 / 2番底 8日前（安値 230.81）、ネックライン 296.04。ネックライン上抜け待ち",
+      "price": 293.3999938964844,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 68.1,
+      "as_of": "2026-12-03",
+      "gap_pct": 66.9,
       "target_mean_price": 489.74072,
       "target_low_price": 347.0,
       "num_analyst_opinions": 20,
-      "pbr": 13.524278,
-      "per": 57.691086,
+      "pbr": 13.619905,
+      "per": 58.099007,
       "payout_ratio": 0.0,
       "equity_ratio": 0.4653841386049711,
       "operating_cf_ok": true,
@@ -768,15 +778,15 @@
       "timing_modes": {
         "double_bottom": {
           "state": "待機中",
-          "reason": "1番底 18日前 / 2番底 7日前（安値 230.81）、ネックライン 296.04。ネックライン上抜け待ち"
+          "reason": "1番底 19日前 / 2番底 8日前（安値 230.81）、ネックライン 296.04。ネックライン上抜け待ち"
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 272.65 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 282.77 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 272.65 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 282.77 を上回っているが、上抜けた日ではない"
         }
       },
       "chart_ric": "CIEN.N",
@@ -814,20 +824,88 @@
       }
     },
     {
+      "ticker": "FSLR",
+      "name": "First Solar",
+      "entry_rule": "analyst_gap_us",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
+      "price": 153.22000122070312,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 63.6,
+      "target_mean_price": 250.67133,
+      "target_low_price": 169.0,
+      "num_analyst_opinions": 30,
+      "pbr": 1.5135231,
+      "per": 8.86177,
+      "payout_ratio": 0.0,
+      "equity_ratio": 0.7159951236027088,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "5日線 151.69 を上回っているが、上抜けた日ではない"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "5日線 151.69 を上回っているが、上抜けた日ではない"
+        }
+      },
+      "chart_ric": "FSLR.O",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "revenue"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": 0.0,
+            "detail": "目標株価（平均）が14日前から +0.0%"
+          },
+          {
+            "key": "revenue",
+            "state": "concern",
+            "value": -22.8,
+            "detail": "売上が前年同期比 -22.8%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 25.0,
+            "detail": "利益が前年同期比 +25.0%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 33.8,
+            "detail": "予想EPS が実績EPS から +33.8%"
+          }
+        ]
+      }
+    },
+    {
       "ticker": "ALB",
       "name": "Albemarle Corporation",
       "entry_rule": "analyst_gap_us",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 83.70999908447266,
+      "price": 85.76000213623047,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 67.0,
+      "as_of": "2026-12-03",
+      "gap_pct": 63.0,
       "target_mean_price": 139.78952,
       "target_low_price": 86.0,
       "num_analyst_opinions": 21,
-      "pbr": 1.1892653,
-      "per": 19.836494,
+      "pbr": 1.2183895,
+      "per": 20.66506,
       "payout_ratio": 0.3916,
       "equity_ratio": 0.5822182821511217,
       "operating_cf_ok": true,
@@ -840,11 +918,11 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 82.75 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 83.60 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 82.75 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 83.60 を上回っているが、上抜けた日ではない"
         }
       },
       "chart_ric": "ALB.N",
@@ -880,159 +958,22 @@
       }
     },
     {
-      "ticker": "FSLR",
-      "name": "First Solar",
-      "entry_rule": "analyst_gap_us",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 151.82000732421875,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 65.1,
-      "target_mean_price": 250.67133,
-      "target_low_price": 169.0,
-      "num_analyst_opinions": 30,
-      "pbr": 1.4996939,
-      "per": 8.346344,
-      "payout_ratio": 0.0,
-      "equity_ratio": 0.7159951236027088,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 150.62 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 150.62 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "FSLR.O",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "revenue"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": 0.0,
-            "detail": "目標株価（平均）が14日前から +0.0%"
-          },
-          {
-            "key": "revenue",
-            "state": "concern",
-            "value": -22.8,
-            "detail": "売上が前年同期比 -22.8%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 25.0,
-            "detail": "利益が前年同期比 +25.0%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 27.2,
-            "detail": "予想EPS が実績EPS から +27.2%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "6146.T",
-      "name": "ディスコ",
+      "ticker": "8035.T",
+      "name": "東京エレクトロン",
       "entry_rule": "analyst_gap_jp",
-      "timing": "待機中",
-      "timing_reason": "1番底 17日前 / 2番底 5日前（安値 40,590.00）、ネックライン 47,580.00。ネックライン上抜け待ち",
-      "price": 46360.0,
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
+      "price": 9170.0,
       "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 60.9,
-      "target_mean_price": 74605.0,
-      "target_low_price": 54900.0,
-      "num_analyst_opinions": 20,
-      "pbr": 8.002947,
-      "per": 31.65218,
-      "payout_ratio": 0.3822,
-      "equity_ratio": 0.7906242853876058,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "待機中",
-          "reason": "1番底 17日前 / 2番底 5日前（安値 40,590.00）、ネックライン 47,580.00。ネックライン上抜け待ち"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 44,560.00 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 44,560.00 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "6146.T",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "target_trend",
-          "forecast"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "concern",
-            "value": -2.2,
-            "detail": "目標株価（平均）が14日前から -2.2%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 36.4,
-            "detail": "売上が前年同期比 +36.4%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 44.0,
-            "detail": "利益が前年同期比 +44.0%"
-          },
-          {
-            "key": "forecast",
-            "state": "concern",
-            "value": -7.1,
-            "detail": "予想EPS が実績EPS から -7.1%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "CTVA",
-      "name": "Corteva",
-      "entry_rule": "value_screen",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 8.15999984741211,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 58.2,
-      "target_mean_price": 12.91176,
-      "target_low_price": 10.0,
-      "num_analyst_opinions": 17,
-      "pbr": 0.5347313,
-      "per": 6.276923,
-      "payout_ratio": 0.5538,
-      "equity_ratio": 0.563519663904773,
+      "as_of": "2026-12-03",
+      "gap_pct": 62.6,
+      "target_mean_price": 14909.091,
+      "target_low_price": 10800.0,
+      "num_analyst_opinions": 22,
+      "pbr": 9.457821,
+      "per": 51.4677,
+      "payout_ratio": 0.59400004,
+      "equity_ratio": 0.7235219051260802,
       "operating_cf_ok": true,
       "held": false,
       "paper_open": true,
@@ -1043,207 +984,64 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "60日安値から 7日。5日線 8.21 の上抜け待ち"
+          "reason": "5日線 8,699.00 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "60日安値から 7日。5日線 8.21 の上抜け待ち"
+          "reason": "5日線 8,699.00 を上回っているが、上抜けた日ではない"
         }
       },
-      "chart_ric": "CTVA.N",
+      "chart_ric": "8035.T",
       "outlook": {
-        "state": "concern",
-        "concerns": [
-          "target_trend",
-          "revenue",
-          "forecast"
-        ],
+        "state": "good",
+        "concerns": [],
         "checks": [
           {
             "key": "target_trend",
-            "state": "concern",
-            "value": -2.4,
-            "detail": "目標株価（平均）が14日前から -2.4%"
+            "state": "ok",
+            "value": -0.7,
+            "detail": "目標株価（平均）が14日前から -0.7%"
           },
           {
             "key": "revenue",
-            "state": "concern",
-            "value": -5.8,
-            "detail": "売上が前年同期比 -5.8%"
+            "state": "ok",
+            "value": 48.4,
+            "detail": "売上が前年同期比 +48.4%"
           },
           {
             "key": "earnings",
-            "state": "unknown",
-            "value": null,
-            "detail": "利益の前年同期比が取れない"
+            "state": "ok",
+            "value": 73.9,
+            "detail": "利益が前年同期比 +73.9%"
           },
           {
             "key": "forecast",
-            "state": "concern",
-            "value": -33.6,
-            "detail": "予想EPS が実績EPS から -33.6%"
+            "state": "ok",
+            "value": 618.5,
+            "detail": "予想EPS が実績EPS から +618.5%"
           }
         ]
       }
     },
     {
-      "ticker": "CTVA",
-      "name": "Corteva",
-      "entry_rule": "analyst_gap_us",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 8.15999984741211,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 58.2,
-      "target_mean_price": 12.91176,
-      "target_low_price": 10.0,
-      "num_analyst_opinions": 17,
-      "pbr": 0.5347313,
-      "per": 6.276923,
-      "payout_ratio": 0.5538,
-      "equity_ratio": 0.563519663904773,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "60日安値から 7日。5日線 8.21 の上抜け待ち"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "60日安値から 7日。5日線 8.21 の上抜け待ち"
-        }
-      },
-      "chart_ric": "CTVA.N",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "target_trend",
-          "revenue",
-          "forecast"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "concern",
-            "value": -2.4,
-            "detail": "目標株価（平均）が14日前から -2.4%"
-          },
-          {
-            "key": "revenue",
-            "state": "concern",
-            "value": -5.8,
-            "detail": "売上が前年同期比 -5.8%"
-          },
-          {
-            "key": "earnings",
-            "state": "unknown",
-            "value": null,
-            "detail": "利益の前年同期比が取れない"
-          },
-          {
-            "key": "forecast",
-            "state": "concern",
-            "value": -33.6,
-            "detail": "予想EPS が実績EPS から -33.6%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "6762.T",
-      "name": "ＴＤＫ",
+      "ticker": "7011.T",
+      "name": "三菱重工業",
       "entry_rule": "analyst_gap_jp",
-      "timing": "待機中",
-      "timing_reason": "1番底 17日前 / 2番底 5日前（安値 2,107.00）、ネックライン 2,365.50 を上回っているが、上抜けた日ではない",
-      "price": 2575.5,
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
+      "price": 3109.0,
       "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 54.4,
-      "target_mean_price": 3975.625,
-      "target_low_price": 2700.0,
+      "as_of": "2026-12-03",
+      "gap_pct": 61.3,
+      "target_mean_price": 5015.625,
+      "target_low_price": 3110.0,
       "num_analyst_opinions": 16,
-      "pbr": 2.0996432,
-      "per": 12.60091,
-      "payout_ratio": 0.2298,
-      "equity_ratio": 0.49539010345003315,
+      "pbr": 3.2485785,
+      "per": 33.94846,
+      "payout_ratio": 0.29479998,
+      "equity_ratio": 0.37347931505708,
       "operating_cf_ok": true,
       "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "待機中",
-          "reason": "1番底 17日前 / 2番底 5日前（安値 2,107.00）、ネックライン 2,365.50 を上回っているが、上抜けた日ではない"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 2,420.30 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 2,420.30 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "6762.T",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "target_trend",
-          "forecast"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "concern",
-            "value": -4.7,
-            "detail": "目標株価（平均）が14日前から -4.7%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 26.6,
-            "detail": "売上が前年同期比 +26.6%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 37.0,
-            "detail": "利益が前年同期比 +37.0%"
-          },
-          {
-            "key": "forecast",
-            "state": "concern",
-            "value": -47.7,
-            "detail": "予想EPS が実績EPS から -47.7%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom",
-      "entry_rule": "analyst_gap_us",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 340.3599853515625,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 53.1,
-      "target_mean_price": 521.0466,
-      "target_low_price": 398.4699,
-      "num_analyst_opinions": 47,
-      "pbr": 16.299204,
-      "per": 41.255756,
-      "payout_ratio": 0.32439998,
-      "equity_ratio": 0.4751361840413345,
-      "operating_cf_ok": true,
-      "held": true,
       "paper_open": true,
       "timing_modes": {
         "double_bottom": {
@@ -1252,14 +1050,14 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 323.94 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 2,915.90 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 323.94 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 2,915.90 を上回っているが、上抜けた日ではない"
         }
       },
-      "chart_ric": "AVGO.O",
+      "chart_ric": "7011.T",
       "outlook": {
         "state": "concern",
         "concerns": [
@@ -1269,80 +1067,14 @@
           {
             "key": "target_trend",
             "state": "concern",
-            "value": -1.3,
-            "detail": "目標株価（平均）が14日前から -1.3%"
+            "value": -5.5,
+            "detail": "目標株価（平均）が14日前から -5.5%"
           },
           {
             "key": "revenue",
-            "state": "ok",
-            "value": 85.5,
-            "detail": "売上が前年同期比 +85.5%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 215.3,
-            "detail": "利益が前年同期比 +215.3%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 134.0,
-            "detail": "予想EPS が実績EPS から +134.0%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "APTV",
-      "name": "Aptiv",
-      "entry_rule": "value_screen",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 37.209999084472656,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 53.0,
-      "target_mean_price": 56.94444,
-      "target_low_price": 41.0,
-      "num_analyst_opinions": 18,
-      "pbr": 0.86232066,
-      "per": 10.393855,
-      "payout_ratio": 0.0,
-      "equity_ratio": 0.3932430700892666,
-      "operating_cf_ok": true,
-      "held": true,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "60日安値から 7日。5日線 37.77 の上抜け待ち"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "60日安値から 7日。5日線 37.77 の上抜け待ち"
-        }
-      },
-      "chart_ric": "APTV.N",
-      "outlook": {
-        "state": "good",
-        "concerns": [],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": 0.0,
-            "detail": "目標株価（平均）が14日前から +0.0%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 2.3,
-            "detail": "売上が前年同期比 +2.3%"
+            "state": "unknown",
+            "value": null,
+            "detail": "売上の前年同期比が取れない"
           },
           {
             "key": "earnings",
@@ -1353,95 +1085,29 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 68.4,
-            "detail": "予想EPS が実績EPS から +68.4%"
+            "value": 1.2,
+            "detail": "予想EPS が実績EPS から +1.2%"
           }
         ]
       }
     },
     {
-      "ticker": "APTV",
-      "name": "Aptiv",
-      "entry_rule": "analyst_gap_us",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 37.209999084472656,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 53.0,
-      "target_mean_price": 56.94444,
-      "target_low_price": 41.0,
-      "num_analyst_opinions": 18,
-      "pbr": 0.86232066,
-      "per": 10.393855,
-      "payout_ratio": 0.0,
-      "equity_ratio": 0.3932430700892666,
-      "operating_cf_ok": true,
-      "held": true,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "60日安値から 7日。5日線 37.77 の上抜け待ち"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "60日安値から 7日。5日線 37.77 の上抜け待ち"
-        }
-      },
-      "chart_ric": "APTV.N",
-      "outlook": {
-        "state": "good",
-        "concerns": [],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": 0.0,
-            "detail": "目標株価（平均）が14日前から +0.0%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 2.3,
-            "detail": "売上が前年同期比 +2.3%"
-          },
-          {
-            "key": "earnings",
-            "state": "unknown",
-            "value": null,
-            "detail": "利益の前年同期比が取れない"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 68.4,
-            "detail": "予想EPS が実績EPS から +68.4%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "AXON",
-      "name": "Axon Enterprise",
+      "ticker": "AMAT",
+      "name": "Applied Materials",
       "entry_rule": "analyst_gap_us",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
-      "price": 354.95001220703125,
+      "price": 344.0799865722656,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 52.5,
-      "target_mean_price": 541.3158,
-      "target_low_price": 380.0,
-      "num_analyst_opinions": 19,
-      "pbr": 7.67941,
-      "per": 119.11074,
-      "payout_ratio": 0.0,
-      "equity_ratio": 0.4632161447638127,
+      "as_of": "2026-12-03",
+      "gap_pct": 60.9,
+      "target_mean_price": 553.6,
+      "target_low_price": 358.0,
+      "num_analyst_opinions": 35,
+      "pbr": 10.451687,
+      "per": 27.264658,
+      "payout_ratio": 0.16479999,
+      "equity_ratio": 0.562412187663572,
       "operating_cf_ok": true,
       "held": false,
       "paper_open": true,
@@ -1452,80 +1118,14 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "60日安値から 7日。5日線 355.88 の上抜け待ち"
+          "reason": "5日線 334.91 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "60日安値から 7日。5日線 355.88 の上抜け待ち"
+          "reason": "5日線 334.91 を上回っているが、上抜けた日ではない"
         }
       },
-      "chart_ric": "AXON.O",
-      "outlook": {
-        "state": "good",
-        "concerns": [],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": 0.0,
-            "detail": "目標株価（平均）が14日前から +0.0%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 27.9,
-            "detail": "売上が前年同期比 +27.9%"
-          },
-          {
-            "key": "earnings",
-            "state": "unknown",
-            "value": null,
-            "detail": "利益の前年同期比が取れない"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 216.9,
-            "detail": "予想EPS が実績EPS から +216.9%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "NRG",
-      "name": "NRG Energy",
-      "entry_rule": "analyst_gap_us",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 101.77999877929688,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 51.7,
-      "target_mean_price": 154.35294,
-      "target_low_price": 104.0,
-      "num_analyst_opinions": 17,
-      "pbr": 4.6240516,
-      "per": 17.793707,
-      "payout_ratio": 0.32599998,
-      "equity_ratio": 0.057687028140013724,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 97.04 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 97.04 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "NRG.N",
+      "chart_ric": "AMAT.O",
       "outlook": {
         "state": "concern",
         "concerns": [
@@ -1535,26 +1135,166 @@
           {
             "key": "target_trend",
             "state": "concern",
-            "value": -2.5,
-            "detail": "目標株価（平均）が14日前から -2.5%"
+            "value": -1.5,
+            "detail": "目標株価（平均）が14日前から -1.5%"
           },
           {
             "key": "revenue",
             "state": "ok",
-            "value": 24.0,
-            "detail": "売上が前年同期比 +24.0%"
+            "value": 53.1,
+            "detail": "売上が前年同期比 +53.1%"
           },
           {
             "key": "earnings",
             "state": "ok",
-            "value": 275.4,
-            "detail": "利益が前年同期比 +275.4%"
+            "value": 43.1,
+            "detail": "利益が前年同期比 +43.1%"
           },
           {
             "key": "forecast",
             "state": "ok",
-            "value": 67.5,
-            "detail": "予想EPS が実績EPS から +67.5%"
+            "value": 96.2,
+            "detail": "予想EPS が実績EPS から +96.2%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "CTVA",
+      "name": "Corteva",
+      "entry_rule": "value_screen",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
+      "price": 8.289999961853027,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 53.5,
+      "target_mean_price": 12.72353,
+      "target_low_price": 10.0,
+      "num_analyst_opinions": 17,
+      "pbr": 0.5432503,
+      "per": 6.376923,
+      "payout_ratio": 0.5538,
+      "equity_ratio": 0.563519663904773,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
+        },
+        "confirm": {
+          "state": "成立",
+          "reason": "60日安値 7.89 を 8日前に更新後、5日線 8.22 を上抜け"
+        },
+        "confirm_near_low": {
+          "state": "未該当",
+          "reason": "60日安値 7.89 を 8日前に更新後、5日線 8.22 を上抜け。ただし終値が安値から 5.1% 上（5% 以内ではない）"
+        }
+      },
+      "chart_ric": "CTVA.N",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "target_trend",
+          "revenue",
+          "forecast"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "concern",
+            "value": -3.9,
+            "detail": "目標株価（平均）が14日前から -3.9%"
+          },
+          {
+            "key": "revenue",
+            "state": "concern",
+            "value": -5.8,
+            "detail": "売上が前年同期比 -5.8%"
+          },
+          {
+            "key": "earnings",
+            "state": "unknown",
+            "value": null,
+            "detail": "利益の前年同期比が取れない"
+          },
+          {
+            "key": "forecast",
+            "state": "concern",
+            "value": -33.6,
+            "detail": "予想EPS が実績EPS から -33.6%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "CTVA",
+      "name": "Corteva",
+      "entry_rule": "analyst_gap_us",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
+      "price": 8.289999961853027,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 53.5,
+      "target_mean_price": 12.72353,
+      "target_low_price": 10.0,
+      "num_analyst_opinions": 17,
+      "pbr": 0.5432503,
+      "per": 6.376923,
+      "payout_ratio": 0.5538,
+      "equity_ratio": 0.563519663904773,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
+        },
+        "confirm": {
+          "state": "成立",
+          "reason": "60日安値 7.89 を 8日前に更新後、5日線 8.22 を上抜け"
+        },
+        "confirm_near_low": {
+          "state": "未該当",
+          "reason": "60日安値 7.89 を 8日前に更新後、5日線 8.22 を上抜け。ただし終値が安値から 5.1% 上（5% 以内ではない）"
+        }
+      },
+      "chart_ric": "CTVA.N",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "target_trend",
+          "revenue",
+          "forecast"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "concern",
+            "value": -3.9,
+            "detail": "目標株価（平均）が14日前から -3.9%"
+          },
+          {
+            "key": "revenue",
+            "state": "concern",
+            "value": -5.8,
+            "detail": "売上が前年同期比 -5.8%"
+          },
+          {
+            "key": "earnings",
+            "state": "unknown",
+            "value": null,
+            "detail": "利益の前年同期比が取れない"
+          },
+          {
+            "key": "forecast",
+            "state": "concern",
+            "value": -33.6,
+            "detail": "予想EPS が実績EPS から -33.6%"
           }
         ]
       }
@@ -1564,16 +1304,16 @@
       "name": "EchoStar",
       "entry_rule": "analyst_gap_us",
       "timing": "待機中",
-      "timing_reason": "1番底 28日前 / 2番底 7日前（安値 84.26）、ネックライン 104.16。ネックライン上抜け待ち",
-      "price": 94.87000274658203,
+      "timing_reason": "1番底 29日前 / 2番底 8日前（安値 84.26）、ネックライン 104.16。ネックライン上抜け待ち",
+      "price": 93.52999877929688,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 50.8,
+      "as_of": "2026-12-03",
+      "gap_pct": 53.0,
       "target_mean_price": 143.1,
       "target_low_price": 118.0,
       "num_analyst_opinions": 10,
-      "pbr": 1.628334,
-      "per": 3.4398115,
+      "pbr": 1.6053345,
+      "per": 3.3912256,
       "payout_ratio": 0.0,
       "equity_ratio": 0.13403701917561356,
       "operating_cf_ok": false,
@@ -1582,15 +1322,15 @@
       "timing_modes": {
         "double_bottom": {
           "state": "待機中",
-          "reason": "1番底 28日前 / 2番底 7日前（安値 84.26）、ネックライン 104.16。ネックライン上抜け待ち"
+          "reason": "1番底 29日前 / 2番底 8日前（安値 84.26）、ネックライン 104.16。ネックライン上抜け待ち"
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 90.97 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 92.53 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 90.97 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 92.53 を上回っているが、上抜けた日ではない"
         }
       },
       "chart_ric": "ECHO.O",
@@ -1629,24 +1369,93 @@
       }
     },
     {
-      "ticker": "GLW",
-      "name": "Corning Inc.",
+      "ticker": "6762.T",
+      "name": "ＴＤＫ",
+      "entry_rule": "analyst_gap_jp",
+      "timing": "待機中",
+      "timing_reason": "1番底 18日前 / 2番底 6日前（安値 2,107.00）、ネックライン 2,365.50 を上回っているが、上抜けた日ではない",
+      "price": 2631.0,
+      "currency": "JPY",
+      "as_of": "2026-12-03",
+      "gap_pct": 51.1,
+      "target_mean_price": 3975.625,
+      "target_low_price": 2700.0,
+      "num_analyst_opinions": 16,
+      "pbr": 2.1448889,
+      "per": 12.87245,
+      "payout_ratio": 0.2298,
+      "equity_ratio": 0.49539010345003315,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "待機中",
+          "reason": "1番底 18日前 / 2番底 6日前（安値 2,107.00）、ネックライン 2,365.50 を上回っているが、上抜けた日ではない"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "5日線 2,504.70 を上回っているが、上抜けた日ではない"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "5日線 2,504.70 を上回っているが、上抜けた日ではない"
+        }
+      },
+      "chart_ric": "6762.T",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "target_trend",
+          "forecast"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "concern",
+            "value": -3.3,
+            "detail": "目標株価（平均）が14日前から -3.3%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 26.6,
+            "detail": "売上が前年同期比 +26.6%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 37.0,
+            "detail": "利益が前年同期比 +37.0%"
+          },
+          {
+            "key": "forecast",
+            "state": "concern",
+            "value": -47.7,
+            "detail": "予想EPS が実績EPS から -47.7%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
       "entry_rule": "analyst_gap_us",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 115.7300033569336,
+      "price": 344.0799865722656,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 48.5,
-      "target_mean_price": 171.88889,
-      "target_low_price": 120.0,
-      "num_analyst_opinions": 18,
-      "pbr": 7.669826,
-      "per": 46.85425,
-      "payout_ratio": 0.45340002,
-      "equity_ratio": 0.38116606404958675,
+      "as_of": "2026-12-03",
+      "gap_pct": 50.9,
+      "target_mean_price": 519.17426,
+      "target_low_price": 398.4699,
+      "num_analyst_opinions": 47,
+      "pbr": 16.477348,
+      "per": 41.706665,
+      "payout_ratio": 0.32439998,
+      "equity_ratio": 0.4751361840413345,
       "operating_cf_ok": true,
-      "held": false,
+      "held": true,
       "paper_open": true,
       "timing_modes": {
         "double_bottom": {
@@ -1655,41 +1464,43 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 109.56 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 332.59 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 109.56 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 332.59 を上回っているが、上抜けた日ではない"
         }
       },
-      "chart_ric": "GLW.N",
+      "chart_ric": "AVGO.O",
       "outlook": {
-        "state": "good",
-        "concerns": [],
+        "state": "concern",
+        "concerns": [
+          "target_trend"
+        ],
         "checks": [
           {
             "key": "target_trend",
-            "state": "ok",
-            "value": 0.0,
-            "detail": "目標株価（平均）が14日前から +0.0%"
+            "state": "concern",
+            "value": -1.4,
+            "detail": "目標株価（平均）が14日前から -1.4%"
           },
           {
             "key": "revenue",
             "state": "ok",
-            "value": 18.4,
-            "detail": "売上が前年同期比 +18.4%"
+            "value": 85.5,
+            "detail": "売上が前年同期比 +85.5%"
           },
           {
             "key": "earnings",
             "state": "ok",
-            "value": 56.0,
-            "detail": "利益が前年同期比 +56.0%"
+            "value": 215.3,
+            "detail": "利益が前年同期比 +215.3%"
           },
           {
             "key": "forecast",
             "state": "ok",
-            "value": 84.2,
-            "detail": "予想EPS が実績EPS から +84.2%"
+            "value": 134.0,
+            "detail": "予想EPS が実績EPS から +134.0%"
           }
         ]
       }
@@ -1699,16 +1510,16 @@
       "name": "Uber",
       "entry_rule": "analyst_gap_us",
       "timing": "待機中",
-      "timing_reason": "1番底 22日前 / 2番底 7日前（安値 63.47）、ネックライン 71.17。ネックライン上抜け待ち",
-      "price": 66.12999725341797,
+      "timing_reason": "1番底 23日前 / 2番底 8日前（安値 63.47）、ネックライン 71.17。2番底をつけている最中（ネックライン上抜け待ち）",
+      "price": 65.33999633789062,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 48.4,
+      "as_of": "2026-12-03",
+      "gap_pct": 50.2,
       "target_mean_price": 98.16174,
       "target_low_price": 70.0,
       "num_analyst_opinions": 46,
-      "pbr": 4.875765,
-      "per": 38.899998,
+      "pbr": 4.817518,
+      "per": 38.43529,
       "payout_ratio": 0.0,
       "equity_ratio": 0.4375424743535808,
       "operating_cf_ok": true,
@@ -1717,15 +1528,15 @@
       "timing_modes": {
         "double_bottom": {
           "state": "待機中",
-          "reason": "1番底 22日前 / 2番底 7日前（安値 63.47）、ネックライン 71.17。ネックライン上抜け待ち"
+          "reason": "1番底 23日前 / 2番底 8日前（安値 63.47）、ネックライン 71.17。2番底をつけている最中（ネックライン上抜け待ち）"
         },
         "confirm": {
           "state": "待機中",
-          "reason": "60日安値から 7日。5日線 66.18 の上抜け待ち"
+          "reason": "60日安値から 8日。5日線 65.98 の上抜け待ち"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "60日安値から 7日。5日線 66.18 の上抜け待ち"
+          "reason": "60日安値から 8日。5日線 65.98 の上抜け待ち"
         }
       },
       "chart_ric": "UBER.N",
@@ -1763,20 +1574,486 @@
       }
     },
     {
+      "ticker": "AXON",
+      "name": "Axon Enterprise",
+      "entry_rule": "analyst_gap_us",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
+      "price": 360.55999755859375,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 50.1,
+      "target_mean_price": 541.3158,
+      "target_low_price": 380.0,
+      "num_analyst_opinions": 19,
+      "pbr": 7.800783,
+      "per": 115.93569,
+      "payout_ratio": 0.0,
+      "equity_ratio": 0.4632161447638127,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 2回）"
+        },
+        "confirm": {
+          "state": "成立",
+          "reason": "60日安値 291.14 を 8日前に更新後、5日線 359.38 を上抜け"
+        },
+        "confirm_near_low": {
+          "state": "未該当",
+          "reason": "60日安値 291.14 を 8日前に更新後、5日線 359.38 を上抜け。ただし終値が安値から 23.8% 上（5% 以内ではない）"
+        }
+      },
+      "chart_ric": "AXON.O",
+      "outlook": {
+        "state": "good",
+        "concerns": [],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": 0.0,
+            "detail": "目標株価（平均）が14日前から +0.0%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 27.9,
+            "detail": "売上が前年同期比 +27.9%"
+          },
+          {
+            "key": "earnings",
+            "state": "unknown",
+            "value": null,
+            "detail": "利益の前年同期比が取れない"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 203.7,
+            "detail": "予想EPS が実績EPS から +203.7%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "NRG",
+      "name": "NRG Energy",
+      "entry_rule": "analyst_gap_us",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
+      "price": 102.9000015258789,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 50.0,
+      "target_mean_price": 154.35294,
+      "target_low_price": 104.0,
+      "num_analyst_opinions": 17,
+      "pbr": 4.6749353,
+      "per": 17.989511,
+      "payout_ratio": 0.32599998,
+      "equity_ratio": 0.057687028140013724,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "5日線 99.23 を上回っているが、上抜けた日ではない"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "5日線 99.23 を上回っているが、上抜けた日ではない"
+        }
+      },
+      "chart_ric": "NRG.N",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "target_trend"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "concern",
+            "value": -2.5,
+            "detail": "目標株価（平均）が14日前から -2.5%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 24.0,
+            "detail": "売上が前年同期比 +24.0%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 275.4,
+            "detail": "利益が前年同期比 +275.4%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 67.5,
+            "detail": "予想EPS が実績EPS から +67.5%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "APTV",
+      "name": "Aptiv",
+      "entry_rule": "value_screen",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
+      "price": 38.060001373291016,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 49.6,
+      "target_mean_price": 56.94444,
+      "target_low_price": 41.0,
+      "num_analyst_opinions": 18,
+      "pbr": 0.882019,
+      "per": 10.631286,
+      "payout_ratio": 0.0,
+      "equity_ratio": 0.3932430700892666,
+      "operating_cf_ok": true,
+      "held": true,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
+        },
+        "confirm": {
+          "state": "成立",
+          "reason": "60日安値 35.33 を 8日前に更新後、5日線 37.88 を上抜け"
+        },
+        "confirm_near_low": {
+          "state": "未該当",
+          "reason": "60日安値 35.33 を 8日前に更新後、5日線 37.88 を上抜け。ただし終値が安値から 7.7% 上（5% 以内ではない）"
+        }
+      },
+      "chart_ric": "APTV.N",
+      "outlook": {
+        "state": "good",
+        "concerns": [],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": 0.0,
+            "detail": "目標株価（平均）が14日前から +0.0%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 2.3,
+            "detail": "売上が前年同期比 +2.3%"
+          },
+          {
+            "key": "earnings",
+            "state": "unknown",
+            "value": null,
+            "detail": "利益の前年同期比が取れない"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 68.4,
+            "detail": "予想EPS が実績EPS から +68.4%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "APTV",
+      "name": "Aptiv",
+      "entry_rule": "analyst_gap_us",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
+      "price": 38.060001373291016,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 49.6,
+      "target_mean_price": 56.94444,
+      "target_low_price": 41.0,
+      "num_analyst_opinions": 18,
+      "pbr": 0.882019,
+      "per": 10.631286,
+      "payout_ratio": 0.0,
+      "equity_ratio": 0.3932430700892666,
+      "operating_cf_ok": true,
+      "held": true,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
+        },
+        "confirm": {
+          "state": "成立",
+          "reason": "60日安値 35.33 を 8日前に更新後、5日線 37.88 を上抜け"
+        },
+        "confirm_near_low": {
+          "state": "未該当",
+          "reason": "60日安値 35.33 を 8日前に更新後、5日線 37.88 を上抜け。ただし終値が安値から 7.7% 上（5% 以内ではない）"
+        }
+      },
+      "chart_ric": "APTV.N",
+      "outlook": {
+        "state": "good",
+        "concerns": [],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": 0.0,
+            "detail": "目標株価（平均）が14日前から +0.0%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 2.3,
+            "detail": "売上が前年同期比 +2.3%"
+          },
+          {
+            "key": "earnings",
+            "state": "unknown",
+            "value": null,
+            "detail": "利益の前年同期比が取れない"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 68.4,
+            "detail": "予想EPS が実績EPS から +68.4%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "BKNG",
+      "name": "Booking Holdings",
+      "entry_rule": "analyst_gap_us",
+      "timing": "待機中",
+      "timing_reason": "1番底 25日前 / 2番底 8日前（安値 144.91）、ネックライン 170.97。2番底をつけている最中（ネックライン上抜け待ち）",
+      "price": 147.9199981689453,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 45.4,
+      "target_mean_price": 215.05882,
+      "target_low_price": 150.0,
+      "num_analyst_opinions": 34,
+      "pbr": -10.603584,
+      "per": 16.043383,
+      "payout_ratio": 0.1784,
+      "equity_ratio": -0.19060962274466922,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "待機中",
+          "reason": "1番底 25日前 / 2番底 8日前（安値 144.91）、ネックライン 170.97。2番底をつけている最中（ネックライン上抜け待ち）"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "60日安値から 8日。5日線 150.08 の上抜け待ち"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "60日安値から 8日。5日線 150.08 の上抜け待ち"
+        }
+      },
+      "chart_ric": "BKNG.O",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "revenue"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": -0.2,
+            "detail": "目標株価（平均）が14日前から -0.2%"
+          },
+          {
+            "key": "revenue",
+            "state": "concern",
+            "value": -1.3,
+            "detail": "売上が前年同期比 -1.3%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 6.8,
+            "detail": "利益が前年同期比 +6.8%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 32.7,
+            "detail": "予想EPS が実績EPS から +32.7%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "GLW",
+      "name": "Corning Inc.",
+      "entry_rule": "analyst_gap_us",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
+      "price": 119.62999725341797,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 43.7,
+      "target_mean_price": 171.88889,
+      "target_low_price": 120.0,
+      "num_analyst_opinions": 18,
+      "pbr": 7.9282923,
+      "per": 48.433197,
+      "payout_ratio": 0.45340002,
+      "equity_ratio": 0.38116606404958675,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "5日線 113.44 を上回っているが、上抜けた日ではない"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "5日線 113.44 を上回っているが、上抜けた日ではない"
+        }
+      },
+      "chart_ric": "GLW.N",
+      "outlook": {
+        "state": "good",
+        "concerns": [],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": 0.0,
+            "detail": "目標株価（平均）が14日前から +0.0%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 18.4,
+            "detail": "売上が前年同期比 +18.4%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 56.0,
+            "detail": "利益が前年同期比 +56.0%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 84.2,
+            "detail": "予想EPS が実績EPS から +84.2%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "DASH",
+      "name": "DoorDash",
+      "entry_rule": "analyst_gap_us",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
+      "price": 174.52999877929688,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 43.5,
+      "target_mean_price": 250.40163,
+      "target_low_price": 200.0,
+      "num_analyst_opinions": 37,
+      "pbr": 7.099622,
+      "per": 72.41908,
+      "payout_ratio": 0.0,
+      "equity_ratio": 0.5103514929548807,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "5日線 171.08 を上回っているが、上抜けた日ではない"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "5日線 171.08 を上回っているが、上抜けた日ではない"
+        }
+      },
+      "chart_ric": "DASH.O",
+      "outlook": {
+        "state": "good",
+        "concerns": [],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": 0.0,
+            "detail": "目標株価（平均）が14日前から +0.0%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 34.0,
+            "detail": "売上が前年同期比 +34.0%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 91.6,
+            "detail": "利益が前年同期比 +91.6%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 216.5,
+            "detail": "予想EPS が実績EPS から +216.5%"
+          }
+        ]
+      }
+    },
+    {
       "ticker": "Q",
       "name": "Qnity Electronics",
       "entry_rule": "analyst_gap_us",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 117.1500015258789,
+      "price": 121.69000244140625,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 47.9,
+      "as_of": "2026-12-03",
+      "gap_pct": 42.4,
       "target_mean_price": 173.3,
       "target_low_price": 150.0,
       "num_analyst_opinions": 10,
-      "pbr": 3.2288737,
-      "per": 44.04135,
+      "pbr": 3.3540046,
+      "per": 45.74812,
       "payout_ratio": 0.112799995,
       "equity_ratio": 0.5042643923240938,
       "operating_cf_ok": true,
@@ -1789,11 +2066,11 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 114.19 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 116.85 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 114.19 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 116.85 を上回っているが、上抜けた日ではない"
         }
       },
       "chart_ric": "Q.N",
@@ -1831,154 +2108,20 @@
       }
     },
     {
-      "ticker": "DASH",
-      "name": "DoorDash",
-      "entry_rule": "analyst_gap_us",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 175.69000244140625,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 42.5,
-      "target_mean_price": 250.39105,
-      "target_low_price": 200.0,
-      "num_analyst_opinions": 38,
-      "pbr": 7.1468086,
-      "per": 72.599174,
-      "payout_ratio": 0.0,
-      "equity_ratio": 0.5103514929548807,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 169.45 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 169.45 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "DASH.O",
-      "outlook": {
-        "state": "good",
-        "concerns": [],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": 0.0,
-            "detail": "目標株価（平均）が14日前から +0.0%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 34.0,
-            "detail": "売上が前年同期比 +34.0%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 91.6,
-            "detail": "利益が前年同期比 +91.6%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 215.1,
-            "detail": "予想EPS が実績EPS から +215.1%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices",
-      "entry_rule": "analyst_gap_us",
-      "timing": "待機中",
-      "timing_reason": "1番底 18日前 / 2番底 4日前（安値 404.40）、ネックライン 585.30。ネックライン上抜け待ち",
-      "price": 457.75,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 41.3,
-      "target_mean_price": 646.82446,
-      "target_low_price": 500.0,
-      "num_analyst_opinions": 49,
-      "pbr": 10.976954,
-      "per": 97.80983,
-      "payout_ratio": 0.0,
-      "equity_ratio": 0.8189558796765722,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "待機中",
-          "reason": "1番底 18日前 / 2番底 4日前（安値 404.40）、ネックライン 585.30。ネックライン上抜け待ち"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 435.96 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 435.96 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "AMD.O",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "target_trend"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "concern",
-            "value": -1.7,
-            "detail": "目標株価（平均）が14日前から -1.7%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 44.7,
-            "detail": "売上が前年同期比 +44.7%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 93.8,
-            "detail": "利益が前年同期比 +93.8%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 276.9,
-            "detail": "予想EPS が実績EPS から +276.9%"
-          }
-        ]
-      }
-    },
-    {
       "ticker": "WYNN",
       "name": "Wynn Resorts",
       "entry_rule": "analyst_gap_us",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 82.2699966430664,
+      "price": 81.9000015258789,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 40.9,
+      "as_of": "2026-12-03",
+      "gap_pct": 41.5,
       "target_mean_price": 115.9,
       "target_low_price": 93.0,
       "num_analyst_opinions": 20,
-      "pbr": -38.300743,
-      "per": 23.240112,
+      "pbr": -38.12849,
+      "per": 23.135593,
       "payout_ratio": 0.2825,
       "equity_ratio": -0.021016901207091758,
       "operating_cf_ok": true,
@@ -1991,11 +2134,11 @@
         },
         "confirm": {
           "state": "未該当",
-          "reason": "60日安値の更新が 24日前（20日以内ではない）"
+          "reason": "60日安値の更新が 25日前（20日以内ではない）"
         },
         "confirm_near_low": {
           "state": "未該当",
-          "reason": "60日安値の更新が 24日前（20日以内ではない）"
+          "reason": "60日安値の更新が 25日前（20日以内ではない）"
         }
       },
       "chart_ric": "WYNN.O",
@@ -2034,20 +2177,86 @@
       }
     },
     {
+      "ticker": "COF",
+      "name": "Capital One",
+      "entry_rule": "analyst_gap_us",
+      "timing": "待機中",
+      "timing_reason": "安値圏 178.66 にいる（タッチ 1回目）。2番底の形成待ち",
+      "price": 179.4600067138672,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 40.6,
+      "target_mean_price": 252.38,
+      "target_low_price": 213.36,
+      "num_analyst_opinions": 22,
+      "pbr": 1.0257906,
+      "per": 10.996325,
+      "payout_ratio": 0.19610001,
+      "equity_ratio": 0.1698273117402008,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "待機中",
+          "reason": "安値圏 178.66 にいる（タッチ 1回目）。2番底の形成待ち"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "60日安値から 8日。5日線 182.74 の上抜け待ち"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "60日安値から 8日。5日線 182.74 の上抜け待ち"
+        }
+      },
+      "chart_ric": "COF.N",
+      "outlook": {
+        "state": "good",
+        "concerns": [],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": -0.8,
+            "detail": "目標株価（平均）が14日前から -0.8%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 6.2,
+            "detail": "売上が前年同期比 +6.2%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 16.2,
+            "detail": "利益が前年同期比 +16.2%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 46.3,
+            "detail": "予想EPS が実績EPS から +46.3%"
+          }
+        ]
+      }
+    },
+    {
       "ticker": "BKR",
       "name": "Baker Hughes",
       "entry_rule": "analyst_gap_us",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 49.20000076293945,
+      "price": 49.40999984741211,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 40.8,
+      "as_of": "2026-12-03",
+      "gap_pct": 40.2,
       "target_mean_price": 69.29167,
       "target_low_price": 51.0,
       "num_analyst_opinions": 24,
-      "pbr": 2.425916,
-      "per": 16.907217,
+      "pbr": 2.4362705,
+      "per": 16.979382,
       "payout_ratio": 0.31620002,
       "equity_ratio": 0.4607030160710354,
       "operating_cf_ok": true,
@@ -2060,11 +2269,11 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 48.09 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 48.70 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 48.09 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 48.70 を上回っているが、上抜けた日ではない"
         }
       },
       "chart_ric": "BKR.O",
@@ -2103,488 +2312,20 @@
       }
     },
     {
-      "ticker": "HPE",
-      "name": "Hewlett Packard Enterprise",
-      "entry_rule": "analyst_gap_us",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
-      "price": 46.130001068115234,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 40.4,
-      "target_mean_price": 64.77333,
-      "target_low_price": 50.0,
-      "num_analyst_opinions": 21,
-      "pbr": 2.203066,
-      "per": 15.026059,
-      "payout_ratio": 0.2874,
-      "equity_ratio": 0.32524438120833665,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 2回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 44.21 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 44.21 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "HPE.N",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "target_trend"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "concern",
-            "value": -9.1,
-            "detail": "目標株価（平均）が14日前から -9.1%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 50.3,
-            "detail": "売上が前年同期比 +50.3%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 1047.2,
-            "detail": "利益が前年同期比 +1047.2%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 93.6,
-            "detail": "予想EPS が実績EPS から +93.6%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "2802.T",
-      "name": "味の素",
-      "entry_rule": "analyst_gap_jp",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 4385.0,
-      "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 38.1,
-      "target_mean_price": 6057.143,
-      "target_low_price": 5100.0,
-      "num_analyst_opinions": 14,
-      "pbr": 5.45139,
-      "per": 26.166607,
-      "payout_ratio": 0.3068,
-      "equity_ratio": 0.4253155854345693,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 4,229.80 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 4,229.80 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "2802.T",
-      "outlook": {
-        "state": "good",
-        "concerns": [],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": -0.7,
-            "detail": "目標株価（平均）が14日前から -0.7%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 11.8,
-            "detail": "売上が前年同期比 +11.8%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 98.5,
-            "detail": "利益が前年同期比 +98.5%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 38.5,
-            "detail": "予想EPS が実績EPS から +38.5%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "CMI",
-      "name": "Cummins",
-      "entry_rule": "analyst_gap_us",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
-      "price": 449.2200012207031,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 38.1,
-      "target_mean_price": 620.16315,
-      "target_low_price": 462.0,
-      "num_analyst_opinions": 19,
-      "pbr": 4.619181,
-      "per": 17.868736,
-      "payout_ratio": 0.3421,
-      "equity_ratio": 0.36329136267357026,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 2回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 438.45 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 438.45 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "CMI.N",
-      "outlook": {
-        "state": "good",
-        "concerns": [],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": 0.0,
-            "detail": "目標株価（平均）が14日前から +0.0%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 13.5,
-            "detail": "売上が前年同期比 +13.5%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 113.7,
-            "detail": "利益が前年同期比 +113.7%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 34.2,
-            "detail": "予想EPS が実績EPS から +34.2%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "6273.T",
-      "name": "ＳＭＣ",
-      "entry_rule": "analyst_gap_jp",
-      "timing": "待機中",
-      "timing_reason": "1番底 17日前 / 2番底 5日前（安値 55,290.00）、ネックライン 62,320.00。ネックライン上抜け待ち",
-      "price": 62020.0,
-      "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 38.0,
-      "target_mean_price": 85575.0,
-      "target_low_price": 69000.0,
-      "num_analyst_opinions": 16,
-      "pbr": 1.7971957,
-      "per": 17.968739,
-      "payout_ratio": 0.2917,
-      "equity_ratio": 0.9148966081056823,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "待機中",
-          "reason": "1番底 17日前 / 2番底 5日前（安値 55,290.00）、ネックライン 62,320.00。ネックライン上抜け待ち"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 59,708.00 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 59,708.00 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "6273.T",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "forecast"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": 0.0,
-            "detail": "目標株価（平均）が14日前から +0.0%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 41.3,
-            "detail": "売上が前年同期比 +41.3%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 39.2,
-            "detail": "利益が前年同期比 +39.2%"
-          },
-          {
-            "key": "forecast",
-            "state": "concern",
-            "value": -4.9,
-            "detail": "予想EPS が実績EPS から -4.9%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "COF",
-      "name": "Capital One",
-      "entry_rule": "analyst_gap_us",
-      "timing": "待機中",
-      "timing_reason": "安値圏 178.66 にいる（タッチ 1回目）。2番底の形成待ち",
-      "price": 182.8800048828125,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 38.0,
-      "target_mean_price": 252.38,
-      "target_low_price": 213.36,
-      "num_analyst_opinions": 22,
-      "pbr": 1.0453392,
-      "per": 11.205883,
-      "payout_ratio": 0.19610001,
-      "equity_ratio": 0.1698273117402008,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "待機中",
-          "reason": "安値圏 178.66 にいる（タッチ 1回目）。2番底の形成待ち"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "60日安値から 7日。5日線 183.35 の上抜け待ち"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "60日安値から 7日。5日線 183.35 の上抜け待ち"
-        }
-      },
-      "chart_ric": "COF.N",
-      "outlook": {
-        "state": "good",
-        "concerns": [],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": -0.8,
-            "detail": "目標株価（平均）が14日前から -0.8%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 6.2,
-            "detail": "売上が前年同期比 +6.2%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 16.2,
-            "detail": "利益が前年同期比 +16.2%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 46.3,
-            "detail": "予想EPS が実績EPS から +46.3%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "MCHP",
-      "name": "Microchip Technology",
-      "entry_rule": "analyst_gap_us",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
-      "price": 61.83000183105469,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 37.6,
-      "target_mean_price": 85.08,
-      "target_low_price": 62.0,
-      "num_analyst_opinions": 25,
-      "pbr": 5.0672026,
-      "per": 44.804348,
-      "payout_ratio": 1.3684,
-      "equity_ratio": 0.447623885707128,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 2回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 61.24 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 61.24 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "MCHP.O",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "target_trend"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "concern",
-            "value": -1.6,
-            "detail": "目標株価（平均）が14日前から -1.6%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 42.2,
-            "detail": "売上が前年同期比 +42.2%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 2541.8,
-            "detail": "利益が前年同期比 +2541.8%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 223.0,
-            "detail": "予想EPS が実績EPS から +223.0%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "ON",
-      "name": "ON Semiconductor",
-      "entry_rule": "analyst_gap_us",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
-      "price": 69.76000213623047,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 36.7,
-      "target_mean_price": 95.36,
-      "target_low_price": 75.0,
-      "num_analyst_opinions": 25,
-      "pbr": 3.5914335,
-      "per": 38.54144,
-      "payout_ratio": 0.0,
-      "equity_ratio": 0.6126827476625066,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 2回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 67.84 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 67.84 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "ON.O",
-      "outlook": {
-        "state": "good",
-        "concerns": [],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": -0.8,
-            "detail": "目標株価（平均）が14日前から -0.8%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 11.1,
-            "detail": "売上が前年同期比 +11.1%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 26.1,
-            "detail": "利益が前年同期比 +26.1%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 161.3,
-            "detail": "予想EPS が実績EPS から +161.3%"
-          }
-        ]
-      }
-    },
-    {
       "ticker": "EXE",
       "name": "Expand Energy",
       "entry_rule": "analyst_gap_us",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 87.66000366210938,
+      "price": 86.08999633789062,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 36.4,
+      "as_of": "2026-12-03",
+      "gap_pct": 38.8,
       "target_mean_price": 119.53571,
       "target_low_price": 92.0,
       "num_analyst_opinions": 28,
-      "pbr": 1.0381829,
-      "per": 7.563417,
+      "pbr": 1.0195888,
+      "per": 7.4279547,
       "payout_ratio": 0.1984,
       "equity_ratio": 0.6567681267013116,
       "operating_cf_ok": true,
@@ -2597,11 +2338,11 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 87.29 を上回っているが、上抜けた日ではない"
+          "reason": "60日安値から 7日。5日線 87.15 の上抜け待ち"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 87.29 を上回っているが、上抜けた日ではない"
+          "reason": "60日安値から 7日。5日線 87.15 の上抜け待ち"
         }
       },
       "chart_ric": "EXE.O",
@@ -2641,158 +2382,20 @@
       }
     },
     {
-      "ticker": "5020.T",
-      "name": "ＥＮＥＯＳホールディングス",
-      "entry_rule": "value_screen",
-      "timing": "待機中",
-      "timing_reason": "1番底 17日前 / 2番底 5日前（安値 1,144.00）、ネックライン 1,249.50。ネックライン上抜け待ち",
-      "price": 1249.0,
-      "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 36.2,
-      "target_mean_price": 1701.6666,
-      "target_low_price": 1500.0,
-      "num_analyst_opinions": 6,
-      "pbr": 0.8723109,
-      "per": 4.742738,
-      "payout_ratio": 0.1367,
-      "equity_ratio": 0.3705364692707993,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "待機中",
-          "reason": "1番底 17日前 / 2番底 5日前（安値 1,144.00）、ネックライン 1,249.50。ネックライン上抜け待ち"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 1,217.40 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 1,217.40 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "5020.T",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "forecast"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": 2.2,
-            "detail": "目標株価（平均）が14日前から +2.2%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 19.2,
-            "detail": "売上が前年同期比 +19.2%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 24.1,
-            "detail": "利益が前年同期比 +24.1%"
-          },
-          {
-            "key": "forecast",
-            "state": "concern",
-            "value": -62.2,
-            "detail": "予想EPS が実績EPS から -62.2%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet Inc. (Class A)",
-      "entry_rule": "analyst_gap_us",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
-      "price": 291.6300048828125,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 35.2,
-      "target_mean_price": 394.38742,
-      "target_low_price": 300.0,
-      "num_analyst_opinions": 54,
-      "pbr": 5.436193,
-      "per": 15.228722,
-      "payout_ratio": 0.044899996,
-      "equity_ratio": 0.6975949173583568,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 2回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 286.97 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 286.97 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "GOOGL.O",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "target_trend",
-          "earnings",
-          "forecast"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "concern",
-            "value": -1.5,
-            "detail": "目標株価（平均）が14日前から -1.5%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 24.7,
-            "detail": "売上が前年同期比 +24.7%"
-          },
-          {
-            "key": "earnings",
-            "state": "concern",
-            "value": -25.3,
-            "detail": "利益が前年同期比 -25.3%"
-          },
-          {
-            "key": "forecast",
-            "state": "concern",
-            "value": -20.1,
-            "detail": "予想EPS が実績EPS から -20.1%"
-          }
-        ]
-      }
-    },
-    {
       "ticker": "LVS",
       "name": "Las Vegas Sands",
       "entry_rule": "analyst_gap_us",
       "timing": "待機中",
-      "timing_reason": "1番底 27日前 / 2番底 0日前（安値 35.68）、ネックライン 41.15。2番底をつけている最中（ネックライン上抜け待ち）",
-      "price": 36.380001068115234,
+      "timing_reason": "1番底 28日前 / 2番底 0日前（安値 35.59）、ネックライン 41.15。2番底をつけている最中（ネックライン上抜け待ち）",
+      "price": 35.59000015258789,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 35.1,
+      "as_of": "2026-12-03",
+      "gap_pct": 38.1,
       "target_mean_price": 49.14737,
       "target_low_price": 37.0,
       "num_analyst_opinions": 19,
-      "pbr": -66.26594,
-      "per": 14.909836,
+      "pbr": -64.82696,
+      "per": 14.586065,
       "payout_ratio": 0.4713,
       "equity_ratio": 0.07253649635036497,
       "operating_cf_ok": true,
@@ -2801,15 +2404,15 @@
       "timing_modes": {
         "double_bottom": {
           "state": "待機中",
-          "reason": "1番底 27日前 / 2番底 0日前（安値 35.68）、ネックライン 41.15。2番底をつけている最中（ネックライン上抜け待ち）"
+          "reason": "1番底 28日前 / 2番底 0日前（安値 35.59）、ネックライン 41.15。2番底をつけている最中（ネックライン上抜け待ち）"
         },
         "confirm": {
-          "state": "未該当",
-          "reason": "60日安値の更新が 27日前（20日以内ではない）"
+          "state": "待機中",
+          "reason": "60日安値 35.59 を更新。5日線の上抜け待ち"
         },
         "confirm_near_low": {
-          "state": "未該当",
-          "reason": "60日安値の更新が 27日前（20日以内ではない）"
+          "state": "待機中",
+          "reason": "60日安値 35.59 を更新。5日線の上抜け待ち"
         }
       },
       "chart_ric": "LVS.N",
@@ -2848,20 +2451,288 @@
       }
     },
     {
+      "ticker": "DVN",
+      "name": "Devon Energy",
+      "entry_rule": "analyst_gap_us",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
+      "price": 43.41999816894531,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 37.8,
+      "target_mean_price": 59.81481,
+      "target_low_price": 44.0,
+      "num_analyst_opinions": 27,
+      "pbr": 1.1791222,
+      "per": 10.192488,
+      "payout_ratio": 0.2629,
+      "equity_ratio": 0.49140795594797304,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "60日安値から 7日。5日線 43.89 の上抜け待ち"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "60日安値から 7日。5日線 43.89 の上抜け待ち"
+        }
+      },
+      "chart_ric": "DVN.N",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "earnings"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": 0.0,
+            "detail": "目標株価（平均）が14日前から +0.0%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 74.0,
+            "detail": "売上が前年同期比 +74.0%"
+          },
+          {
+            "key": "earnings",
+            "state": "concern",
+            "value": -19.3,
+            "detail": "利益が前年同期比 -19.3%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 20.7,
+            "detail": "予想EPS が実績EPS から +20.7%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "TRMB",
+      "name": "Trimble Inc.",
+      "entry_rule": "analyst_gap_us",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
+      "price": 54.4900016784668,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 36.1,
+      "target_mean_price": 74.18182,
+      "target_low_price": 60.0,
+      "num_analyst_opinions": 11,
+      "pbr": 2.5143042,
+      "per": null,
+      "payout_ratio": 0.0,
+      "equity_ratio": 0.6267396907216495,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "60日安値から 8日。5日線 55.20 の上抜け待ち"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "60日安値から 8日。5日線 55.20 の上抜け待ち"
+        }
+      },
+      "chart_ric": "TRMB.O",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "earnings"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": 0.0,
+            "detail": "目標株価（平均）が14日前から +0.0%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 7.3,
+            "detail": "売上が前年同期比 +7.3%"
+          },
+          {
+            "key": "earnings",
+            "state": "concern",
+            "value": -45.7,
+            "detail": "利益が前年同期比 -45.7%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": null,
+            "detail": "実績EPS -0.69（赤字）→ 予想EPS 4.03"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "CMI",
+      "name": "Cummins",
+      "entry_rule": "analyst_gap_us",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
+      "price": 456.510009765625,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 35.8,
+      "target_mean_price": 620.16315,
+      "target_low_price": 462.0,
+      "num_analyst_opinions": 19,
+      "pbr": 4.694142,
+      "per": 19.045057,
+      "payout_ratio": 0.3421,
+      "equity_ratio": 0.36329136267357026,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 2回）"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "5日線 445.61 を上回っているが、上抜けた日ではない"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "5日線 445.61 を上回っているが、上抜けた日ではない"
+        }
+      },
+      "chart_ric": "CMI.N",
+      "outlook": {
+        "state": "good",
+        "concerns": [],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": 0.0,
+            "detail": "目標株価（平均）が14日前から +0.0%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 13.5,
+            "detail": "売上が前年同期比 +13.5%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 113.7,
+            "detail": "利益が前年同期比 +113.7%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 40.7,
+            "detail": "予想EPS が実績EPS から +40.7%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "2802.T",
+      "name": "味の素",
+      "entry_rule": "analyst_gap_jp",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
+      "price": 4470.0,
+      "currency": "JPY",
+      "as_of": "2026-12-03",
+      "gap_pct": 35.5,
+      "target_mean_price": 6057.143,
+      "target_low_price": 5100.0,
+      "num_analyst_opinions": 14,
+      "pbr": 5.557061,
+      "per": 27.431728,
+      "payout_ratio": 0.3068,
+      "equity_ratio": 0.4253155854345693,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "5日線 4,322.00 を上回っているが、上抜けた日ではない"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "5日線 4,322.00 を上回っているが、上抜けた日ではない"
+        }
+      },
+      "chart_ric": "2802.T",
+      "outlook": {
+        "state": "good",
+        "concerns": [],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": -0.7,
+            "detail": "目標株価（平均）が14日前から -0.7%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 11.8,
+            "detail": "売上が前年同期比 +11.8%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 98.5,
+            "detail": "利益が前年同期比 +98.5%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 42.5,
+            "detail": "予想EPS が実績EPS から +42.5%"
+          }
+        ]
+      }
+    },
+    {
       "ticker": "GOOG",
       "name": "Alphabet Inc. (Class C)",
       "entry_rule": "analyst_gap_us",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
-      "price": 288.489990234375,
+      "price": 287.739990234375,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 34.9,
+      "as_of": "2026-12-03",
+      "gap_pct": 35.3,
       "target_mean_price": 389.2,
       "target_low_price": 320.0,
       "num_analyst_opinions": 15,
-      "pbr": 5.3776608,
-      "per": 15.064752,
+      "pbr": 5.3636804,
+      "per": 15.025587,
       "payout_ratio": 0.044899996,
       "equity_ratio": 0.6975949173583568,
       "operating_cf_ok": true,
@@ -2874,11 +2745,11 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 284.06 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 287.41 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 284.06 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 287.41 を上回っているが、上抜けた日ではない"
         }
       },
       "chart_ric": "GOOG.O",
@@ -2917,20 +2788,224 @@
       }
     },
     {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc. (Class A)",
+      "entry_rule": "analyst_gap_us",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
+      "price": 291.7099914550781,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 35.2,
+      "target_mean_price": 394.38742,
+      "target_low_price": 300.0,
+      "num_analyst_opinions": 54,
+      "pbr": 5.437684,
+      "per": 15.232898,
+      "payout_ratio": 0.044899996,
+      "equity_ratio": 0.6975949173583568,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 2回）"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "5日線 290.69 を上回っているが、上抜けた日ではない"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "5日線 290.69 を上回っているが、上抜けた日ではない"
+        }
+      },
+      "chart_ric": "GOOGL.O",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "target_trend",
+          "earnings",
+          "forecast"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "concern",
+            "value": -1.4,
+            "detail": "目標株価（平均）が14日前から -1.4%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 24.7,
+            "detail": "売上が前年同期比 +24.7%"
+          },
+          {
+            "key": "earnings",
+            "state": "concern",
+            "value": -25.3,
+            "detail": "利益が前年同期比 -25.3%"
+          },
+          {
+            "key": "forecast",
+            "state": "concern",
+            "value": -20.1,
+            "detail": "予想EPS が実績EPS から -20.1%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "HPE",
+      "name": "Hewlett Packard Enterprise",
+      "entry_rule": "analyst_gap_us",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
+      "price": 48.0099983215332,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 34.9,
+      "target_mean_price": 64.77333,
+      "target_low_price": 50.0,
+      "num_analyst_opinions": 21,
+      "pbr": 2.2928507,
+      "per": 15.638436,
+      "payout_ratio": 0.2874,
+      "equity_ratio": 0.32524438120833665,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 2回）"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "5日線 45.64 を上回っているが、上抜けた日ではない"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "5日線 45.64 を上回っているが、上抜けた日ではない"
+        }
+      },
+      "chart_ric": "HPE.N",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "target_trend"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "concern",
+            "value": -9.1,
+            "detail": "目標株価（平均）が14日前から -9.1%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 50.3,
+            "detail": "売上が前年同期比 +50.3%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 1047.2,
+            "detail": "利益が前年同期比 +1047.2%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 93.6,
+            "detail": "予想EPS が実績EPS から +93.6%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "entry_rule": "analyst_gap_us",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
+      "price": 627.510009765625,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 34.5,
+      "target_mean_price": 844.2607,
+      "target_low_price": 685.0,
+      "num_analyst_opinions": 58,
+      "pbr": 5.888408,
+      "per": 20.70307,
+      "payout_ratio": 0.0716,
+      "equity_ratio": 0.5935260545159977,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "60日安値から 8日。5日線 636.84 の上抜け待ち"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "60日安値から 8日。5日線 636.84 の上抜け待ち"
+        }
+      },
+      "chart_ric": "META.O",
+      "outlook": {
+        "state": "good",
+        "concerns": [],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": -0.5,
+            "detail": "目標株価（平均）が14日前から -0.5%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 26.1,
+            "detail": "売上が前年同期比 +26.1%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 264.8,
+            "detail": "利益が前年同期比 +264.8%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 17.3,
+            "detail": "予想EPS が実績EPS から +17.3%"
+          }
+        ]
+      }
+    },
+    {
       "ticker": "8801.T",
       "name": "三井不動産",
       "entry_rule": "analyst_gap_jp",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 1513.5,
+      "price": 1522.5,
       "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 34.8,
+      "as_of": "2026-12-03",
+      "gap_pct": 34.0,
       "target_mean_price": 2040.8334,
       "target_low_price": 1690.0,
       "num_analyst_opinions": 12,
-      "pbr": 1.2167045,
-      "per": 15.491301,
+      "pbr": 1.2239395,
+      "per": 15.583419,
       "payout_ratio": 0.3736,
       "equity_ratio": 0.32445186675395016,
       "operating_cf_ok": true,
@@ -2943,11 +3018,11 @@
         },
         "confirm": {
           "state": "未該当",
-          "reason": "60日安値の更新が 37日前（20日以内ではない）"
+          "reason": "60日安値の更新が 38日前（20日以内ではない）"
         },
         "confirm_near_low": {
           "state": "未該当",
-          "reason": "60日安値の更新が 37日前（20日以内ではない）"
+          "reason": "60日安値の更新が 38日前（20日以内ではない）"
         }
       },
       "chart_ric": "8801.T",
@@ -2985,108 +3060,40 @@
       }
     },
     {
-      "ticker": "TRMB",
-      "name": "Trimble Inc.",
+      "ticker": "TMUS",
+      "name": "T-Mobile US",
       "entry_rule": "analyst_gap_us",
       "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 55.310001373291016,
+      "timing_reason": "2番底が 28日前（20日以内ではない）",
+      "price": 168.72000122070312,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 34.1,
-      "target_mean_price": 74.18182,
-      "target_low_price": 60.0,
-      "num_analyst_opinions": 11,
-      "pbr": 2.552141,
-      "per": null,
-      "payout_ratio": 0.0,
-      "equity_ratio": 0.6267396907216495,
+      "as_of": "2026-12-03",
+      "gap_pct": 33.2,
+      "target_mean_price": 224.72,
+      "target_low_price": 169.0,
+      "num_analyst_opinions": 25,
+      "pbr": 3.1847181,
+      "per": 16.27001,
+      "payout_ratio": 0.3934,
+      "equity_ratio": 0.27004109707759183,
       "operating_cf_ok": true,
       "held": false,
       "paper_open": true,
       "timing_modes": {
         "double_bottom": {
           "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
+          "reason": "2番底が 28日前（20日以内ではない）"
         },
         "confirm": {
-          "state": "待機中",
-          "reason": "60日安値から 7日。5日線 55.35 の上抜け待ち"
+          "state": "未該当",
+          "reason": "60日安値の更新が 28日前（20日以内ではない）"
         },
         "confirm_near_low": {
-          "state": "待機中",
-          "reason": "60日安値から 7日。5日線 55.35 の上抜け待ち"
+          "state": "未該当",
+          "reason": "60日安値の更新が 28日前（20日以内ではない）"
         }
       },
-      "chart_ric": "TRMB.O",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "earnings"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": 0.0,
-            "detail": "目標株価（平均）が14日前から +0.0%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 7.3,
-            "detail": "売上が前年同期比 +7.3%"
-          },
-          {
-            "key": "earnings",
-            "state": "concern",
-            "value": -45.7,
-            "detail": "利益が前年同期比 -45.7%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": null,
-            "detail": "実績EPS -0.69（赤字）→ 予想EPS 4.03"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "MPWR",
-      "name": "Monolithic Power Systems",
-      "entry_rule": "analyst_gap_us",
-      "timing": "待機中",
-      "timing_reason": "1番底 18日前 / 2番底 7日前（安値 1,131.43）、ネックライン 1,478.69。ネックライン上抜け待ち",
-      "price": 1371.5999755859375,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 33.5,
-      "target_mean_price": 1831.3572,
-      "target_low_price": 1500.0,
-      "num_analyst_opinions": 14,
-      "pbr": 17.923788,
-      "per": 75.197365,
-      "payout_ratio": 0.4165,
-      "equity_ratio": 0.8419955753172418,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "待機中",
-          "reason": "1番底 18日前 / 2番底 7日前（安値 1,131.43）、ネックライン 1,478.69。ネックライン上抜け待ち"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 1,314.57 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 1,314.57 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "MPWR.O",
+      "chart_ric": "TMUS.O",
       "outlook": {
         "state": "good",
         "concerns": [],
@@ -3094,361 +3101,94 @@
           {
             "key": "target_trend",
             "state": "ok",
-            "value": 0.0,
-            "detail": "目標株価（平均）が14日前から +0.0%"
+            "value": -0.7,
+            "detail": "目標株価（平均）が14日前から -0.7%"
           },
           {
             "key": "revenue",
             "state": "ok",
-            "value": 63.1,
-            "detail": "売上が前年同期比 +63.1%"
+            "value": 7.4,
+            "detail": "売上が前年同期比 +7.4%"
           },
           {
             "key": "earnings",
             "state": "ok",
-            "value": 47.3,
-            "detail": "利益が前年同期比 +47.3%"
+            "value": 33.6,
+            "detail": "利益が前年同期比 +33.6%"
           },
           {
             "key": "forecast",
             "state": "ok",
-            "value": 155.7,
-            "detail": "予想EPS が実績EPS から +155.7%"
+            "value": 37.5,
+            "detail": "予想EPS が実績EPS から +37.5%"
           }
         ]
       }
     },
     {
-      "ticker": "6701.T",
-      "name": "日本電気",
-      "entry_rule": "analyst_gap_jp",
+      "ticker": "FIS",
+      "name": "Fidelity National Information Services",
+      "entry_rule": "value_screen",
       "timing": "待機中",
-      "timing_reason": "1番底 17日前 / 2番底 7日前（安値 4,225.00）、ネックライン 4,523.00 を上回っているが、上抜けた日ではない",
-      "price": 4886.0,
-      "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 31.6,
-      "target_mean_price": 6430.769,
-      "target_low_price": 5400.0,
-      "num_analyst_opinions": 13,
-      "pbr": 2.8774946,
-      "per": 20.696375,
-      "payout_ratio": 0.17790002,
-      "equity_ratio": 0.4917582762005058,
+      "timing_reason": "安値圏 25.83 にいる（タッチ 2回目）。2番底の形成待ち",
+      "price": 26.1299991607666,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 32.8,
+      "target_mean_price": 34.69565,
+      "target_low_price": 25.0,
+      "num_analyst_opinions": 23,
+      "pbr": 0.83084255,
+      "per": 3.9058294,
+      "payout_ratio": 0.2571,
+      "equity_ratio": 0.41504419493549927,
       "operating_cf_ok": true,
       "held": false,
       "paper_open": true,
       "timing_modes": {
         "double_bottom": {
           "state": "待機中",
-          "reason": "1番底 17日前 / 2番底 7日前（安値 4,225.00）、ネックライン 4,523.00 を上回っているが、上抜けた日ではない"
+          "reason": "安値圏 25.83 にいる（タッチ 2回目）。2番底の形成待ち"
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 4,755.20 を上回っているが、上抜けた日ではない"
+          "reason": "60日安値から 8日。5日線 27.11 の上抜け待ち"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 4,755.20 を上回っているが、上抜けた日ではない"
+          "reason": "60日安値から 8日。5日線 27.11 の上抜け待ち"
         }
       },
-      "chart_ric": "6701.T",
-      "outlook": {
-        "state": "good",
-        "concerns": [],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": 2.0,
-            "detail": "目標株価（平均）が14日前から +2.0%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 9.4,
-            "detail": "売上が前年同期比 +9.4%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 25.3,
-            "detail": "利益が前年同期比 +25.3%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 204.5,
-            "detail": "予想EPS が実績EPS から +204.5%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "6702.T",
-      "name": "富士通",
-      "entry_rule": "analyst_gap_jp",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 3643.0,
-      "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 31.4,
-      "target_mean_price": 4788.4614,
-      "target_low_price": 4100.0,
-      "num_analyst_opinions": 13,
-      "pbr": 3.0792274,
-      "per": 23.529032,
-      "payout_ratio": 0.38639998,
-      "equity_ratio": 0.5956079058870591,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 3,584.40 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 3,584.40 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "6702.T",
+      "chart_ric": "FIS.N",
       "outlook": {
         "state": "concern",
         "concerns": [
-          "earnings",
           "forecast"
         ],
         "checks": [
           {
             "key": "target_trend",
             "state": "ok",
-            "value": -0.5,
-            "detail": "目標株価（平均）が14日前から -0.5%"
+            "value": 0.0,
+            "detail": "目標株価（平均）が14日前から +0.0%"
           },
           {
             "key": "revenue",
             "state": "ok",
-            "value": 3.7,
-            "detail": "売上が前年同期比 +3.7%"
+            "value": 27.1,
+            "detail": "売上が前年同期比 +27.1%"
           },
           {
             "key": "earnings",
-            "state": "concern",
-            "value": -51.8,
-            "detail": "利益が前年同期比 -51.8%"
+            "state": "ok",
+            "value": 38.0,
+            "detail": "利益が前年同期比 +38.0%"
           },
           {
             "key": "forecast",
             "state": "concern",
-            "value": -2.0,
-            "detail": "予想EPS が実績EPS から -2.0%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "KEYS",
-      "name": "Keysight Technologies",
-      "entry_rule": "analyst_gap_us",
-      "timing": "待機中",
-      "timing_reason": "1番底 18日前 / 2番底 4日前（安値 260.61）、ネックライン 305.64。ネックライン上抜け待ち",
-      "price": 298.8699951171875,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 30.9,
-      "target_mean_price": 391.08334,
-      "target_low_price": 345.0,
-      "num_analyst_opinions": 12,
-      "pbr": 7.3041205,
-      "per": 30.843138,
-      "payout_ratio": 0.0,
-      "equity_ratio": 0.5203964250951243,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "待機中",
-          "reason": "1番底 18日前 / 2番底 4日前（安値 260.61）、ネックライン 305.64。ネックライン上抜け待ち"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 286.58 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 286.58 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "KEYS.N",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "target_trend"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "concern",
-            "value": -6.8,
-            "detail": "目標株価（平均）が14日前から -6.8%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 40.5,
-            "detail": "売上が前年同期比 +40.5%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 112.1,
-            "detail": "利益が前年同期比 +112.1%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 78.3,
-            "detail": "予想EPS が実績EPS から +78.3%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "DLR",
-      "name": "Digital Realty",
-      "entry_rule": "analyst_gap_us",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 171.25999450683594,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 30.6,
-      "target_mean_price": 223.69698,
-      "target_low_price": 190.0,
-      "num_analyst_opinions": 33,
-      "pbr": 2.3448389,
-      "per": 71.95798,
-      "payout_ratio": 2.0591002,
-      "equity_ratio": 0.463983927454401,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 167.77 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 167.77 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "DLR.N",
-      "outlook": {
-        "state": "good",
-        "concerns": [],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": -0.2,
-            "detail": "目標株価（平均）が14日前から -0.2%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 20.7,
-            "detail": "売上が前年同期比 +20.7%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 220.5,
-            "detail": "利益が前年同期比 +220.5%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 21.5,
-            "detail": "予想EPS が実績EPS から +21.5%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms",
-      "entry_rule": "analyst_gap_us",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 646.2999877929688,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 30.6,
-      "target_mean_price": 844.2607,
-      "target_low_price": 685.0,
-      "num_analyst_opinions": 58,
-      "pbr": 6.064729,
-      "per": 21.322996,
-      "payout_ratio": 0.0716,
-      "equity_ratio": 0.5935260545159977,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 633.32 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 633.32 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "META.O",
-      "outlook": {
-        "state": "good",
-        "concerns": [],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": -0.5,
-            "detail": "目標株価（平均）が14日前から -0.5%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 26.1,
-            "detail": "売上が前年同期比 +26.1%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 264.8,
-            "detail": "利益が前年同期比 +264.8%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 17.3,
-            "detail": "予想EPS が実績EPS から +17.3%"
+            "value": -18.8,
+            "detail": "予想EPS が実績EPS から -18.8%"
           }
         ]
       }
@@ -3459,14 +3199,14 @@
       "entry_rule": "analyst_gap_us",
       "timing": "待機中",
       "timing_reason": "安値圏 11.17 にいる（タッチ 2回目）。2番底の形成待ち",
-      "price": 11.470000267028809,
+      "price": 11.319999694824219,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 30.5,
+      "as_of": "2026-12-03",
+      "gap_pct": 32.2,
       "target_mean_price": 14.96368,
       "target_low_price": 12.0,
       "num_analyst_opinions": 19,
-      "pbr": 1.2405365,
+      "pbr": 1.2243131,
       "per": null,
       "payout_ratio": 0.641,
       "equity_ratio": 0.12433254945358971,
@@ -3480,11 +3220,11 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "60日安値から 7日。5日線 12.12 の上抜け待ち"
+          "reason": "60日安値から 8日。5日線 11.95 の上抜け待ち"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "60日安値から 7日。5日線 12.12 の上抜け待ち"
+          "reason": "60日安値から 8日。5日線 11.95 の上抜け待ち"
         }
       },
       "chart_ric": "F.N",
@@ -3523,22 +3263,156 @@
       }
     },
     {
-      "ticker": "FIS",
-      "name": "Fidelity National Information Services",
-      "entry_rule": "value_screen",
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "entry_rule": "analyst_gap_us",
+      "timing": "待機中",
+      "timing_reason": "1番底 19日前 / 2番底 5日前（安値 404.40）、ネックライン 585.30。ネックライン上抜け待ち",
+      "price": 490.42999267578125,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 31.9,
+      "target_mean_price": 646.82446,
+      "target_low_price": 500.0,
+      "num_analyst_opinions": 49,
+      "pbr": 11.760629,
+      "per": 104.79274,
+      "payout_ratio": 0.0,
+      "equity_ratio": 0.8189558796765722,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "待機中",
+          "reason": "1番底 19日前 / 2番底 5日前（安値 404.40）、ネックライン 585.30。ネックライン上抜け待ち"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "5日線 452.84 を上回っているが、上抜けた日ではない"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "5日線 452.84 を上回っているが、上抜けた日ではない"
+        }
+      },
+      "chart_ric": "AMD.O",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "target_trend"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "concern",
+            "value": -1.7,
+            "detail": "目標株価（平均）が14日前から -1.7%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 44.7,
+            "detail": "売上が前年同期比 +44.7%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 93.8,
+            "detail": "利益が前年同期比 +93.8%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 276.9,
+            "detail": "予想EPS が実績EPS から +276.9%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "FANG",
+      "name": "Diamondback Energy",
+      "entry_rule": "analyst_gap_us",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
+      "price": 181.5,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 30.8,
+      "target_mean_price": 237.3793,
+      "target_low_price": 185.0,
+      "num_analyst_opinions": 29,
+      "pbr": 1.3006836,
+      "per": 24.427996,
+      "payout_ratio": 0.572,
+      "equity_ratio": 0.5203000323674692,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 2回）"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "60日安値から 7日。5日線 184.24 の上抜け待ち"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "60日安値から 7日。5日線 184.24 の上抜け待ち"
+        }
+      },
+      "chart_ric": "FANG.O",
+      "outlook": {
+        "state": "good",
+        "concerns": [],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": -0.5,
+            "detail": "目標株価（平均）が14日前から -0.5%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 32.0,
+            "detail": "売上が前年同期比 +32.0%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 62.1,
+            "detail": "利益が前年同期比 +62.1%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 185.9,
+            "detail": "予想EPS が実績EPS から +185.9%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "DLR",
+      "name": "Digital Realty",
+      "entry_rule": "analyst_gap_us",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 26.90999984741211,
+      "price": 171.25,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 28.9,
-      "target_mean_price": 34.69565,
-      "target_low_price": 25.0,
-      "num_analyst_opinions": 23,
-      "pbr": 0.85564387,
-      "per": 4.0224214,
-      "payout_ratio": 0.2571,
-      "equity_ratio": 0.41504419493549927,
+      "as_of": "2026-12-03",
+      "gap_pct": 30.6,
+      "target_mean_price": 223.69698,
+      "target_low_price": 190.0,
+      "num_analyst_opinions": 33,
+      "pbr": 2.344702,
+      "per": 72.257385,
+      "payout_ratio": 2.0591002,
+      "equity_ratio": 0.463983927454401,
       "operating_cf_ok": true,
       "held": false,
       "paper_open": true,
@@ -3549,43 +3423,41 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "60日安値から 7日。5日線 27.41 の上抜け待ち"
+          "reason": "5日線 168.74 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "60日安値から 7日。5日線 27.41 の上抜け待ち"
+          "reason": "5日線 168.74 を上回っているが、上抜けた日ではない"
         }
       },
-      "chart_ric": "FIS.N",
+      "chart_ric": "DLR.N",
       "outlook": {
-        "state": "concern",
-        "concerns": [
-          "forecast"
-        ],
+        "state": "good",
+        "concerns": [],
         "checks": [
           {
             "key": "target_trend",
             "state": "ok",
-            "value": 0.0,
-            "detail": "目標株価（平均）が14日前から +0.0%"
+            "value": -0.2,
+            "detail": "目標株価（平均）が14日前から -0.2%"
           },
           {
             "key": "revenue",
             "state": "ok",
-            "value": 27.1,
-            "detail": "売上が前年同期比 +27.1%"
+            "value": 20.7,
+            "detail": "売上が前年同期比 +20.7%"
           },
           {
             "key": "earnings",
             "state": "ok",
-            "value": 38.0,
-            "detail": "利益が前年同期比 +38.0%"
+            "value": 220.5,
+            "detail": "利益が前年同期比 +220.5%"
           },
           {
             "key": "forecast",
-            "state": "concern",
-            "value": -18.8,
-            "detail": "予想EPS が実績EPS から -18.8%"
+            "state": "ok",
+            "value": 22.1,
+            "detail": "予想EPS が実績EPS から +22.1%"
           }
         ]
       }
@@ -3596,15 +3468,15 @@
       "entry_rule": "value_screen",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
-      "price": 6893.0,
+      "price": 6980.0,
       "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 15.7,
+      "as_of": "2026-12-03",
+      "gap_pct": 14.2,
       "target_mean_price": 7974.5454,
       "target_low_price": 4120.0,
       "num_analyst_opinions": 11,
-      "pbr": 0.7804914,
-      "per": 8.582777,
+      "pbr": 0.7903424,
+      "per": 8.691105,
       "payout_ratio": 0.26770002,
       "equity_ratio": 0.482094580145566,
       "operating_cf_ok": true,
@@ -3617,11 +3489,11 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 6,765.80 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 6,837.40 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 6,765.80 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 6,837.40 を上回っているが、上抜けた日ではない"
         }
       },
       "chart_ric": "9104.T",
@@ -3634,8 +3506,8 @@
           {
             "key": "target_trend",
             "state": "ok",
-            "value": 0.1,
-            "detail": "目標株価（平均）が14日前から +0.1%"
+            "value": 0.6,
+            "detail": "目標株価（平均）が14日前から +0.6%"
           },
           {
             "key": "revenue",
@@ -3663,16 +3535,16 @@
       "name": "アサヒグループホールディングス",
       "entry_rule": "value_screen",
       "timing": "未該当",
-      "timing_reason": "2番底が 23日前（20日以内ではない）",
-      "price": 1794.0,
+      "timing_reason": "2番底が 24日前（20日以内ではない）",
+      "price": 1801.5,
       "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 14.4,
+      "as_of": "2026-12-03",
+      "gap_pct": 14.0,
       "target_mean_price": 2053.1333,
       "target_low_price": 1670.0,
       "num_analyst_opinions": 15,
-      "pbr": 0.8472643,
-      "per": 14.534554,
+      "pbr": 0.85080636,
+      "per": 14.79064,
       "payout_ratio": 0.4269,
       "equity_ratio": 0.4981495962287925,
       "operating_cf_ok": true,
@@ -3681,15 +3553,15 @@
       "timing_modes": {
         "double_bottom": {
           "state": "未該当",
-          "reason": "2番底が 23日前（20日以内ではない）"
+          "reason": "2番底が 24日前（20日以内ではない）"
         },
         "confirm": {
           "state": "未該当",
-          "reason": "60日安値の更新が 36日前（20日以内ではない）"
+          "reason": "60日安値の更新が 37日前（20日以内ではない）"
         },
         "confirm_near_low": {
           "state": "未該当",
-          "reason": "60日安値の更新が 36日前（20日以内ではない）"
+          "reason": "60日安値の更新が 37日前（20日以内ではない）"
         }
       },
       "chart_ric": "2502.T",
@@ -3718,8 +3590,142 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 15.9,
-            "detail": "予想EPS が実績EPS から +15.9%"
+            "value": 17.5,
+            "detail": "予想EPS が実績EPS から +17.5%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "CMCSA",
+      "name": "Comcast",
+      "entry_rule": "value_screen",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
+      "price": 24.90999984741211,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 12.3,
+      "target_mean_price": 27.97727,
+      "target_low_price": 17.0,
+      "num_analyst_opinions": 22,
+      "pbr": 0.95546776,
+      "per": 7.882911,
+      "payout_ratio": 0.4177,
+      "equity_ratio": 0.35543646907358295,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
+        },
+        "confirm": {
+          "state": "未該当",
+          "reason": "60日安値の更新が 38日前（20日以内ではない）"
+        },
+        "confirm_near_low": {
+          "state": "未該当",
+          "reason": "60日安値の更新が 38日前（20日以内ではない）"
+        }
+      },
+      "chart_ric": "CMCSA.O",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "revenue"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": 0.0,
+            "detail": "目標株価（平均）が14日前から +0.0%"
+          },
+          {
+            "key": "revenue",
+            "state": "concern",
+            "value": -6.1,
+            "detail": "売上が前年同期比 -6.1%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 7.8,
+            "detail": "利益が前年同期比 +7.8%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 11.4,
+            "detail": "予想EPS が実績EPS から +11.4%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "1925.T",
+      "name": "大和ハウス工業",
+      "entry_rule": "value_screen",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
+      "price": 2313.0,
+      "currency": "JPY",
+      "as_of": "2026-12-03",
+      "gap_pct": 11.0,
+      "target_mean_price": 2567.7778,
+      "target_low_price": 2400.0,
+      "num_analyst_opinions": 9,
+      "pbr": 0.96017134,
+      "per": 9.94796,
+      "payout_ratio": 0.3054,
+      "equity_ratio": 0.344341146107915,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": true,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
+        },
+        "confirm": {
+          "state": "未該当",
+          "reason": "60日安値の更新が 41日前（20日以内ではない）"
+        },
+        "confirm_near_low": {
+          "state": "未該当",
+          "reason": "60日安値の更新が 41日前（20日以内ではない）"
+        }
+      },
+      "chart_ric": "1925.T",
+      "outlook": {
+        "state": "good",
+        "concerns": [],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": 0.0,
+            "detail": "目標株価（平均）が14日前から +0.0%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 12.4,
+            "detail": "売上が前年同期比 +12.4%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 8.7,
+            "detail": "利益が前年同期比 +8.7%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 102.4,
+            "detail": "予想EPS が実績EPS から +102.4%"
           }
         ]
       }
@@ -3729,16 +3735,16 @@
       "name": "積水ハウス",
       "entry_rule": "value_screen",
       "timing": "待機中",
-      "timing_reason": "1番底 23日前 / 2番底 0日前（安値 3,302.00）、ネックライン 3,694.00。2番底をつけている最中（ネックライン上抜け待ち）",
-      "price": 3383.0,
+      "timing_reason": "1番底 24日前 / 2番底 1日前（安値 3,302.00）、ネックライン 3,694.00。2番底をつけている最中（ネックライン上抜け待ち）",
+      "price": 3400.0,
       "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 11.5,
+      "as_of": "2026-12-03",
+      "gap_pct": 10.9,
       "target_mean_price": 3772.2222,
       "target_low_price": 3400.0,
       "num_analyst_opinions": 9,
-      "pbr": 0.97510976,
-      "per": 8.504915,
+      "pbr": 0.9800098,
+      "per": 8.626814,
       "payout_ratio": 0.36540002,
       "equity_ratio": 0.4273549290671563,
       "operating_cf_ok": true,
@@ -3747,15 +3753,15 @@
       "timing_modes": {
         "double_bottom": {
           "state": "待機中",
-          "reason": "1番底 23日前 / 2番底 0日前（安値 3,302.00）、ネックライン 3,694.00。2番底をつけている最中（ネックライン上抜け待ち）"
+          "reason": "1番底 24日前 / 2番底 1日前（安値 3,302.00）、ネックライン 3,694.00。2番底をつけている最中（ネックライン上抜け待ち）"
         },
         "confirm": {
           "state": "未該当",
-          "reason": "60日安値の更新が 55日前（20日以内ではない）"
+          "reason": "60日安値の更新が 56日前（20日以内ではない）"
         },
         "confirm_near_low": {
           "state": "未該当",
-          "reason": "60日安値の更新が 55日前（20日以内ではない）"
+          "reason": "60日安値の更新が 56日前（20日以内ではない）"
         }
       },
       "chart_ric": "1928.T",
@@ -3789,142 +3795,8 @@
           {
             "key": "forecast",
             "state": "concern",
-            "value": -5.1,
-            "detail": "予想EPS が実績EPS から -5.1%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "1925.T",
-      "name": "大和ハウス工業",
-      "entry_rule": "value_screen",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 2317.5,
-      "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 10.8,
-      "target_mean_price": 2567.7778,
-      "target_low_price": 2400.0,
-      "num_analyst_opinions": 9,
-      "pbr": 0.96203935,
-      "per": 9.888211,
-      "payout_ratio": 0.3054,
-      "equity_ratio": 0.344341146107915,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
-        },
-        "confirm": {
-          "state": "未該当",
-          "reason": "60日安値の更新が 40日前（20日以内ではない）"
-        },
-        "confirm_near_low": {
-          "state": "未該当",
-          "reason": "60日安値の更新が 40日前（20日以内ではない）"
-        }
-      },
-      "chart_ric": "1925.T",
-      "outlook": {
-        "state": "good",
-        "concerns": [],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": 1.1,
-            "detail": "目標株価（平均）が14日前から +1.1%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 12.4,
-            "detail": "売上が前年同期比 +12.4%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 8.7,
-            "detail": "利益が前年同期比 +8.7%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 100.8,
-            "detail": "予想EPS が実績EPS から +100.8%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "CMCSA",
-      "name": "Comcast",
-      "entry_rule": "value_screen",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 25.290000915527344,
-      "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 10.6,
-      "target_mean_price": 27.97727,
-      "target_low_price": 17.0,
-      "num_analyst_opinions": 22,
-      "pbr": 0.9700434,
-      "per": 8.079872,
-      "payout_ratio": 0.4177,
-      "equity_ratio": 0.35543646907358295,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
-        },
-        "confirm": {
-          "state": "未該当",
-          "reason": "60日安値の更新が 37日前（20日以内ではない）"
-        },
-        "confirm_near_low": {
-          "state": "未該当",
-          "reason": "60日安値の更新が 37日前（20日以内ではない）"
-        }
-      },
-      "chart_ric": "CMCSA.O",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "revenue"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "ok",
-            "value": 0.0,
-            "detail": "目標株価（平均）が14日前から +0.0%"
-          },
-          {
-            "key": "revenue",
-            "state": "concern",
-            "value": -6.1,
-            "detail": "売上が前年同期比 -6.1%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 7.8,
-            "detail": "利益が前年同期比 +7.8%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 12.5,
-            "detail": "予想EPS が実績EPS から +12.5%"
+            "value": -4.2,
+            "detail": "予想EPS が実績EPS から -4.2%"
           }
         ]
       }
@@ -3935,15 +3807,15 @@
       "entry_rule": "value_screen",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 3291.0,
+      "price": 3249.0,
       "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 8.0,
+      "as_of": "2026-12-03",
+      "gap_pct": 9.4,
       "target_mean_price": 3553.3333,
       "target_low_price": 2700.0,
       "num_analyst_opinions": 12,
-      "pbr": 0.9834696,
-      "per": 10.781327,
+      "pbr": 0.9709185,
+      "per": 10.643735,
       "payout_ratio": 0.31120002,
       "equity_ratio": 0.37723153334101955,
       "operating_cf_ok": true,
@@ -3956,11 +3828,11 @@
         },
         "confirm": {
           "state": "未該当",
-          "reason": "60日安値の更新が 29日前（20日以内ではない）"
+          "reason": "60日安値の更新が 30日前（20日以内ではない）"
         },
         "confirm_near_low": {
           "state": "未該当",
-          "reason": "60日安値の更新が 29日前（20日以内ではない）"
+          "reason": "60日安値の更新が 30日前（20日以内ではない）"
         }
       },
       "chart_ric": "9202.T",
@@ -4003,15 +3875,15 @@
       "entry_rule": "value_screen",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 4360.0,
+      "price": 4390.0,
       "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 6.2,
+      "as_of": "2026-12-03",
+      "gap_pct": 5.4,
       "target_mean_price": 4628.3335,
       "target_low_price": 3630.0,
       "num_analyst_opinions": 12,
-      "pbr": 0.7764154,
-      "per": 7.718864,
+      "pbr": 0.7817577,
+      "per": 7.8129168,
       "payout_ratio": 0.0587,
       "equity_ratio": 0.46598816088849054,
       "operating_cf_ok": true,
@@ -4024,11 +3896,11 @@
         },
         "confirm": {
           "state": "未該当",
-          "reason": "60日安値の更新が 38日前（20日以内ではない）"
+          "reason": "60日安値の更新が 39日前（20日以内ではない）"
         },
         "confirm_near_low": {
           "state": "未該当",
-          "reason": "60日安値の更新が 38日前（20日以内ではない）"
+          "reason": "60日安値の更新が 39日前（20日以内ではない）"
         }
       },
       "chart_ric": "9022.T",
@@ -4042,8 +3914,8 @@
           {
             "key": "target_trend",
             "state": "ok",
-            "value": 1.3,
-            "detail": "目標株価（平均）が14日前から +1.3%"
+            "value": 0.5,
+            "detail": "目標株価（平均）が14日前から +0.5%"
           },
           {
             "key": "revenue",
@@ -4060,8 +3932,8 @@
           {
             "key": "forecast",
             "state": "concern",
-            "value": -24.8,
-            "detail": "予想EPS が実績EPS から -24.8%"
+            "value": -24.4,
+            "detail": "予想EPS が実績EPS から -24.4%"
           }
         ]
       }
@@ -4071,16 +3943,16 @@
       "name": "デンソー",
       "entry_rule": "value_screen",
       "timing": "待機中",
-      "timing_reason": "1番底 40日前 / 2番底 17日前（安値 1,808.00）、ネックライン 1,926.00 を上回っているが、上抜けた日ではない",
-      "price": 1970.5,
+      "timing_reason": "1番底 41日前 / 2番底 18日前（安値 1,808.00）、ネックライン 1,926.00 を上回っているが、上抜けた日ではない",
+      "price": 1978.0,
       "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 4.7,
+      "as_of": "2026-12-03",
+      "gap_pct": 4.3,
       "target_mean_price": 2062.2222,
       "target_low_price": 1670.0,
       "num_analyst_opinions": 18,
-      "pbr": 0.9603257,
-      "per": 12.527816,
+      "pbr": 0.96398085,
+      "per": 12.575498,
       "payout_ratio": 0.4578,
       "equity_ratio": 0.629112455665849,
       "operating_cf_ok": true,
@@ -4089,15 +3961,15 @@
       "timing_modes": {
         "double_bottom": {
           "state": "待機中",
-          "reason": "1番底 40日前 / 2番底 17日前（安値 1,808.00）、ネックライン 1,926.00 を上回っているが、上抜けた日ではない"
+          "reason": "1番底 41日前 / 2番底 18日前（安値 1,808.00）、ネックライン 1,926.00 を上回っているが、上抜けた日ではない"
         },
         "confirm": {
           "state": "未該当",
-          "reason": "60日安値の更新が 40日前（20日以内ではない）"
+          "reason": "60日安値の更新が 41日前（20日以内ではない）"
         },
         "confirm_near_low": {
           "state": "未該当",
-          "reason": "60日安値の更新が 40日前（20日以内ではない）"
+          "reason": "60日安値の更新が 41日前（20日以内ではない）"
         }
       },
       "chart_ric": "6902.T",
@@ -4138,15 +4010,15 @@
       "entry_rule": "value_screen",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
-      "price": 6867.0,
+      "price": 6985.0,
       "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 1.3,
+      "as_of": "2026-12-03",
+      "gap_pct": -0.4,
       "target_mean_price": 6955.4546,
       "target_low_price": 3810.0,
       "num_analyst_opinions": 11,
-      "pbr": 0.86653525,
-      "per": 9.061519,
+      "pbr": 0.8814255,
+      "per": 9.217228,
       "payout_ratio": 0.3325,
       "equity_ratio": 0.5905782181491713,
       "operating_cf_ok": true,
@@ -4159,11 +4031,11 @@
         },
         "confirm": {
           "state": "待機中",
-          "reason": "5日線 6,785.00 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 6,847.20 を上回っているが、上抜けた日ではない"
         },
         "confirm_near_low": {
           "state": "待機中",
-          "reason": "5日線 6,785.00 を上回っているが、上抜けた日ではない"
+          "reason": "5日線 6,847.20 を上回っているが、上抜けた日ではない"
         }
       },
       "chart_ric": "9101.T",
@@ -4176,8 +4048,8 @@
           {
             "key": "target_trend",
             "state": "ok",
-            "value": 0.5,
-            "detail": "目標株価（平均）が14日前から +0.5%"
+            "value": 0.9,
+            "detail": "目標株価（平均）が14日前から +0.9%"
           },
           {
             "key": "revenue",
@@ -4201,88 +4073,20 @@
       }
     },
     {
-      "ticker": "5803.T",
-      "name": "フジクラ",
-      "entry_rule": "analyst_gap_jp",
-      "timing": "未該当",
-      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 2400.5,
-      "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 153.4,
-      "target_mean_price": 6083.846,
-      "target_low_price": 2520.0,
-      "num_analyst_opinions": 13,
-      "pbr": 5.734208,
-      "per": 14.705341,
-      "payout_ratio": 0.3778,
-      "equity_ratio": 0.578022268204577,
-      "operating_cf_ok": true,
-      "held": true,
-      "paper_open": false,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "未該当",
-          "reason": "ダブルボトム未形成（安値圏へのタッチ 1回）"
-        },
-        "confirm": {
-          "state": "待機中",
-          "reason": "5日線 2,309.30 を上回っているが、上抜けた日ではない"
-        },
-        "confirm_near_low": {
-          "state": "待機中",
-          "reason": "5日線 2,309.30 を上回っているが、上抜けた日ではない"
-        }
-      },
-      "chart_ric": "5803.T",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "target_trend"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "concern",
-            "value": -9.5,
-            "detail": "目標株価（平均）が14日前から -9.5%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 59.9,
-            "detail": "売上が前年同期比 +59.9%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 178.6,
-            "detail": "利益が前年同期比 +178.6%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 85.5,
-            "detail": "予想EPS が実績EPS から +85.5%"
-          }
-        ]
-      }
-    },
-    {
       "ticker": "SNPS",
       "name": "Synopsys",
       "entry_rule": "analyst_gap_us",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 427.3500061035156,
+      "price": 425.95001220703125,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 38.4,
+      "as_of": "2026-12-03",
+      "gap_pct": 38.9,
       "target_mean_price": 591.4865,
       "target_low_price": 475.0,
       "num_analyst_opinions": 26,
-      "pbr": 2.628439,
-      "per": 74.064125,
+      "pbr": 2.6198282,
+      "per": 75.25619,
       "payout_ratio": 0.0,
       "equity_ratio": 0.5874114798297072,
       "operating_cf_ok": true,
@@ -4295,11 +4099,11 @@
         },
         "confirm": {
           "state": "未該当",
-          "reason": "60日安値の更新が 55日前（20日以内ではない）"
+          "reason": "60日安値の更新が 56日前（20日以内ではない）"
         },
         "confirm_near_low": {
           "state": "未該当",
-          "reason": "60日安値の更新が 55日前（20日以内ではない）"
+          "reason": "60日安値の更新が 56日前（20日以内ではない）"
         }
       },
       "chart_ric": "SNPS.O",
@@ -4310,8 +4114,8 @@
           {
             "key": "target_trend",
             "state": "ok",
-            "value": 0.3,
-            "detail": "目標株価（平均）が14日前から +0.3%"
+            "value": 0.0,
+            "detail": "目標株価（平均）が14日前から +0.0%"
           },
           {
             "key": "revenue",
@@ -4328,8 +4132,74 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 224.2,
-            "detail": "予想EPS が実績EPS から +224.2%"
+            "value": 230.5,
+            "detail": "予想EPS が実績EPS から +230.5%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "DXCM",
+      "name": "Dexcom",
+      "entry_rule": "analyst_gap_us",
+      "timing": "待機中",
+      "timing_reason": "安値圏 71.54 にいる（タッチ 1回目）。2番底の形成待ち",
+      "price": 71.54000091552734,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 38.6,
+      "target_mean_price": 99.15385,
+      "target_low_price": 79.0,
+      "num_analyst_opinions": 26,
+      "pbr": 10.525232,
+      "per": 28.165356,
+      "payout_ratio": 0.0,
+      "equity_ratio": 0.4331298600924305,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": false,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "待機中",
+          "reason": "安値圏 71.54 にいる（タッチ 1回目）。2番底の形成待ち"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "60日安値 71.54 を更新。5日線の上抜け待ち"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "60日安値 71.54 を更新。5日線の上抜け待ち"
+        }
+      },
+      "chart_ric": "DXCM.O",
+      "outlook": {
+        "state": "good",
+        "concerns": [],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": 0.6,
+            "detail": "目標株価（平均）が14日前から +0.6%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 11.2,
+            "detail": "売上が前年同期比 +11.2%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 2.6,
+            "detail": "利益が前年同期比 +2.6%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 23.6,
+            "detail": "予想EPS が実績EPS から +23.6%"
           }
         ]
       }
@@ -4339,16 +4209,16 @@
       "name": "アシックス",
       "entry_rule": "analyst_gap_jp",
       "timing": "待機中",
-      "timing_reason": "1番底 52日前 / 2番底 7日前（安値 3,989.00）、ネックライン 5,167.00。ネックライン上抜け待ち",
-      "price": 4305.0,
+      "timing_reason": "1番底 53日前 / 2番底 8日前（安値 3,989.00）、ネックライン 5,167.00。ネックライン上抜け待ち",
+      "price": 4245.0,
       "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 31.4,
+      "as_of": "2026-12-03",
+      "gap_pct": 33.3,
       "target_mean_price": 5656.923,
       "target_low_price": 4800.0,
       "num_analyst_opinions": 13,
-      "pbr": 8.584573,
-      "per": 20.474651,
+      "pbr": 8.464927,
+      "per": 20.18929,
       "payout_ratio": 0.2008,
       "equity_ratio": 0.4633730050470604,
       "operating_cf_ok": true,
@@ -4357,15 +4227,15 @@
       "timing_modes": {
         "double_bottom": {
           "state": "待機中",
-          "reason": "1番底 52日前 / 2番底 7日前（安値 3,989.00）、ネックライン 5,167.00。ネックライン上抜け待ち"
+          "reason": "1番底 53日前 / 2番底 8日前（安値 3,989.00）、ネックライン 5,167.00。ネックライン上抜け待ち"
         },
         "confirm": {
           "state": "未該当",
-          "reason": "60日安値の更新が 52日前（20日以内ではない）"
+          "reason": "60日安値の更新が 53日前（20日以内ではない）"
         },
         "confirm_near_low": {
           "state": "未該当",
-          "reason": "60日安値の更新が 52日前（20日以内ではない）"
+          "reason": "60日安値の更新が 53日前（20日以内ではない）"
         }
       },
       "chart_ric": "7936.T",
@@ -4403,20 +4273,224 @@
       }
     },
     {
+      "ticker": "PODD",
+      "name": "Insulet Corporation",
+      "entry_rule": "analyst_gap_us",
+      "timing": "待機中",
+      "timing_reason": "1番底 35日前 / 2番底 0日前（安値 130.47）、ネックライン 165.02。2番底をつけている最中（ネックライン上抜け待ち）",
+      "price": 132.1300048828125,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 32.1,
+      "target_mean_price": 174.56522,
+      "target_low_price": 135.0,
+      "num_analyst_opinions": 23,
+      "pbr": 5.8043404,
+      "per": 21.58987,
+      "payout_ratio": 0.0,
+      "equity_ratio": 0.4749561183550652,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": false,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "待機中",
+          "reason": "1番底 35日前 / 2番底 0日前（安値 130.47）、ネックライン 165.02。2番底をつけている最中（ネックライン上抜け待ち）"
+        },
+        "confirm": {
+          "state": "未該当",
+          "reason": "60日安値の更新が 45日前（20日以内ではない）"
+        },
+        "confirm_near_low": {
+          "state": "未該当",
+          "reason": "60日安値の更新が 45日前（20日以内ではない）"
+        }
+      },
+      "chart_ric": "PODD.O",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "target_trend"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "concern",
+            "value": -1.9,
+            "detail": "目標株価（平均）が14日前から -1.9%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 19.2,
+            "detail": "売上が前年同期比 +19.2%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 63.7,
+            "detail": "利益が前年同期比 +63.7%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 29.3,
+            "detail": "予想EPS が実績EPS から +29.3%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "BAC",
+      "name": "Bank of America",
+      "entry_rule": "analyst_gap_us",
+      "timing": "待機中",
+      "timing_reason": "安値圏 47.04 にいる（タッチ 1回目）。2番底の形成待ち",
+      "price": 47.4900016784668,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 30.8,
+      "target_mean_price": 62.1087,
+      "target_low_price": 54.0,
+      "num_analyst_opinions": 23,
+      "pbr": 1.2097822,
+      "per": 11.334129,
+      "payout_ratio": 0.2762,
+      "equity_ratio": 0.08888226469910644,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": false,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "待機中",
+          "reason": "安値圏 47.04 にいる（タッチ 1回目）。2番底の形成待ち"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "60日安値から 8日。5日線 48.48 の上抜け待ち"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "60日安値から 8日。5日線 48.48 の上抜け待ち"
+        }
+      },
+      "chart_ric": "BAC.N",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "earnings"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": -0.6,
+            "detail": "目標株価（平均）が14日前から -0.6%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 3.4,
+            "detail": "売上が前年同期比 +3.4%"
+          },
+          {
+            "key": "earnings",
+            "state": "concern",
+            "value": -12.5,
+            "detail": "利益が前年同期比 -12.5%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 23.6,
+            "detail": "予想EPS が実績EPS から +23.6%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "HBAN",
+      "name": "Huntington Bancshares",
+      "entry_rule": "analyst_gap_us",
+      "timing": "待機中",
+      "timing_reason": "安値圏 14.28 にいる（タッチ 2回目）。2番底の形成待ち",
+      "price": 14.34000015258789,
+      "currency": "USD",
+      "as_of": "2026-12-03",
+      "gap_pct": 30.8,
+      "target_mean_price": 18.76316,
+      "target_low_price": 16.0,
+      "num_analyst_opinions": 19,
+      "pbr": 0.9864484,
+      "per": 11.658537,
+      "payout_ratio": 0.5082,
+      "equity_ratio": 0.10813572272618233,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": false,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "待機中",
+          "reason": "安値圏 14.28 にいる（タッチ 2回目）。2番底の形成待ち"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "60日安値から 8日。5日線 14.73 の上抜け待ち"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "60日安値から 8日。5日線 14.73 の上抜け待ち"
+        }
+      },
+      "chart_ric": "HBAN.O",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "earnings"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": -0.3,
+            "detail": "目標株価（平均）が14日前から -0.3%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 32.2,
+            "detail": "売上が前年同期比 +32.2%"
+          },
+          {
+            "key": "earnings",
+            "state": "concern",
+            "value": -19.5,
+            "detail": "利益が前年同期比 -19.5%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 42.1,
+            "detail": "予想EPS が実績EPS から +42.1%"
+          }
+        ]
+      }
+    },
+    {
       "ticker": "5401.T",
       "name": "日本製鉄",
       "entry_rule": "value_screen",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 694.0,
+      "price": 693.7000122070312,
       "currency": "JPY",
-      "as_of": "2026-12-02",
-      "gap_pct": 9.3,
+      "as_of": "2026-12-03",
+      "gap_pct": 9.4,
       "target_mean_price": 758.8889,
       "target_low_price": 470.0,
       "num_analyst_opinions": 9,
-      "pbr": 0.62640184,
-      "per": 10.059429,
+      "pbr": 0.62613106,
+      "per": 10.134405,
       "payout_ratio": 0.3479,
       "equity_ratio": 0.37723247431565304,
       "operating_cf_ok": true,
@@ -4429,11 +4503,11 @@
         },
         "confirm": {
           "state": "未該当",
-          "reason": "60日安値の更新が 35日前（20日以内ではない）"
+          "reason": "60日安値の更新が 36日前（20日以内ではない）"
         },
         "confirm_near_low": {
           "state": "未該当",
-          "reason": "60日安値の更新が 35日前（20日以内ではない）"
+          "reason": "60日安値の更新が 36日前（20日以内ではない）"
         }
       },
       "chart_ric": "5401.T",
@@ -4462,8 +4536,8 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 708.8,
-            "detail": "予想EPS が実績EPS から +708.8%"
+            "value": 715.2,
+            "detail": "予想EPS が実績EPS から +715.2%"
           }
         ]
       }
@@ -4474,15 +4548,15 @@
       "entry_rule": "value_screen",
       "timing": "未該当",
       "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 1回）",
-      "price": 38.93000030517578,
+      "price": 39.52000045776367,
       "currency": "USD",
-      "as_of": "2026-12-02",
-      "gap_pct": 8.1,
+      "as_of": "2026-12-03",
+      "gap_pct": 6.5,
       "target_mean_price": 42.07619,
       "target_low_price": 33.0,
       "num_analyst_opinions": 21,
-      "pbr": 0.70575225,
-      "per": 8.593819,
+      "pbr": 0.71644825,
+      "per": 8.591305,
       "payout_ratio": 0.4152,
       "equity_ratio": 0.44991292263307886,
       "operating_cf_ok": true,
@@ -4495,27 +4569,26 @@
         },
         "confirm": {
           "state": "未該当",
-          "reason": "60日安値の更新が 47日前（20日以内ではない）"
+          "reason": "60日安値の更新が 48日前（20日以内ではない）"
         },
         "confirm_near_low": {
           "state": "未該当",
-          "reason": "60日安値の更新が 47日前（20日以内ではない）"
+          "reason": "60日安値の更新が 48日前（20日以内ではない）"
         }
       },
       "chart_ric": "TAP.N",
       "outlook": {
         "state": "concern",
         "concerns": [
-          "target_trend",
           "revenue",
           "forecast"
         ],
         "checks": [
           {
             "key": "target_trend",
-            "state": "concern",
-            "value": -1.4,
-            "detail": "目標株価（平均）が14日前から -1.4%"
+            "state": "ok",
+            "value": -0.7,
+            "detail": "目標株価（平均）が14日前から -0.7%"
           },
           {
             "key": "revenue",
@@ -4532,8 +4605,8 @@
           {
             "key": "forecast",
             "state": "concern",
-            "value": -2.4,
-            "detail": "予想EPS が実績EPS から -2.4%"
+            "value": -4.7,
+            "detail": "予想EPS が実績EPS から -4.7%"
           }
         ]
       }
@@ -4542,16 +4615,16 @@
   "market_trend": {
     "JP": {
       "state": "up",
-      "pct": 1.73,
+      "pct": 3.38,
       "ticker": "1306.T",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "days": 20
     },
     "US": {
       "state": "up",
-      "pct": 0.36,
+      "pct": 0.61,
       "ticker": "^GSPC",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "days": 20
     }
   }
