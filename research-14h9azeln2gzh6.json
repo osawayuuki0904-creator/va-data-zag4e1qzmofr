@@ -1,333 +1,174 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T07:45:26+09:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T07:44:28+09:00",
   "items": [
-    {
-      "ticker": "6146.T",
-      "name": "ディスコ",
-      "verdict": "headwind",
-      "summary": "10〜12月期の会社見通しが市場予想を100億円弱下回ったままで、目標株価の平均も直近14日で2.6%下がっており（本システムの取得データ、12/3時点）、AI・半導体株の売りの原因も解消したと言える資料が無いため、向かい風とした。12/3の5.48%高は半導体関連がそろって上げた日の動きで、会社固有の新しい材料は見つからなかった。今回は個別の目標株価の変更一覧と決算短信の原文を開けなかった。",
-      "why_cheap": "会社の見通しへの失望と業界全体の売りが重なった。10/23は10〜12月期の営業利益見通し（581億円）が市場予想に100億円弱届かず続落し、同日はAI・半導体関連株の地合いも悪かった（フィスコ）。11月は米中間選挙後のAI規制の懸念、11/12のエヌビディアCEO辞任、11/16の米商務省の規制発表、11/20の日経平均3,008円安が続いた（かぶリッジ）。11/24にCEO復帰の発表を受けて約8%高、12/3は48,900円で11/2以来の高値。",
-      "positives": [
-        "7〜9月期の営業利益は676億円（前年同期比52.3%増）で、市場予想を20億円程度上回った（フィスコ、10/23）。",
-        "上期（4〜9月）は売上高2,570.58億円（前年同期比32.1%増）、営業利益1,166.39億円（同47.9%増）（Invest Leaders、10/22。決算短信の原文は今回開けなかった）。",
-        "7〜9月期の出荷額は1,486億円で四半期として過去最高。10〜12月期の会社予想は1,496億円で、さらに更新する見通し（かぶリッジ、12/1）。",
-        "会社の見通しは控えめな傾向が強く、市場予想に届かなかったことの意外性は大きくないとの評価がある（フィスコ、10/23）。",
-        "12/3は半導体関連7銘柄がそろって5%超上げ、日経平均は6日続伸の61,609円90銭で25日移動平均線を上回った（LIMO、フィスコ）。"
-      ],
-      "negatives": [
-        "10〜12月期の営業利益見通し581億円は市場予想に100億円弱届かない。7/23の決算でも次の四半期の見通し（559億円）が市場予想（600億円強）に届かず、翌日12%下げた（かぶリッジ）。",
-        "目標株価の平均は14日前から2.6%下がり、予想EPSは実績EPSを7.5%下回る（本システムの取得データ、12/3時点）。個別の証券会社の変更は今回確認できなかった。",
-        "12/2の米国では半導体株指数（SOX）が2.59%安、エヌビディアが3.16%安。CEOが自社製半導体の一部の中国への流出を認めたと報じられ、輸出規制の強化が懸念された（フィスコ）。",
-        "APは12/3、エヌビディアの輸出規制違反の疑いを巡る調査が広がっており、AI関連株はデータセンター投資の採算への疑いから引き続き圧力を受けていると伝えた。",
-        "米10年債利回りは5.07%と高く、12/9の0.25%の利上げがほぼ織り込まれている（Motley Fool、12/3）。12/3の上げには引け際に短期的な過熱感も指摘された（フィスコ）。"
-      ],
-      "upcoming": [
-        "10〜12月期の個別出荷額の速報 2027年1月上旬の見込み（かぶリッジ。正確な日付は確認できなかった）",
-        "10〜12月期の決算 2027年1月下旬の見込み（同上）",
-        "米国の利上げ判断 2026-12-09"
-      ],
-      "sources": [
-        {
-          "title": "ディスコ 大幅続落、10-12月期ガイダンスは市場予想を下振れ（フィスコ／財経新聞）",
-          "url": "https://www.zaikei.co.jp/article/20261023/874677.html",
-          "date": "2026-10-23"
-        },
-        {
-          "title": "ディスコ（6146）の株価はなぜ急落したのか？下落理由と今後について（かぶリッジ）",
-          "url": "https://kabu.bridge-salon.jp/disco-stock/",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "ディスコ株(6146)価急落でも出荷は過去最高（Invest Leaders）",
-          "url": "https://jioinc.jp/investleaders/analysis_6146/",
-          "date": "2026-10-22"
-        },
-        {
-          "title": "「半導体・AI関連株7選」3日の終値・騰落まとめ（12月3日）（LIMO）",
-          "url": "https://limo.media/articles/-/150385",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "日経平均寄与度ランキング（大引け）～日経平均は大幅に6日続伸（フィスコ／財経新聞）",
-          "url": "https://www.zaikei.co.jp/article/20261203/880430.html",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "米国株式市場はまちまち、金利上昇でディフェンシブ銘柄に買い（フィスコ／財経新聞）",
-          "url": "https://www.zaikei.co.jp/article/20261203/880283.html",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "World stocks are mostly higher as the Nvidia inquiry widens in the U.S.（AP／BNN Bloomberg）",
-          "url": "https://www.bnnbloomberg.ca/markets/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Stock Market Today, Dec. 3（The Motley Fool、米東部時間11時半時点）",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/",
-          "date": "2026-12-03"
-        }
-      ]
-    },
-    {
-      "ticker": "6273.T",
-      "name": "ＳＭＣ",
-      "verdict": "neutral",
-      "summary": "決算と通期見通しは良く（上期の営業利益74.0%増、通期の営業利益予想を2,190億→2,940億円に引き上げ）、目標株価の平均も14日前から横ばいだが、11月下旬に安値を付けた理由と証券会社ごとの目標株価の変更を今回の資料で確認できず、半導体関連の売りの原因も残っているため、材料が混在している。12/3の日本株の上げは半導体・AI関連が中心だった。",
-      "why_cheap": "安値（約6営業日前の55,290円、本システムの取得データ）を付けた理由を説明する資料は、今回見つからなかった。会社固有の悪材料も見つかっていない。12/3の終値は63,650円（IFIS株予報）。この間、日経平均は12/3まで6日続けて上げ、合計4,598円28銭高となった（LIMO）。",
-      "positives": [
-        "上期（4〜9月、11/13発表）は売上高5,536億円（前年同期比38.3%増）、営業利益1,579億円（同74.0%増）、純利益1,290億円（同62.9%増）（決算短信）。",
-        "通期予想を引き上げた。売上高1兆円→1兆730億円、営業利益2,190億→2,940億円、純利益1,700億→2,380億円。理由は足元の受注の動きと為替（決算短信）。",
-        "自社株買いを決めた。上限100万株・500億円、期間は2026-11-25〜2027-03-24、市場で買い付ける（決算短信）。年間配当の予想は1,000円で据え置き。",
-        "目標株価の平均は14日前から0.0%で、下がっていない（本システムの取得データ、12/3時点）。",
-        "12/3は日経平均が977円17銭高の61,609円90銭で、25日移動平均線を上回った。値上がり182銘柄、値下がり42銘柄（フィスコ）。"
-      ],
-      "negatives": [
-        "証券会社ごとの目標株価・投資判断の変更（11/14以降）は、一覧サイトを開けず確認できなかった。予想EPSは実績EPSを4.2%下回る（本システムの取得データ、12/3時点）。",
-        "通期予想の引き上げは為替の前提の変更（1ドル155→158円、1元22.70→23.60円）も理由に含む（決算短信）。",
-        "12/2の米国では半導体株指数（SOX）が2.59%安。半導体株安と原油高に伴う金利の上昇がハイテク株の重しになった（フィスコ）。",
-        "APは12/3、エヌビディアを巡る調査が広がっており、AI関連株はデータセンター投資の採算への疑いから引き続き圧力を受けていると伝えた。ＳＭＣへの影響に触れた資料は見つからなかった。",
-        "米10年債利回りは5.07%と高く、12/9の0.25%の利上げがほぼ織り込まれている（Motley Fool、12/3）。"
-      ],
-      "upcoming": [
-        "次の決算（10〜12月期）の発表日は今回確認できなかった",
-        "自社株買いの期間 2027-03-24まで",
-        "米国の利上げ判断 2026-12-09"
-      ],
-      "sources": [
-        {
-          "title": "2027年3月期 第2四半期（中間期）決算短信（ＳＭＣ 発表）",
-          "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261113/20261112575619.pdf",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "6273 ＳＭＣ 業績トピックス（IFIS株予報）",
-          "url": "https://kabuyoho.ifis.co.jp/index.php?action=tp1&bcode=6273&id=10011&pageID=2&sa=report_tpx",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "日経平均寄与度ランキング（大引け）～日経平均は大幅に6日続伸（フィスコ／財経新聞）",
-          "url": "https://www.zaikei.co.jp/article/20261203/880430.html",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "「半導体・AI関連株7選」3日の終値・騰落まとめ（12月3日）（LIMO）",
-          "url": "https://limo.media/articles/-/150385",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "米国株式市場はまちまち、金利上昇でディフェンシブ銘柄に買い（フィスコ／財経新聞）",
-          "url": "https://www.zaikei.co.jp/article/20261203/880283.html",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "World stocks are mostly higher as the Nvidia inquiry widens in the U.S.（AP／BNN Bloomberg）",
-          "url": "https://www.bnnbloomberg.ca/markets/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Stock Market Today, Dec. 3（The Motley Fool、米東部時間11時半時点）",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/",
-          "date": "2026-12-03"
-        }
-      ]
-    },
     {
       "ticker": "5020.T",
       "name": "ＥＮＥＯＳホールディングス",
       "verdict": "neutral",
-      "summary": "会社の材料は良い（在庫影響を除いても増益、通期予想と配当の引き上げ、11/30に目標株価の引き上げ）が、利益は原油価格に左右され、原油は今後下がる方向との見方が出ている（AP、12/3）ため、材料が混在している。上期の営業利益7,061億円のうち2,623億円は在庫影響である。原油が11月に下げた経緯と11/25以降の個別の記事は、今回の資料では確認できなかった。",
-      "why_cheap": "安値（約6営業日前の1,144円、本システムの取得データ）を付けた理由を説明する資料は、今回は開けなかった。会社固有の悪材料は見つかっていない。12/3早朝の原油はブレント94.71ドル（0.7%安）、WTI 86.56ドル（0.5%安）で、2月下旬のイランとの戦争の前はブレントが約72ドルだった（AP）。12/2は原油が急伸したと報じられた（フィスコ。水準の記載なし）。",
+      "summary": "決算と通期見通しは良い（通期の最終利益予想を4,150億→6,150億円に引き上げ、増配）が、石油株が売られた原因である原油安が収まったと言える資料が無く、上期の利益には在庫評価益などの一時的な押し上げが含まれるため、材料が混在して保留とした。原油（WTI）は11月に約2割下げ、確認できたのは12/1公開分まで。証券会社ごとの目標株価の変更は今回開けなかった。",
+      "why_cheap": "会社固有ではなく、原油安による石油元売り3社そろっての売り。楽天証券（11/19）は、3社の株価は原油下落とともに下がり年初来安値水準（11/17時点でＥＮＥＯＳ 1,200円）と書いている。WTIは11月に約2割下落し、月間の下げは2020年3月以来の大きさ。理由は供給過剰の観測（OANDA、12/1）。",
       "positives": [
-        "上期（4〜9月、11/11発表）は売上高6兆7,726億円（前年同期比19.0%増）、営業利益7,061億円、最終利益5,119億円。在庫影響を除く営業利益は4,438億円で、前年同期の2,735億円から1,703億円増えた。",
-        "通期予想を引き上げた。営業利益6,100億→9,100億円、在庫影響を除く営業利益5,900億→7,700億円、最終利益4,150億→6,150億円。年間配当も34円→38円で、累進配当の方針を保つ。",
-        "11/30に日系大手証券が強気の判断のまま目標株価を1,850円に引き上げた（IFIS）。目標株価の平均は14日前から2.2%上がった（本システムの取得データ、12/3時点）。",
-        "アナリスト7人の判断は強気5・やや強気1・中立1・弱気0（IFIS、12/1時点）。経常利益の予想平均は11/30までの1週間で26.4%上がった（同）。"
+        "11/11発表の上期（4〜9月）は売上高6兆7,725億円（前年同期比19.0%増）、営業利益7,060億円（同4.2倍）、最終利益5,119億円（同7.9倍）（株探、11/11）。",
+        "通期予想を引き上げた。営業利益6,100億→9,100億円、最終利益4,150億→6,150億円。年間配当も34円→38円（株探、11/11）。",
+        "製油所トラブルの改善が収益を押し上げたと報じられている（ニュースイッチ、11/13）。",
+        "目標株価の平均は14日前から2.2%上がっている（本システムの取得データ、12/7時点）。",
+        "11/29のOPECプラス閣僚会合は来年1〜3月の生産目標を据え置いた（OANDA、11/30）。"
       ],
       "negatives": [
-        "上期の営業利益のうち2,623億円は在庫影響（前年同期は1,068億円のマイナス）。原油が下がると逆向きに働く。",
-        "会社の下期の前提はドバイ原油95ドル・1ドル155円。APは12/3、ペルシャ湾からの供給が続くため原油は下がる方向との見方をアナリストが示していると伝えた（油種が違うため前提との差は出していない）。",
-        "原油の向きは中東情勢に左右される。米国とイランは恒久的な合意に至っておらず、緊張は高いまま（AP、12/3）。",
-        "再生可能エネルギー事業で減損損失1,118億円を計上し、同事業の通期の営業損益は1,120億円の赤字を見込む。",
-        "目標株価の変更の一覧（証券会社名・変更前の値）と、11/25以降の個別のニュースは今回開けなかった。予想EPSは実績EPSを62.2%下回る（本システムの取得データ、12/3時点）。"
+        "WTIは11月に約2割下落し、11/30の終値は83.40ドル。12/1時点で日足は下落基調とされ、12/2以降の値動きは今回確認できなかった（OANDA、12/1）。",
+        "IEAや大手銀行が供給過剰を予想していることが原油の重し。2027年の生産枠の決定は持ち越しになった（OANDA、11/30・12/1）。",
+        "上期の利益は在庫評価益と、安い時期の原油を使えた期ずれ差益で膨らんだと報じられている（ニュースイッチ、11/13）。金額は記事に無い。",
+        "株探の試算では、通期予想から逆算した下期（10〜3月）の最終利益は1,030億円で前年同期比46.9%減（株探、11/11。会社の発表値ではない）。",
+        "予想EPSは実績EPSを62.2%下回る（本システムの取得データ、12/7時点）。証券会社ごとの目標株価の変更は資料を開けず確認できなかった。"
       ],
       "upcoming": [
-        "次の決算（4〜12月期）の発表日は確認できなかった",
-        "米国の利上げ判断 2026-12-09"
+        "第3四半期の決算発表日は今回の資料で確認できなかった",
+        "OPECプラスの生産能力の評価作業 2027年3月末まで（OANDA、11/30）"
       ],
       "sources": [
         {
-          "title": "ENEOS、上期営業利益は7,061億円で前年の4.2倍 - 通期予想を上方修正（マイナビ TECH+）",
-          "url": "https://news.mynavi.jp/techplus/article/20261113-5310801/",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "5020 ＥＮＥＯＳホールディングス レーティング（IFIS株予報）",
-          "url": "https://kabuyoho.ifis.co.jp/index.php?action=tp1&bcode=5020&sa=report_pbr",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "World stocks are mostly higher as the Nvidia inquiry widens in the U.S.（AP／BNN Bloomberg）",
-          "url": "https://www.bnnbloomberg.ca/markets/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "米国株式市場はまちまち、金利上昇でディフェンシブ銘柄に買い（フィスコ／財経新聞）",
-          "url": "https://www.zaikei.co.jp/article/20261203/880283.html",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "日経平均寄与度ランキング（大引け）～日経平均は大幅に6日続伸（フィスコ／財経新聞）",
-          "url": "https://www.zaikei.co.jp/article/20261203/880430.html",
-          "date": "2026-12-03"
-        }
-      ]
-    },
-    {
-      "ticker": "CTVA",
-      "name": "Corteva",
-      "verdict": "headwind",
-      "summary": "種子事業を切り離した後の初めての決算（11/11）で売上高が9%減って市場予想を下回り、通期の営業EBITDAの見通しを11〜11.25億ドルに引き下げ、その後に目標株価の引き下げが8社続いたため、向かい風とした。原因の中南米の不振（売上28%減）が収まったと言える資料は無く、11/20以降に目標株価の引き上げや反発の理由を示す記事も見つからなかった。",
-      "why_cheap": "きっかけは会社固有（決算の未達と見通しの引き下げ）。決算後に株価は22.7%下げて9.39ドルになった（The Fly／StockAnalysis）。52週の値幅は7.82〜14.62ドルで、11/27の終値は8.26ドル（StockAnalysis）。会社は中南米について、流通の在庫の多さ、農家の資金繰りと高い金利による買い控え、特許切れが近い製品への競争の圧力を挙げた（決算発表）。その後の反発を説明する記事は見つからなかった。",
-      "positives": [
-        "7〜9月期の売上は、北米5億7,400万ドル（7%増）、欧州・中東・アフリカ2億3,900万ドル（12%増）、アジア太平洋2億800万ドル（3%増）と、中南米以外は増えた。北米の販売量は19%増。",
-        "1〜9月の営業EBITDAは9億4,300万ドルで、前年同期の9億3,700万ドルと同じ水準だった。",
-        "経営陣は2027年の成長を見込み、費用とブラジルの事業のやり方を見直している（StockAnalysis の説明会要約）。分割後で初めての配当を決めた。",
-        "目標株価は引き下げ後も10〜16ドルで、アナリスト18人の判断の平均は買い、目標株価の平均は12.91ドル（StockAnalysis、11/27時点）。"
-      ],
-      "negatives": [
-        "7〜9月期（11/11発表）は売上高15億9,100万ドル（前年同期比9%減）、営業EBITDA 2億2,200万ドル（17%減）、営業ベースの1株利益0.06ドル（57%減）。市場予想は売上高17.7億ドル、1株利益0.10ドル。",
-        "通期の見通しは営業EBITDA 11〜11.25億ドル、営業ベースの1株利益0.76〜0.80ドルで、市場予想（1.07ドル）を下回った。再編の費用も2026年に1.3〜1.4億ドルを見込む。",
-        "中南米の売上は5億7,000万ドル（28%減）。販売量が24%減り、価格も7%下がった。全社でも価格は7%下がった。",
-        "目標株価の引き下げが8社。RBC 17→11ドル、Morgan Stanley 18→13、UBS 15→10、JPMorgan 19→16、Citi 13.65→10.30、Mizuho 16→13、KeyBanc 17→14、BMO 15→14。引き上げは見つからなかった。",
-        "目標株価の平均は14日前から3.9%下がった（本システムの取得データ、12/3時点）。決算後に株主訴訟を募る法律事務所の告知が複数出ている（StockAnalysis）。"
-      ],
-      "upcoming": [
-        "Goldman Sachs の投資家向け会議に経営陣が参加（11/24発表。開催日は確認できなかった）",
-        "次の決算（10〜12月期）の発表日は確認できなかった"
-      ],
-      "sources": [
-        {
-          "title": "Corteva Reports Third-Quarter 2026 Results; Updates FY 2026 Outlook（SEC 8-K 添付資料）",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001755672/000175567226000031/a3q_2026xearningsxnewsxr.htm",
+          "title": "ENEOS、今期最終を48%上方修正・5期ぶり最高益、配当も4円増額（株探）",
+          "url": "https://s.kabutan.jp/news/k202611110034/",
           "date": "2026-11-11"
         },
         {
-          "title": "Corteva (CTVA) Stock Price, Chart & News（StockAnalysis）",
-          "url": "https://stockanalysis.com/stocks/ctva/",
-          "date": "2026-11-27"
+          "title": "石油元売り3社の4〜9月期決算（ニュースイッチ／日刊工業新聞）",
+          "url": "https://newswitch.jp/p/50800",
+          "date": "2026-11-13"
         },
         {
-          "title": "Weekly Recap: Q3 sales and EPS fall and analysts cut targets（TradingView News）",
-          "url": "https://www.tradingview.com/news/tradingview:8d34043b20a76:0-weekly-recap-q3-sales-and-eps-fall-and-analysts-cut-targets/",
-          "date": ""
+          "title": "PBR1倍割れのENEOS HD、出光興産、コスモエネルギーHDに割安感（楽天証券トウシル）",
+          "url": "https://media.rakuten-sec.net/articles/-/54073",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "WTI原油価格見通し：原油は1.63ドル安、OPECプラスは生産目標を据え置き（OANDA）",
+          "url": "https://www.oanda.jp/lab-education/?p=135066",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "WTI原油価格見通し：原油は0.97ドル安、供給過剰観測で83ドル台に下落（OANDA）",
+          "url": "https://www.oanda.jp/lab-education/?p=135163",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "原油一時80ドル割れ、資源株に逆風（Yahoo!ファイナンス）",
+          "url": "https://finance.yahoo.co.jp/news/ai-market/detail/4120",
+          "date": "2026-11-24"
         }
       ]
     },
     {
-      "ticker": "AXON",
-      "name": "Axon Enterprise",
+      "ticker": "DASH",
+      "name": "DoorDash",
       "verdict": "headwind",
-      "summary": "7〜9月期の決算（11/5）が市場予想に届かず、通期の売上成長率の見通しを32〜34%から約30%に、フリーキャッシュフローの目標を4.5億ドルから3.5〜4億ドルに引き下げ、その後に目標株価の引き下げが10社、投資判断の引き下げが1社続いたため、向かい風とした。受注残は39%増と強く、11/10より後の引き下げは見つからなかった。11/25以降の反発の理由を示す資料は無い。",
-      "why_cheap": "会社固有の要因。決算翌日の11/6に18.2%下げて約313ドルになり、同業のMotorola Solutionsは0.5%安にとどまった（Trefis）。連邦政府向けの無人機対策（Dedrone）3件・約1.3億ドルの納入が2026年から外れたことが主因。11/17に298.59ドルで1年ぶりの安値を付けた。11/25は一時11.6%高だったが、理由になる材料は見当たらないとされた（24/7 Wall St.）。11/27の終値は363.48ドル（StockAnalysis）。",
+      "summary": "7〜9月期の業績は良い（売上高34%増）が、10/29のInstacart買収発表のあと目標株価の引き下げが11/25まで続き、2027年の予想EPSも8.25→7.63ドルに下がっているため、向かい風とした。11/16には米司法省が買収を独占禁止の観点で審査すると報じられ、競合の動きも強まっている。安値を付けた日とその後の反発の理由を直接書いた資料は見つからなかった。",
+      "why_cheap": "主に会社固有の理由。10/29に約170億ドルのInstacart買収を発表し、完了後1年目は相乗効果を上回る額を投資に回す計画を示した。その後、アマゾンとウーバーの提携拡大、米司法省の審査報道（11/16）、利益予想と目標株価の引き下げが重なり、11/25時点で8月下旬の高値から31%安（Yahoo Finance、11/25）。米国株全体も直近20日で下向き（本システムの取得データ、12/7時点）。",
       "positives": [
-        "7〜9月期の売上高は約9億900万ドル（前年同期比約28%増）、調整後の1株利益は1.72ドル（同38.7%増）、調整後EBITDAは2億3,600万ドル（同33%増）（Zacks）。",
-        "将来の契約済み受注は158億ドル（39%増）、年間の継続収入は17.5億ドル（40%増）、既存顧客の売上の維持率は126%（Zacks）。",
-        "見通しの引き下げは納入の遅れによるもので、遅れた3件は2026年の成長率を5ポイント近く押し上げる規模だった（Trefis）。通期の調整後EBITDAの利益率の見通しは25.5%→25.6%。",
-        "目標株価を下げた10社は判断を買い側または中立のまま保った。アナリスト21人の平均は買い、目標株価の平均は541.32ドル（StockAnalysis、11/27時点）。",
-        "目標株価の平均は14日前から0.0%で、11/10より後の引き下げは見つからなかった（本システムの取得データ、12/3時点）。"
+        "10/29発表の7〜9月期は売上高46.16億ドル（前年同期比34%増）、注文総額339.41億ドル（同36%増）、純利益4.66億ドル（同91%増）、調整後EBITDA 10.60億ドル（同41%増）（会社発表）。",
+        "買収したDeliverooを除いても売上高は23%増。米国の飲食店向けの注文総額の伸びは4〜6月期よりやや加速した（会社発表、10/29）。",
+        "10〜12月期の会社見通しは注文総額354億〜364億ドル、調整後EBITDA 9億〜11億ドル（会社発表、10/29）。",
+        "Wedbushは10/30に投資判断を中立から強気に引き上げ、目標株価を220→230ドルにした（Stocktwits、10/30）。",
+        "42人中34人が買い推奨で、目標株価の平均は256.18ドル（Koyfin、Stocktwits 10/30）。バーンスタインは下げすぎとみて強気判断を維持（Yahoo Finance、11/25）。"
       ],
       "negatives": [
-        "市場予想に届かなかった。売上高は予想9億3,100万ドルを2.4%、調整後の1株利益は予想1.90ドルを9.5%下回った（Zacks）。10〜12月期の売上高の見通し（9.9〜10.1億ドル）も市場予想10.7億ドルを下回る（GuruFocus）。",
-        "通期の見通しを引き下げた。売上成長率32〜34%→約30%（36.1〜36.3億ドル）、フリーキャッシュフロー4.5億ドル→3.5〜4億ドル（Zacks）。",
-        "調整後の粗利益率は59.2%（前年同期62.7%）に下がった。メモリーの費用増、利益率の低い無人機対策の機器の比率の上昇が理由（Zacks）。7〜9月期のフリーキャッシュフローは1,900万ドルの赤字。",
-        "目標株価の引き下げが10社（例: Northland 800→540ドル、Barclays 688→507、Morgan Stanley 640→485、Raymond James 675→475）。Craig-Hallum は投資判断を中立に引き下げた（目標株価390ドル）。",
-        "経営陣は見通しの作り方を変え、大型案件は四半期内の出荷に確信があるときだけ入れることにした（Trefis）。決算後、株主訴訟を募る法律事務所の告知が出ている。",
-        "アナリストの変更をまとめた Benzinga の記事と説明会の書き起こしは今回開けず、決算の一次資料（SEC）も確認していない。数字は報道によっている。"
+        "目標株価の引き下げが続く。10/30にScotiabank 275→235、Needham 265→235、Wells Fargo 230→200ドルなど（Stocktwits）。11/11 MoffettNathanson 277→239、11/13 Rosenblatt 225→210、11/25 Bernstein 270→250ドル（Yahoo Finance）。",
+        "2027年の予想EPS（市場平均）は10月下旬の8.25ドルから7.63ドルに下がった（TIKR、Yahoo Finance 11/25）。",
+        "11/16、米司法省がInstacart買収を独占禁止の観点で審査するとブルームバーグが報じた。買収完了は2027年末〜2028年前半の見込みで、不確実な期間が長い（Yahoo Finance、会社発表）。",
+        "買収資金は借入。11/23に17.92億ドルのタームローンを契約し、つなぎ融資枠は130億→112.08億ドル（SECへの8-K、11/23）。",
+        "競合の動き：アマゾンがプライム会員にUber Eatsの配達無料を付け、マクドナルドは14市場でウーバーを優先の配達先にした（Yahoo Finance、11/25）。",
+        "10〜12月期の調整後EBITDA見通しの中央値10億ドルは7〜9月期の実績10.60億ドルを下回る。会社は新分野・海外・設備への大きな投資を続けるとしている（会社発表、10/29）。"
       ],
       "upcoming": [
-        "次の決算（10〜12月期）と2027年の見通し 2027年2月の見込み（Trefis。日付は確認できなかった）",
-        "在庫が目標の水準に達する時期 2027年上期の見込み（Trefis）"
-      ],
-      "sources": [
-        {
-          "title": "Axon Enterprise Q3 Earnings Miss Estimates as Margins Narrow（Zacks／Yahoo Finance）",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/axon-enterprise-q3-earnings-miss-134200927.html",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "Should Axon Stock's Drop After Earnings Worry You?（Trefis）",
-          "url": "https://www.trefis.com/stock/axon/articles/623979/should-axon-stocks-drop-after-earnings-worry-you/2026-11-10",
-          "date": "2026-11-10"
-        },
-        {
-          "title": "Axon Enterprise Q3 2026: Missed Estimates and a Guidance Cut Explained（24/7 Wall St.）",
-          "url": "https://247wallst.com/cards/axon-enterprise-q3-2026-earnings-axon-01m6psgmwxtdc1pmwrmw60aen9",
-          "date": "2026-11-05"
-        },
-        {
-          "title": "Axon Enterprise (AXON) Stock Price, Chart & News（StockAnalysis）",
-          "url": "https://stockanalysis.com/stocks/axon/",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Axon Enterprise (AXON) Stock Price Sinks As Q3 Report Resets Cash Outlook（Simply Wall St／Yahoo Finance）",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/axon-enterprise-axon-stock-price-042622865.html",
-          "date": "2026-11-06"
-        }
-      ]
-    },
-    {
-      "ticker": "APTV",
-      "name": "Aptiv",
-      "verdict": "headwind",
-      "summary": "会社自身の2027年の見方が弱く（世界の自動車生産は横ばいが基本、半導体の値上がり約7億ドル）、10〜12月期の1株利益の見通しも市場予想を下回り、決算後に目標株価と投資判断の引き下げが続いたため、向かい風とした。7〜9月期（11/3発表）は売上・調整後の1株利益とも市場予想を上回った。11/27より後の新しいアナリストの動きや反発の理由を示す資料は見つからず、12/2の終値は2.87%安だった。",
-      "why_cheap": "会社固有の要因（弱い10〜12月期と2027年の見方、利益率の低下、投資判断の引き下げ）に、11月半ばの市場全体の売りが重なった。決算当日の11/3に6.5%下げ、11/20に市場全体の売りの中で52週安値35.14ドルを付けた（Tickeron）。翌営業日に7%超戻したが、会社固有の理由は示されていない。12/2の終値は37.21ドル（TipRanks）。",
-      "positives": [
-        "7〜9月期（11/3発表）は売上高31億9,900万ドル（前年同期比2%増）、調整後の1株利益1.42ドルで、市場予想（31.8億ドル、1.33ドル）を上回った。",
-        "2026年通期の見通しは売上高126.5〜127.5億ドル、調整後の1株利益5.60〜5.80ドルで、中央値は据え置いた。",
-        "半導体の値上がり（主にメモリー、約7億ドル）はEBITDAの額には中立と会社は説明した。7〜9月期の新規受注は約40億ドル、年初からは130億ドル超。",
-        "自社株買いを続けている（7〜9月期に2億3,300万ドル、年初から5億5,800万ドル）。2027年末までフリーキャッシュフローの全額を株主に返す方針。",
-        "目標株価の平均は14日前から0.0%（本システムの取得データ、12/3時点）。アナリスト20人の平均は買い、目標株価の平均は約56.94ドル（Tickeron）。"
-      ],
-      "negatives": [
-        "10〜12月期の見通しは1株利益1.35〜1.55ドルで、市場予想1.62ドルを下回る。通期のフリーキャッシュフローの見通しの中央値も2,500万ドル下げて6.5億ドルにした。",
-        "調整後の1株利益は前年同期の1.48ドルを下回り、調整後EBITDAの利益率は17.7%（前年同期19.1%）に下がった。欧州の売上は5%減。",
-        "2027年の会社の見方が弱い。世界の自動車生産は横ばいが基本で会社自身が楽観的と呼び、下振れなら2%減。半導体の値上がりは利益率を押し下げる。",
-        "ドイツの高級車メーカー2社による2.5〜3億ドルの減収要因は2027年末まで続き、成長が戻るのは2028年とCFOは述べた。",
-        "決算後、Morgan Stanley（45ドル）、BNP Paribas（59ドル）、Argus（64→54ドル）が目標株価を下げ、HSBC・大和・Bairdが投資判断を引き下げた（Tickeron、11/29）。引き上げは見つからなかった。",
-        "11/27に報じられた米国の新しい関税案の記事とBaird・Seaportの記事は今回開けず、状況の変化は確認できなかった。12/2のUBSの会議での発言内容も見つからなかった。"
-      ],
-      "upcoming": [
-        "次の決算と2027年の正式な見通し 2027-02-10（TipRanks。会社の正式発表は確認できなかった）",
+        "10〜12月期の決算 2027年2月の見込み（Yahoo Finance、11/25。正確な日付は確認できなかった）",
+        "米司法省によるInstacart買収の審査（時期は未定）",
         "米国の利上げ判断 2026-12-09"
       ],
       "sources": [
         {
-          "title": "Aptiv : Third Quarter 2026 Press Release（MarketScreener）",
-          "url": "https://www.marketscreener.com/news/aptiv-third-quarter-2026-press-release-ce785fd9d08df025",
-          "date": "2026-11-03"
+          "title": "DoorDash Releases Third Quarter 2026 Financial Results（Business Wire／Morningstar）",
+          "url": "https://www.morningstar.com/news/business-wire/20261029344001/doordash-releases-third-quarter-2026-financial-results",
+          "date": "2026-10-29"
         },
         {
-          "title": "Earnings call transcript: Aptiv tops Q3 2026 estimates, but outlook stays cautious（Investing.com）",
-          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-aptiv-tops-q3-2026-estimates-but-outlook-stays-cautious-93CH-4995598",
-          "date": "2026-11-03"
+          "title": "DoorDash Releases Third Quarter 2026 Financial Results（Earnings Whispers 掲載）",
+          "url": "https://www.earningswhispers.com/article/DASH/2610294001",
+          "date": "2026-10-29"
         },
         {
-          "title": "Aptiv stock dips on weak Q4 guidance despite Q3 beat（Investing.com）",
-          "url": "https://www.investing.com/news/earnings/aptiv-stock-dips-on-weak-q4-guidance-despite-q3-beat-93CH-4994591",
-          "date": "2026-11-03"
+          "title": "DoorDash's $17B Instacart Deal Draws Significant Street Attention（Stocktwits）",
+          "url": "https://stocktwits.com/news-articles/markets/equity/door-dash-s-17-b-instacart-deal-draws-significant-street-attention-a-look-at-what-analysts-have-to-say/cZULGnnR9T6",
+          "date": "2026-10-30"
         },
         {
-          "title": "Aptiv PLC (APTV) Declines -13.5% After Mixed Earnings and Cautious 2027 Outlook（Tickeron）",
-          "url": "https://tickeron.com/blogs/aptiv-plc-aptv-declines-13-5-after-mixed-earnings-and-cautious-2027-outlook-49563/",
-          "date": "2026-11-29"
+          "title": "Bernstein's $250 Target Says DoorDash's Selloff Went Too Far（Yahoo Finance）",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-250-target-says-doordash-164956675.html",
+          "date": "2026-11-25"
         },
         {
-          "title": "Aptiv (APTV) AI Stock Analysis（TipRanks）",
-          "url": "https://www.tipranks.com/stocks/aptv/stock-analysis",
+          "title": "DoorDash, Inc. Form 8-K（タームローン契約・つなぎ融資枠の減額）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001792789/000114036126045152/ef20086183_8k.htm",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "DoorDash (DASH) Stock Forecast & Analyst Price Targets（StockAnalysis、買収発表前の時点）",
+          "url": "https://stockanalysis.com/stocks/dash/forecast",
+          "date": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "ticker": "LVS",
+      "name": "Las Vegas Sands",
+      "verdict": "headwind",
+      "summary": "7〜9月期は減収減益（売上高3.5%減、純利益28.3%減）で、主力のマカオではカジノ収入が11月まで6か月続けて前年を下回り、11月は11.0%減と悪化が続いているため、向かい風とした。11/30には株価が5.8%下げ、同業のカジノ株もそろって下げた。10月の決算後の目標株価の変更は今回の資料で確認できなかった。",
+      "why_cheap": "会社の業績悪化と業界全体の逆風の両方。7〜9月期はマカオとシンガポールの両方で高額客向けが弱かった（Trefis、12/1）。11/30は会社の発表が無いまま5.8%下げ、同規模のカジノ9社も8社が下落・1社が横ばい（S&P500は0.7%高）。翌12/1にマカオの11月のカジノ収入が11.0%減と伝えられた。Trefisは11/30の下げの原因は不明としている。",
+      "positives": [
+        "2027年の配当を20%増やし、四半期0.36ドル（年1.44ドル）にすると決めた（会社発表、10/21）。",
+        "7〜9月期に9.5億ドルの自社株買いを実施。買い付け枠は9月末時点で50.6億ドル残る（会社発表、10/21）。",
+        "マカオ事業の売上高は19.40億ドルで前年同期の19.06億ドルを上回り、会社はすべての区分で賭け金の規模が前年より伸びたとしている（会社発表、10/21）。",
+        "マカオへの来訪者そのものは堅調とされ、Seaportは12月のカジノ収入の減少幅を2%と見込む（Wisevoter、12/2）。",
+        "目標株価の平均は14日前から横ばい、予想EPSは実績EPSを25.7%上回る（本システムの取得データ、12/7時点）。"
+      ],
+      "negatives": [
+        "10/21発表の7〜9月期は売上高32.16億ドル（前年同期33.31億ドル）、営業利益6.18億ドル（同7.19億ドル）、純利益3.52億ドル（同4.91億ドル）、調整後の施設EBITDA 11.19億ドル（同13.44億ドル）（会社発表）。",
+        "シンガポールのマリーナベイ・サンズは売上高12.94億ドル（前年同期14.36億ドル）、EBITDA 5.90億ドル（同7.43億ドル）。マカオ事業のEBITDAも5.29億ドル（同6.01億ドル）に減った（会社発表）。",
+        "マカオ全体の11月のカジノ収入は187.7億パタカで前年同月比11.0%減。前年割れは6か月連続（Goldesel 12/1、Wisevoter 12/2。当局の原資料は開けなかった）。",
+        "11月は高額客向けが約20%減、一般客向けが7〜9%減。中国本土の景気と株安、高額客の来訪の先送りが理由に挙げられている（Wisevoter、12/2）。",
+        "Seaportは10〜12月期のマカオのカジノ収入を7.8%減、2026年通年の伸びを0.3%（2025年は9.1%増）と見込む（Wisevoter、12/2）。",
+        "11/30に証券会社による格下げがあったと伝えられた（AktienCheck、11/30。会社名は書かれていない）。株価は1年で約42%下げている（Trefis、12/1）。"
+      ],
+      "upcoming": [
+        "10〜12月期の決算 2027年1月の見込み（Trefis、12/1。正確な日付は確認できなかった）",
+        "マカオの12月のカジノ収入の発表（11月分は12/1に伝えられた。12月分の日付は確認できなかった）",
+        "米国の利上げ判断 2026-12-09"
+      ],
+      "sources": [
+        {
+          "title": "Las Vegas Sands Reports Third Quarter 2026 Results（SEC 8-K 添付資料）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001300514/000130051426000099/lvs_ex991x09302026.htm",
+          "date": "2026-10-21"
+        },
+        {
+          "title": "Why Did Las Vegas Sands Stock Fall?（Trefis）",
+          "url": "https://www.trefis.com/stock/lvs/articles2/630119/why-did-las-vegas-sands-stock-fall/2026-12-01",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Las Vegas Sands Aktie: Macau-Spielumsatz sinkt im November um 11 Prozent（Goldesel）",
+          "url": "https://goldesel.de/aktien/news/las-vegas-sands-aktie-macau-spielumsatz-sinkt-im-november-um-11-prozent",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Macau Casino Revenue Seen Slowing to 0.3% Growth（Wisevoter）",
+          "url": "https://wisevoter.com/world/2026/12/02/macau-casino-revenue-growth-slowing-2026",
           "date": "2026-12-02"
+        },
+        {
+          "title": "Las Vegas Sands Aktie: S&P 500 Verlierer des Tages（AktienCheck）",
+          "url": "https://aktiencheck.de/artikel/las-vegas-sands-aktie-sp500-verlierer-des-tages-2026-11-30",
+          "date": "2026-11-30"
         }
       ]
     }
