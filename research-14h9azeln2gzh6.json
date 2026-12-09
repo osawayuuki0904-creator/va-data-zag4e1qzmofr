@@ -1,174 +1,513 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T07:44:28+09:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T12:45:57+09:00",
   "items": [
     {
-      "ticker": "5020.T",
-      "name": "ＥＮＥＯＳホールディングス",
-      "verdict": "neutral",
-      "summary": "決算と通期見通しは良い（通期の最終利益予想を4,150億→6,150億円に引き上げ、増配）が、石油株が売られた原因である原油安が収まったと言える資料が無く、上期の利益には在庫評価益などの一時的な押し上げが含まれるため、材料が混在して保留とした。原油（WTI）は11月に約2割下げ、確認できたのは12/1公開分まで。証券会社ごとの目標株価の変更は今回開けなかった。",
-      "why_cheap": "会社固有ではなく、原油安による石油元売り3社そろっての売り。楽天証券（11/19）は、3社の株価は原油下落とともに下がり年初来安値水準（11/17時点でＥＮＥＯＳ 1,200円）と書いている。WTIは11月に約2割下落し、月間の下げは2020年3月以来の大きさ。理由は供給過剰の観測（OANDA、12/1）。",
+      "ticker": "6146.T",
+      "name": "ディスコ",
+      "verdict": "headwind",
+      "summary": "目標株価の引き下げが10月から12/4まで続き（確認できた11件のうち10件）、売られた原因であるAI・半導体株全体の売りも12/9前場まで続いているため、向かい風とした。7〜9月期は売上高36.4%増・営業利益52.3%増と良いが、会社の10〜12月期計画は前の四半期より減収減益で、4〜12月累計の営業利益予想は市場予想を下回った。11月下旬の安値について会社固有の悪材料を書いた資料は見つからなかった。",
+      "why_cheap": "2段階。10/22の決算で示した4〜12月累計の営業利益予想1,747億円が市場予想1,818億円を下回り、翌10/23は3.79%安（会社固有）。11月はAI・半導体株全体の売りで、米SOX指数は10月−15.36%、11月−11.70%。11/25の下落銘柄に入っている（フィスコ）。12/8は「FOMC前の買い戻し」で2,490円高、12/9前場は再び下落した。",
       "positives": [
-        "11/11発表の上期（4〜9月）は売上高6兆7,725億円（前年同期比19.0%増）、営業利益7,060億円（同4.2倍）、最終利益5,119億円（同7.9倍）（株探、11/11）。",
-        "通期予想を引き上げた。営業利益6,100億→9,100億円、最終利益4,150億→6,150億円。年間配当も34円→38円（株探、11/11）。",
-        "製油所トラブルの改善が収益を押し上げたと報じられている（ニュースイッチ、11/13）。",
-        "目標株価の平均は14日前から2.2%上がっている（本システムの取得データ、12/7時点）。",
-        "11/29のOPECプラス閣僚会合は来年1〜3月の生産目標を据え置いた（OANDA、11/30）。"
+        "7〜9月期は売上高1,428億円（前年同期比+36.4%）、営業利益676億円（+52.3%）、純利益461億円（+43.5%）。出荷額1,486億円は過去最高（会社の決算説明資料、10/22）。",
+        "上期（4〜9月）は売上高2,570億円（+32.1%）、営業利益1,166億円（+47.9%）。上期の経常利益は7月時点の会社予想1,048億円を9.2%上回り、中間配当は171円→186円（決算短信、株探）。",
+        "野村は12/4に目標株価を下げたが、理由は適用する株価収益率の引き下げで、業績予想そのものは中国の光部品向けの出荷増を見込んで小幅に引き上げた（トレーダーズ・ウェブ、12/4）。",
+        "会社の想定為替は10〜12月期1ドル151円。12/9のドル円は160円台（財経新聞）。1円の変動で年約21億円の影響（会社の説明資料）。"
       ],
       "negatives": [
-        "WTIは11月に約2割下落し、11/30の終値は83.40ドル。12/1時点で日足は下落基調とされ、12/2以降の値動きは今回確認できなかった（OANDA、12/1）。",
-        "IEAや大手銀行が供給過剰を予想していることが原油の重し。2027年の生産枠の決定は持ち越しになった（OANDA、11/30・12/1）。",
-        "上期の利益は在庫評価益と、安い時期の原油を使えた期ずれ差益で膨らんだと報じられている（ニュースイッチ、11/13）。金額は記事に無い。",
-        "株探の試算では、通期予想から逆算した下期（10〜3月）の最終利益は1,030億円で前年同期比46.9%減（株探、11/11。会社の発表値ではない）。",
-        "予想EPSは実績EPSを62.2%下回る（本システムの取得データ、12/7時点）。証券会社ごとの目標株価の変更は資料を開けず確認できなかった。"
+        "目標株価の引き下げが続く。10/23 BofA 88,000→80,000、10/26 UBS 71,200→54,900、11/17 岡三 79,000→65,000、11/24 GS 105,000→72,000、12/4 野村 78,700→55,300、SMBC日興 68,000→61,000円。引き上げは11/30 SBIの1件だけ（kabuka.jp.net）。",
+        "10〜12月期の会社計画は売上高1,324億円、営業利益581億円で、7〜9月期（1,428億円、676億円）より減る。出荷額は1,496億円でほぼ横ばい（決算説明資料）。",
+        "AI・半導体株の売りが収まったと言える資料が無い。12/4はSOX指数−6.4%、12/7はエヌビディア−5.72%（四半期報告書の遅れと内部統制の不備の開示）、12/9前場もSOX3日続落を受けてディスコは下落（フィスコ、Motley Fool）。",
+        "7〜9月期の売上の31%が中国向け（地域別で最大）。米商務省は11/16にAI半導体の輸出規制の新規則を公表し、議会の諮問機関も11/18に対中規制の強化を提言した（会社資料、OANDA／共同通信）。"
       ],
       "upcoming": [
-        "第3四半期の決算発表日は今回の資料で確認できなかった",
-        "OPECプラスの生産能力の評価作業 2027年3月末まで（OANDA、11/30）"
+        "第3四半期決算の発表は2027年1月下旬（IFIS株予報。正確な日付は確認できず）。",
+        "米FOMCの結果発表は日本時間12/10早朝（0.25%の利上げが約95%織り込み）。ブロードコム決算12/9、マイクロン決算12/17（FXEmpire）。"
       ],
       "sources": [
         {
-          "title": "ENEOS、今期最終を48%上方修正・5期ぶり最高益、配当も4円増額（株探）",
-          "url": "https://s.kabutan.jp/news/k202611110034/",
-          "date": "2026-11-11"
+          "title": "ディスコ 2027年3月期 第2四半期（中間期）決算短信",
+          "url": "https://www.disco.co.jp/jp/ir/library/doc/fr/fr20261022.pdf",
+          "date": "2026-10-22"
         },
         {
-          "title": "石油元売り3社の4〜9月期決算（ニュースイッチ／日刊工業新聞）",
-          "url": "https://newswitch.jp/p/50800",
+          "title": "DISCO 決算説明資料（英語版）",
+          "url": "https://www.disco.co.jp/eg/ir/library/doc/film/20261022.pdf",
+          "date": "2026-10-22"
+        },
+        {
+          "title": "ディスコ－売り気配 3Q累計営業益38％増見込む コンセンサス下回る（トレーダーズ・ウェブ）",
+          "url": "https://www.traders.co.jp/stocks/61_6146/news/2209230",
+          "date": "2026-10-23"
+        },
+        {
+          "title": "半導体製造装置大手・ディスコ「増益発表の翌日に株価下落」のなぜ？（マネーポストWEB）",
+          "url": "https://www.moneypost.jp/1458462",
+          "date": "2026-10-27"
+        },
+        {
+          "title": "ディスコ (6146) レーティング（kabuka.jp.net）",
+          "url": "https://www.kabuka.jp.net/rating/6146.html",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "前場コメント No.8 キオクシアHD、三菱商、ニフコ、ディスコ ほか（トレーダーズ・ウェブ）",
+          "url": "https://www.traders.co.jp/news/article/1_2225424",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "前日に動いた銘柄 part1 KOKUSAI ELECTRIC、ミライアル、ディスコなど（財経新聞／フィスコ）",
+          "url": "https://www.zaikei.co.jp/article/20261209/881254.html",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "後場に注目すべき3つのポイント～米半導体株安が重しで6万円割れ（財経新聞／フィスコ）",
+          "url": "https://www.zaikei.co.jp/article/20261209/881359.html",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Chip Stocks Just Fell More Than 10% for a Second Straight Month, a First Since 2008（24/7 Wall St.）",
+          "url": "https://247wallst.com/investing/2026/12/01/chip-stocks-just-fell-more-than-10-for-a-second-straight-month-a-first-since-2008/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses（Motley Fool）",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "ticker": "6273.T",
+      "name": "ＳＭＣ",
+      "verdict": "neutral",
+      "summary": "決算と見通しは良い（通期の営業利益予想を2,190億→2,940億円に引き上げ、自社株買い500億円）が、目標株価は10/20〜12/2に6件続けて引き下げられたあと12/8に2件の引き上げが出たばかりで、売りの背景であるAI・半導体株全体の下げも収まったと言える資料が無いため、材料が混在して保留とした。会社は下期に中華圏のEV関連投資が減速する可能性を挙げている。決算短信の原本は今回開けず、数字は株探などの二次資料による。",
+      "why_cheap": "11月下旬のＳＭＣ個別の下落理由を書いた記事は見つからなかった。時期は日本株のAI・半導体売り（日経平均は11/20に3,007円安、11/25に1,633円安）と、大和の目標株価の大幅引き下げ（11/25、85,000→64,000円）に重なる。12/8は証券2社の目標株価引き上げで2,580円高（フィスコ）。",
+      "positives": [
+        "4〜9月期は売上高5,536億円（前年同期比+38.3%）、営業利益1,579億円（+74.0%）、最終利益1,290億円（+62.9%）。7〜9月期は売上高2,826億円（+41.3%）、営業利益840億円（+81.2%）（株探、11/13発表）。",
+        "11/13に通期予想を引き上げ。売上高1兆円→1兆730億円、営業利益2,190億→2,940億円、最終利益1,700億→2,380億円。配当は年1,000円で据え置き（株探）。",
+        "11/13に自社株買いを決議。上限500億円・発行済みの約1.6%、今年2回目（Investing.com）。",
+        "12/8にSMBC日興が86,100→92,500円、SBIが85,000→100,000円に目標株価を引き上げ。SMBC日興は在庫が豊富で生産の制約が小さいことなどを理由に挙げた（kabuka.jp.net、フィスコ）。",
+        "上期の売上高は市場予想を4.4%上回った。決算後、アナリスト15人の今期の売上予想は1.08兆→1.09兆円、1株利益の予想は3,480→3,720円に上がった（Simply Wall St、11/16）。"
+      ],
+      "negatives": [
+        "目標株価の引き下げが6件続いた。10/20 GS 83,000→81,000、10/21 マッコーリー 100,000→99,200、11/18 シティ 90,000→83,000、11/25 大和 85,000→64,000、12/2 UBS 91,400→87,400、JPM 74,000→72,000円（kabuka.jp.net）。各社の理由は確認できなかった。",
+        "会社予想から逆算した下期は、営業利益が上期より約14%、売上が約6%少ない（FourWeekMBAの計算）。会社は中華圏のEV関連投資が減速する可能性を挙げている（Quartrの要約）。",
+        "上期の売上の32.2%（1,781億円）が中国（香港含む）向けで最大（FourWeekMBA）。上期の営業増益671億円のうち約45%は為替によるとの個人の分析もある（note、11/16）。",
+        "AI・半導体株の売りが収まったと言える資料が無い。12/4は日経平均が1,665円安、12/9前場も米半導体株安で日経平均は573円安（マネックス証券、フィスコ）。"
+      ],
+      "upcoming": [
+        "次の決算発表日は未定（株トレ）。過去の第3四半期の発表は2月中旬。",
+        "自社株買いの期間は2026-11-25〜2027-03-24（FourWeekMBA）。",
+        "米FOMCの結果発表は日本時間12/10早朝、日銀の会合は12/18（FXEmpire、SBI証券）。"
+      ],
+      "sources": [
+        {
+          "title": "ＳＭＣ【6273】の最新決算発表、業績修正（株探）",
+          "url": "https://s.kabutan.jp/stocks/6273/finance/",
           "date": "2026-11-13"
         },
         {
-          "title": "PBR1倍割れのENEOS HD、出光興産、コスモエネルギーHDに割安感（楽天証券トウシル）",
-          "url": "https://media.rakuten-sec.net/articles/-/54073",
-          "date": "2026-11-19"
+          "title": "SMCが通期業績予想を上方修正、今年2度目の自社株買いを発表（Investing.com）",
+          "url": "https://jp.investing.com/news/earnings/article-93CH-1756312",
+          "date": "2026-11-13"
         },
         {
-          "title": "WTI原油価格見通し：原油は1.63ドル安、OPECプラスは生産目標を据え置き（OANDA）",
-          "url": "https://www.oanda.jp/lab-education/?p=135066",
-          "date": "2026-11-30"
+          "title": "SMC (6273) Q2 2027 earnings summary（Quartr）",
+          "url": "https://quartr.com/events/smc-corporation-6273-q2-2027_FGZHly38",
+          "date": "2026-11-13"
         },
         {
-          "title": "WTI原油価格見通し：原油は0.97ドル安、供給過剰観測で83ドル台に下落（OANDA）",
-          "url": "https://www.oanda.jp/lab-education/?p=135163",
-          "date": "2026-12-01"
+          "title": "Results: SMC Corporation Exceeded Expectations And The Consensus Has Updated Its Estimates（Simply Wall St）",
+          "url": "https://www.webull.com/news/15935482180912128",
+          "date": "2026-11-16"
         },
         {
-          "title": "原油一時80ドル割れ、資源株に逆風（Yahoo!ファイナンス）",
-          "url": "https://finance.yahoo.co.jp/news/ai-market/detail/4120",
-          "date": "2026-11-24"
-        }
-      ]
-    },
-    {
-      "ticker": "DASH",
-      "name": "DoorDash",
-      "verdict": "headwind",
-      "summary": "7〜9月期の業績は良い（売上高34%増）が、10/29のInstacart買収発表のあと目標株価の引き下げが11/25まで続き、2027年の予想EPSも8.25→7.63ドルに下がっているため、向かい風とした。11/16には米司法省が買収を独占禁止の観点で審査すると報じられ、競合の動きも強まっている。安値を付けた日とその後の反発の理由を直接書いた資料は見つからなかった。",
-      "why_cheap": "主に会社固有の理由。10/29に約170億ドルのInstacart買収を発表し、完了後1年目は相乗効果を上回る額を投資に回す計画を示した。その後、アマゾンとウーバーの提携拡大、米司法省の審査報道（11/16）、利益予想と目標株価の引き下げが重なり、11/25時点で8月下旬の高値から31%安（Yahoo Finance、11/25）。米国株全体も直近20日で下向き（本システムの取得データ、12/7時点）。",
-      "positives": [
-        "10/29発表の7〜9月期は売上高46.16億ドル（前年同期比34%増）、注文総額339.41億ドル（同36%増）、純利益4.66億ドル（同91%増）、調整後EBITDA 10.60億ドル（同41%増）（会社発表）。",
-        "買収したDeliverooを除いても売上高は23%増。米国の飲食店向けの注文総額の伸びは4〜6月期よりやや加速した（会社発表、10/29）。",
-        "10〜12月期の会社見通しは注文総額354億〜364億ドル、調整後EBITDA 9億〜11億ドル（会社発表、10/29）。",
-        "Wedbushは10/30に投資判断を中立から強気に引き上げ、目標株価を220→230ドルにした（Stocktwits、10/30）。",
-        "42人中34人が買い推奨で、目標株価の平均は256.18ドル（Koyfin、Stocktwits 10/30）。バーンスタインは下げすぎとみて強気判断を維持（Yahoo Finance、11/25）。"
-      ],
-      "negatives": [
-        "目標株価の引き下げが続く。10/30にScotiabank 275→235、Needham 265→235、Wells Fargo 230→200ドルなど（Stocktwits）。11/11 MoffettNathanson 277→239、11/13 Rosenblatt 225→210、11/25 Bernstein 270→250ドル（Yahoo Finance）。",
-        "2027年の予想EPS（市場平均）は10月下旬の8.25ドルから7.63ドルに下がった（TIKR、Yahoo Finance 11/25）。",
-        "11/16、米司法省がInstacart買収を独占禁止の観点で審査するとブルームバーグが報じた。買収完了は2027年末〜2028年前半の見込みで、不確実な期間が長い（Yahoo Finance、会社発表）。",
-        "買収資金は借入。11/23に17.92億ドルのタームローンを契約し、つなぎ融資枠は130億→112.08億ドル（SECへの8-K、11/23）。",
-        "競合の動き：アマゾンがプライム会員にUber Eatsの配達無料を付け、マクドナルドは14市場でウーバーを優先の配達先にした（Yahoo Finance、11/25）。",
-        "10〜12月期の調整後EBITDA見通しの中央値10億ドルは7〜9月期の実績10.60億ドルを下回る。会社は新分野・海外・設備への大きな投資を続けるとしている（会社発表、10/29）。"
-      ],
-      "upcoming": [
-        "10〜12月期の決算 2027年2月の見込み（Yahoo Finance、11/25。正確な日付は確認できなかった）",
-        "米司法省によるInstacart買収の審査（時期は未定）",
-        "米国の利上げ判断 2026-12-09"
-      ],
-      "sources": [
-        {
-          "title": "DoorDash Releases Third Quarter 2026 Financial Results（Business Wire／Morningstar）",
-          "url": "https://www.morningstar.com/news/business-wire/20261029344001/doordash-releases-third-quarter-2026-financial-results",
-          "date": "2026-10-29"
+          "title": "SMC (6273) 目標株価／レーティング（kabuka.jp.net）",
+          "url": "https://www.kabuka.jp.net/rating/6273.html",
+          "date": "2026-12-09"
         },
         {
-          "title": "DoorDash Releases Third Quarter 2026 Financial Results（Earnings Whispers 掲載）",
-          "url": "https://www.earningswhispers.com/article/DASH/2610294001",
-          "date": "2026-10-29"
+          "title": "ＳＭＣ---大幅反発、ROEや利益率も上昇の可能性として国内証券では目標株価引き上げ（フィスコ）",
+          "url": "https://diamond.jp/zai/articles/-/1076639",
+          "date": "2026-12-08"
         },
         {
-          "title": "DoorDash's $17B Instacart Deal Draws Significant Street Attention（Stocktwits）",
-          "url": "https://stocktwits.com/news-articles/markets/equity/door-dash-s-17-b-instacart-deal-draws-significant-street-attention-a-look-at-what-analysts-have-to-say/cZULGnnR9T6",
-          "date": "2026-10-30"
-        },
-        {
-          "title": "Bernstein's $250 Target Says DoorDash's Selloff Went Too Far（Yahoo Finance）",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-250-target-says-doordash-164956675.html",
+          "title": "日経平均は大幅反落、米半導体株安でAI関連株に売り（財経新聞／フィスコ）",
+          "url": "https://www.zaikei.co.jp/article/20261125/879102.html",
           "date": "2026-11-25"
         },
         {
-          "title": "DoorDash, Inc. Form 8-K（タームローン契約・つなぎ融資枠の減額）",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001792789/000114036126045152/ef20086183_8k.htm",
-          "date": "2026-11-23"
+          "title": "（まとめ）日経平均は1,665円安の59,944円で7日ぶりに反落（マネックス証券）",
+          "url": "https://media.monex.co.jp/articles/-/30645",
+          "date": "2026-12-04"
         },
         {
-          "title": "DoorDash (DASH) Stock Forecast & Analyst Price Targets（StockAnalysis、買収発表前の時点）",
-          "url": "https://stockanalysis.com/stocks/dash/forecast",
-          "date": "2026-10-26"
+          "title": "後場に注目すべき3つのポイント～米半導体株安が重しで6万円割れ（財経新聞／フィスコ）",
+          "url": "https://www.zaikei.co.jp/article/20261209/881359.html",
+          "date": "2026-12-09"
         }
       ]
     },
     {
-      "ticker": "LVS",
-      "name": "Las Vegas Sands",
+      "ticker": "9984.T",
+      "name": "ソフトバンクグループ",
       "verdict": "headwind",
-      "summary": "7〜9月期は減収減益（売上高3.5%減、純利益28.3%減）で、主力のマカオではカジノ収入が11月まで6か月続けて前年を下回り、11月は11.0%減と悪化が続いているため、向かい風とした。11/30には株価が5.8%下げ、同業のカジノ株もそろって下げた。10月の決算後の目標株価の変更は今回の資料で確認できなかった。",
-      "why_cheap": "会社の業績悪化と業界全体の逆風の両方。7〜9月期はマカオとシンガポールの両方で高額客向けが弱かった（Trefis、12/1）。11/30は会社の発表が無いまま5.8%下げ、同規模のカジノ9社も8社が下落・1社が横ばい（S&P500は0.7%高）。翌12/1にマカオの11月のカジノ収入が11.0%減と伝えられた。Trefisは11/30の下げの原因は不明としている。",
+      "summary": "7〜9月期が1兆1,153億円の最終赤字で、目標株価の引き下げが11/11から12/4付まで7件続き（引き上げは見つからず）、出資先のOpenAIをめぐる悪材料が12月に入っても続いているため、向かい風とした。社債の保証料（5年CDS）は11/26に2022年10月以来の高さになった。12/8の株価上昇は半導体株の買い戻しによるもので、会社固有の好材料ではない。",
+      "why_cheap": "AI関連全体の売りと会社固有の両方。10月に約30%、11月も約31%下げ、11/25は14.83%安の2,696.5円（財経日報）。理由はAI投資の回収への疑問と、OpenAIへの集中・借入の重さ。12/4はOpenAIの売上目標未達の報道で8.2%安、12/7は英アーム株安で続落。12/8はエヌビディアの時間外上昇による買い戻しで7.52%高（TBLアドバイザリー）。",
       "positives": [
-        "2027年の配当を20%増やし、四半期0.36ドル（年1.44ドル）にすると決めた（会社発表、10/21）。",
-        "7〜9月期に9.5億ドルの自社株買いを実施。買い付け枠は9月末時点で50.6億ドル残る（会社発表、10/21）。",
-        "マカオ事業の売上高は19.40億ドルで前年同期の19.06億ドルを上回り、会社はすべての区分で賭け金の規模が前年より伸びたとしている（会社発表、10/21）。",
-        "マカオへの来訪者そのものは堅調とされ、Seaportは12月のカジノ収入の減少幅を2%と見込む（Wisevoter、12/2）。",
-        "目標株価の平均は14日前から横ばい、予想EPSは実績EPSを25.7%上回る（本システムの取得データ、12/7時点）。"
+        "会社公表のLTV（借入の割合）は9月末15.9%で、方針の25%未満の範囲内。手元の資金5.0兆円は今後2年の社債償還約1.6兆円を上回る（会社の投資家向け説明資料、11/10）。",
+        "上期（4〜9月）の売上高は4兆2,350億円で前年同期比+13.3%。400億ドルのつなぎ融資は9/30に完済した（会社資料）。",
+        "11/10の質疑で会社は、12月末に向けてLTVを安全な水準に保つための手を打つと説明。資産の資金化や新規投資の減速・停止を選択肢に挙げた（会社の質疑資料）。"
       ],
       "negatives": [
-        "10/21発表の7〜9月期は売上高32.16億ドル（前年同期33.31億ドル）、営業利益6.18億ドル（同7.19億ドル）、純利益3.52億ドル（同4.91億ドル）、調整後の施設EBITDA 11.19億ドル（同13.44億ドル）（会社発表）。",
-        "シンガポールのマリーナベイ・サンズは売上高12.94億ドル（前年同期14.36億ドル）、EBITDA 5.90億ドル（同7.43億ドル）。マカオ事業のEBITDAも5.29億ドル（同6.01億ドル）に減った（会社発表）。",
-        "マカオ全体の11月のカジノ収入は187.7億パタカで前年同月比11.0%減。前年割れは6か月連続（Goldesel 12/1、Wisevoter 12/2。当局の原資料は開けなかった）。",
-        "11月は高額客向けが約20%減、一般客向けが7〜9%減。中国本土の景気と株安、高額客の来訪の先送りが理由に挙げられている（Wisevoter、12/2）。",
-        "Seaportは10〜12月期のマカオのカジノ収入を7.8%減、2026年通年の伸びを0.3%（2025年は9.1%増）と見込む（Wisevoter、12/2）。",
-        "11/30に証券会社による格下げがあったと伝えられた（AktienCheck、11/30。会社名は書かれていない）。株価は1年で約42%下げている（Trefis、12/1）。"
+        "7〜9月期の最終損益は1兆1,153億円の赤字。上期では7,680億円の赤字（前年同期は2兆9,241億円の黒字）。米国の発電関連設備で37億ドルの損失を計上した（会社の決算説明会資料、11/10）。",
+        "目標株価の引き下げが続く。11/11 8,600円、11/17 7,600円、11/19 7,990円、11/25 7,970→6,120円と7,700円、11/27 5,200円、12/4付で米系大手が5,500→3,500円（中立）。10月以降の引き上げは見つからない（IFIS、証券会社名は非開示）。",
+        "OpenAIは資金調達の目標を300億→最大200億ドルに減らし、上場を2027年上期に先送り（CoinDesk、12/1）。12/4には10〜12月の売上目標を下回りそうだと報じられた（Dow Jones）。9月末で資産の21%がOpenAI（会社資料）。",
+        "5年CDSは11/6の466bpから11/26に534.6bpへ上がり、2022年10月以来の高水準。7〜9月の金融費用は4,619億円で前年の2.6倍（EffectStory、11/27）。12月の水準は確認できなかった。",
+        "アーム株の72.0%を借入の担保に入れている（TIKR、11/21）。12/7には、関連会社との取引でアームの売上がかさ上げされていると主張する調査報道が出て、アーム株は4.61%安（TradingKey）。",
+        "会社自身が11/10に、株安でLTVは「15.9%より高い」と認めている（会社の質疑資料）。"
       ],
       "upcoming": [
-        "10〜12月期の決算 2027年1月の見込み（Trefis、12/1。正確な日付は確認できなかった）",
-        "マカオの12月のカジノ収入の発表（11月分は12/1に伝えられた。12月分の日付は確認できなかった）",
-        "米国の利上げ判断 2026-12-09"
+        "次の決算（10〜12月期）の発表日は確認できなかった。",
+        "OpenAIの資金調達の締め切りと上場（2027年上期に先送り。CoinDesk）。",
+        "米FOMCの結果発表は日本時間12/10早朝、ブロードコム決算12/9（FXEmpire）。"
       ],
       "sources": [
         {
-          "title": "Las Vegas Sands Reports Third Quarter 2026 Results（SEC 8-K 添付資料）",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001300514/000130051426000099/lvs_ex991x09302026.htm",
-          "date": "2026-10-21"
+          "title": "ソフトバンクグループ 2027年3月期 第2四半期 決算説明会 資料",
+          "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-presentation_q2fy2026_01_ja.pdf",
+          "date": "2026-11-10"
         },
         {
-          "title": "Why Did Las Vegas Sands Stock Fall?（Trefis）",
-          "url": "https://www.trefis.com/stock/lvs/articles2/630119/why-did-las-vegas-sands-stock-fall/2026-12-01",
+          "title": "SoftBank Group Investor Briefing (Finance), Six-month Period Ended September 30, 2026",
+          "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/investor-finance_q2fy2026_01_en.pdf",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "SoftBank Group Q2 FY2026 Global Conference Call Q&A",
+          "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-conference-call_q2fy2026_01_en.pdf",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "9984 ソフトバンクグループ 業績トピックス（IFIS株予報）",
+          "url": "https://kabuyoho.ifis.co.jp/index.php?action=tp1&bcode=9984&sa=report_tpx&topix_type=13",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "ソフトバンクグループ株が14.83%急落、年初来安値を更新（財経日報）",
+          "url": "https://news.jkn.co.kr/editions/japanese/post/1121662",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "SoftBank's 5-year CDS hits 534.6 bps, highest since 2022（EffectStory）",
+          "url": "https://effectstory.com/en/articles/softbank-five-year-cds-534-6-bps-highest-since-2022",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "Arm Holdings PLC Stock (ARM) Moved Down by 4.61% on Dec 7（TradingKey）",
+          "url": "https://www.tradingkey.com/news/market-movers/262338122-market-movers-arm-20261207",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "日経388円高で6万円回復、東エレクとソフトバンクGが牽引【12月8日】（TBLアドバイザリー）",
+          "url": "https://tbladvisory.com/20261208nk/",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "ticker": "8035.T",
+      "name": "東京エレクトロン",
+      "verdict": "headwind",
+      "summary": "12/8付でモルガン・スタンレーMUFG証券が投資判断を引き下げて12/9前場に7%超下げ、目標株価も11/18以降に確認できた5件がすべて引き下げで、AI・半導体株全体の売りも続いているため、向かい風とした。業績そのものは良く、7〜9月期は営業利益86.4%増、10/30に初めて示した通期の営業利益予想1兆1,690億円は市場予想の約1兆円を上回った。格下げの理由と新しい目標株価は確認できなかった。",
+      "why_cheap": "12/8の格下げまで会社固有の悪材料は見つからず、11月の下げは業界全体の売り。決算後の11/2は大幅反発したが、11/18は値下がり寄与トップ、11/25は2位で、11/27に安値7,598円を付けた（フィスコ）。米SOX指数は10月−15.36%、11月−11.70%。12/3に25日線を上抜けたが、12/7は179円安、12/8は448円高、12/9前場は7%超安と反発は続いていない。",
+      "positives": [
+        "7〜9月期は売上高9,350億円（前年同期比+48.4%）、営業利益2,953億円（+86.4%）、純利益2,125億円（+71.7%）。営業利益は市場予想の約2,600億円を上回った（会社の決算説明資料、フィスコ）。",
+        "10/30に通期予想を初めて開示。売上高3兆7,000億円（+51.4%）、営業利益1兆1,690億円（+87.1%）、純利益8,650億円（+50.6%）。営業利益は市場予想の約1兆円を上回った（決算短信、フィスコ）。",
+        "上限1,500億円（発行済みの1.1%）の自社株買いを発表。期間は2026-11-01〜2027-03-31。年間配当予想は191円（決算説明資料）。",
+        "会社は半導体製造装置の市場を2026年約1,600億ドル、2027年2,100億ドル以上と見ている（決算説明資料、10/30）。",
+        "モルガン・スタンレーは、装置株の下落の92%は利益ではなく株価倍率の縮小によるものとしている（KuCoin Newsの転載、12/3。二次情報）。"
+      ],
+      "negatives": [
+        "12/8付でモルガン・スタンレーMUFG証券が投資判断を引き下げ、12/9前場に7%超下落。日経平均の値下がり寄与1位（時事通信、フィスコ）。新旧の判断と理由は確認できなかった。",
+        "目標株価は11/18以降の5件がすべて引き下げ。11/19 岡三 14,000→11,400、11/24 GS 19,000→14,000、12/4 SMBC日興 15,800→13,000円など。投資判断は据え置き（kabuka.jp.net。10/1に1対5の分割があり、古い値には分割前の数字が混じる）。",
+        "AI・半導体株の売りが収まったと言える資料が無い。12/4はSOX指数−6.4%、12/7はエヌビディア−5.72%、12/9前場もSOX3日続落で売られた（フィスコ、Motley Fool）。",
+        "7〜9月期の中国向け売上は3,399億円で四半期として過去最大（会社の説明資料）。米商務省は11/16に輸出規制の新規則を公表し、議会の諮問機関も11/18に対中規制の強化を提言（OANDA／共同通信）。",
+        "モルガン・スタンレーは2028年の装置市場の成長率予想を4ポイント引き下げ、14%増とした（KuCoin Newsの転載、12/3。二次情報）。"
+      ],
+      "upcoming": [
+        "第3四半期決算の発表は2027-02-05の予定（会社のIRサイト）。",
+        "米FOMCの結果発表は日本時間12/10早朝、ブロードコム決算12/9、マイクロン決算12/17（FXEmpire）。"
+      ],
+      "sources": [
+        {
+          "title": "東京エレクトロン 2027年3月期第2四半期（中間期）決算短信",
+          "url": "https://www.tel.co.jp/ir/library/report/kuoaek00000000iu-att/fy27q2tanshin-j.pdf",
+          "date": "2026-10-30"
+        },
+        {
+          "title": "東京エレクトロン 2027年3月期第2四半期 決算説明資料",
+          "url": "https://www.tel.co.jp/ir/library/report/kuoaek00000000iu-att/fy27q2presentations-j2.pdf",
+          "date": "2026-10-30"
+        },
+        {
+          "title": "東京エレク 大幅反発、市場想定上回る好決算や自社株買いを評価（財経新聞／フィスコ）",
+          "url": "https://www.zaikei.co.jp/article/20261102/875851.html",
+          "date": "2026-11-02"
+        },
+        {
+          "title": "〔東京株式〕反落＝AI・半導体株に売り（9日前場）（時事通信）",
+          "url": "https://finance.yahoo.co.jp/news/detail/e5d2c2c9ea9343ce7b79307fc70f788930ebff76",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "東京エレクトロン (8035) レーティング（kabuka.jp.net）",
+          "url": "https://www.kabuka.jp.net/rating/8035.html",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "東エレク 25日線突破で1万円の大台回復を意識（財経新聞／フィスコ）",
+          "url": "https://www.zaikei.co.jp/article/20261204/880506.html",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "半導体の対中輸出厳格化を（OANDA／共同通信）",
+          "url": "https://www.oanda.jp/lab-education/market_news/kn_2026111801001833/",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "後場に注目すべき3つのポイント～米半導体株安が重しで6万円割れ（財経新聞／フィスコ）",
+          "url": "https://www.zaikei.co.jp/article/20261209/881359.html",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Chip Stocks Just Fell More Than 10% for a Second Straight Month, a First Since 2008（24/7 Wall St.）",
+          "url": "https://247wallst.com/investing/2026/12/01/chip-stocks-just-fell-more-than-10-for-a-second-straight-month-a-first-since-2008/",
           "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "ticker": "ECHO",
+      "name": "EchoStar",
+      "verdict": "neutral",
+      "summary": "会社の価値の多くを左右するSpaceX株が、12/8の引け後に大量の売却制限の解除を迎えたばかりで結果を確認できず、無線事業は契約者の減少と破産手続きが続く一方、AT&Tへの周波数売却で現金は厚く、決算後の目標株価は引き上げが確認できるため、材料が混在して保留とした。売上の68.8%減は子会社を連結から外したことが主因で、利益は一時的な売却益で膨らんでおり、数字から業績の向きを読みにくい。",
+      "why_cheap": "11月下旬の安値を直接説明する記事は見つからなかった。11/5は会社の発表が無いまま8.8%安で、同日のS&P500（−4.4%）と一緒に下げた（Trefis）。SpaceX株も同じ時期に下げ、11/25に一時112.93ドルと上場時の価格135ドルを下回った（FinanceFeeds）。時期は重なるが、SpaceX株安が原因と書いた資料は無く、ここは推測。",
+      "positives": [
+        "AT&Tへの周波数売却は2026-07-28に完了し、現金202.5億ドルを受け取った。9月末の現金と有価証券などの合計は139.69億ドル（会社の10-Q）。",
+        "借入の返済を進めた。1〜9月の償還・買い戻しは合計約81.8億ドル（10-Q）。自社株買いの枠は50億ドルで、期限を2027-12-31まで延ばした。ただし7〜9月の買い付けはゼロ。",
+        "決算後の11/4にUBSが目標株価を150→160ドルに引き上げ（買い維持。GuruFocus）。10/16にはJPMorganが買いに格上げ、目標144ドル（StockAnalysis）。",
+        "無線の契約1件あたりの月間収入は39.11ドルで市場予想38.40ドルを上回り、無線サービス収入は8.55億ドル（+2.3%）（Fierce Network、Quartrの要約）。"
+      ],
+      "negatives": [
+        "SpaceX株の売却制限が12/8の引け後に解け、最大7.976億株が売れるようになった。直前のSpaceX株は約132ドルで上場時の135ドルを下回る（Startup Fortune、12/8）。解除後の値動きは確認できていない。",
+        "SpaceXへの周波数売却は未完了。対価約200億ドルのうち最大110億ドルはSpaceX株で、最終の完了は2027-11-30ごろが目標（条件付き、解除権の定めあり）（10-Q）。",
+        "無線（Boost Mobile中心）は7〜9月に約18.2万件の純減、期末719.3万件。無線子会社の破産手続きは継続中で、鉄塔会社との訴訟や、債権者がEchoStar本体に請求しようとする動きがある（Fierce Network、10-Q、Light Reading）。",
+        "7〜9月期の純利益27.8億ドルには、AT&T取引の利益31.07億ドルと子会社の連結除外の利益4.39億ドルが入っている。営業利益は1.48億ドル（10-Q、Quartrの要約）。",
+        "10/2にTD Cowenが目標株価を155→130ドルに引き下げ（買い維持。MarketScreener）。11/4のMorgan Stanleyの引き下げは題名だけの確認で、金額は開けなかった。"
+      ],
+      "upcoming": [
+        "SpaceX株の売却制限解除後（12/9以降）の値動き。今回は未確認。",
+        "SpaceXへの周波数売却の最終完了は2027-11-30ごろが目標（10-Q）。",
+        "次の決算発表日は確認できなかった。10月から衛星放送子会社が再び連結されるため、次の四半期は売上の範囲がまた変わる（10-Q）。"
+      ],
+      "sources": [
+        {
+          "title": "EchoStar Corp Form 10-Q（2026年7〜9月期、SEC）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001415404/000110465926121675/sats-20260930x10q.htm",
+          "date": "2026-11-03"
         },
         {
-          "title": "Las Vegas Sands Aktie: Macau-Spielumsatz sinkt im November um 11 Prozent（Goldesel）",
-          "url": "https://goldesel.de/aktien/news/las-vegas-sands-aktie-macau-spielumsatz-sinkt-im-november-um-11-prozent",
-          "date": "2026-12-01"
+          "title": "EchoStar (ECHO) Q3 2026 earnings summary（Quartr）",
+          "url": "https://quartr.com/events/echostar-corp-echo-q3-2026_oSuHG4fp",
+          "date": "2026-11-03"
         },
         {
-          "title": "Macau Casino Revenue Seen Slowing to 0.3% Growth（Wisevoter）",
-          "url": "https://wisevoter.com/world/2026/12/02/macau-casino-revenue-growth-slowing-2026",
+          "title": "EchoStar loses 182K wireless customers in Q3（Fierce Network）",
+          "url": "https://www.fierce-network.com/wireless/echostar-loses-182k-wireless-customers-q3",
+          "date": "2026-11-03"
+        },
+        {
+          "title": "Why Is EchoStar Stock Falling?（Trefis）",
+          "url": "https://www.trefis.com/stock/echo/articles/623362/why-is-echostar-stock-falling/2026-11-06",
+          "date": "2026-11-06"
+        },
+        {
+          "title": "SPCX Stock $136: SpaceX Six Days Before Lock-Up Expiry（FinanceFeeds）",
+          "url": "https://financefeeds.com/spacex-spcx-stock-136-wednesday-six-days-before-lock-up-expiry-bull-144-bear-126/",
           "date": "2026-12-02"
         },
         {
-          "title": "Las Vegas Sands Aktie: S&P 500 Verlierer des Tages（AktienCheck）",
-          "url": "https://aktiencheck.de/artikel/las-vegas-sands-aktie-sp500-verlierer-des-tages-2026-11-30",
-          "date": "2026-11-30"
+          "title": "ECHO Maintained by UBS -- Price Target Raised to $160（GuruFocus）",
+          "url": "https://www.gurufocus.com/news/9171855/echo-maintained-by-ubs-price-target-raised-to-160",
+          "date": "2026-11-04"
+        },
+        {
+          "title": "EchoStar Corporation (ECHO) Stock Forecast（StockAnalysis）",
+          "url": "https://stockanalysis.com/stocks/echo/forecast/",
+          "date": "2026-10-26"
+        },
+        {
+          "title": "Evolution of the Average Target: EchoStar Corporation（MarketScreener）",
+          "url": "https://www.marketscreener.com/quote/stock/ECHOSTAR-CORPORATION-782521/consensus/",
+          "date": "2026-10-25"
+        },
+        {
+          "title": "Tower companies now own Dish's abandoned 5G radios – and SpaceX might become a buyer（Light Reading）",
+          "url": "https://lightreading.com/5g/tower-companies-now-own-dish-s-abandoned-5g-radios-and-spacex-might-become-a-buyer",
+          "date": "2026-10-28"
+        }
+      ]
+    },
+    {
+      "ticker": "HPE",
+      "name": "Hewlett Packard Enterprise",
+      "verdict": "headwind",
+      "summary": "11/23の決算で会社が利益率の低下見通しを示し、その後に確認できた目標株価の変更がすべて引き下げで、AIサーバー関連株の売りも収まったと言える資料が無いため、向かい風とした。売上高は50%増で、来期の売上成長見通しは13〜17%から27〜35%へ引き上げられたが、クラウド・AI部門の営業利益率は18.4%から約14%に下がる見通し。12/8の株価の戻りの理由は確認できなかった。",
+      "why_cheap": "業界全体の売りと会社固有の両方。11月前半はAIサーバー株全体の売りで1か月に17%下げた（24/7 Wall St.、11/2）。安値40.19ドルは決算翌日11/24の終値で、1日で16.3%安と上場以来最大の下げ。理由は利益率の見通し低下と、メモリなどの不足が少なくとも2028年後半まで続くとの社長発言。同日Dellも11.1%安（Stock Analysis、TNW）。",
+      "positives": [
+        "8〜10月期は売上高145億ドル（前年同期比+50%）、調整後の1株利益1.43ドル（前年0.62ドル）で、会社予想の範囲と市場予想1.29ドルを上回った（会社発表11/23、Stock Analysis）。",
+        "来期（2027年10月期）の見通しを引き上げ。売上成長率13〜17%→27〜35%、調整後の1株利益5.05〜5.35ドル、フリーキャッシュフロー55億ドル以上。事前の市場予想は1株利益4.74ドル（会社発表、Zacks）。",
+        "AI関連の受注残は105億ドルで前年の47億ドルから+123%（Zacks、INDmoney。会社発表の本文では確認できず）。",
+        "自社株買いの枠を50億ドル追加し、計約73億ドル。四半期配当は0.17ドル（会社発表）。",
+        "同業のDellは11/24に好決算を発表し、通期の売上見通しを1,920億→約2,020億ドルに引き上げた（Earnings Whispers）。"
+      ],
+      "negatives": [
+        "決算後の目標株価は確認できた分がすべて引き下げ。11/24 Wells Fargo 63→50、Susquehanna 62→55、Piper Sandler 70→54、11/25 Barclays 77→51、Truist 75→66ドル（FourWeekMBA、boerse-global.de）。12月の引き上げ・格上げは見つからない。",
+        "会社は来期のクラウド・AI部門の営業利益率を約14%（8〜10月期は18.4%）、全社を14〜15%（同16.9%）と見込む。粗利率は38.2%で前の四半期より2.2ポイント低下（Stock Analysis、会社発表）。",
+        "社長は、メモリなど重要部品の不足が少なくとも2028年後半まで続くと述べた（TNW、SDxCentral）。12/3の会合でも部品価格は2027年を通じて上がる見込みとした（Quartrの要約、原文は未確認）。",
+        "10/14ごろBarclaysがDell・HPEなどを格下げ。理由は株価上昇の大きさと、企業のAI支出に明確な変化が見えないこと（24/7 Wall St.、10/15）。",
+        "AI・半導体株の売りは12月も続く。12/4はSOX指数−6.4%、12/7はエヌビディア−5.72%で、HPEも約5%安（Motley Fool、MarketBeat）。12/7の下げと12/8の戻りの理由は確認できなかった。",
+        "継続課金の年換算収入は前年比−3.3%で予想に届かず、ネットワーク部門の売上も予想未達（S&P Global、12/3）。"
+      ],
+      "upcoming": [
+        "次の決算（11〜1月期）の発表日は確認できなかった。",
+        "米FOMCの結果発表は米国時間12/9（0.25%の利上げが約95%織り込み）。ブロードコム決算12/9、マイクロン決算12/17（FXEmpire）。"
+      ],
+      "sources": [
+        {
+          "title": "HPE Reports Fiscal 2026 Fourth Quarter Results（Business Wire／Finviz転載）",
+          "url": "https://finviz.com/news/426451/hpe-reports-fiscal-2026-fourth-quarter-results",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "HPE stock falls…margin outlook（Stock Analysis）",
+          "url": "https://stockanalysis.com/news/hpe-stock-falls-margin-outlook/",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "HPE Plunges Despite Raising the Bar for 2027（Zacks／Finviz転載）",
+          "url": "https://finviz.com/news/427390/hpe-plunges-despite-raising-the-bar-for-2027",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "Hewlett Packard Enterprise Aktie: Barclays kappt das Ziel auf 51 Dollar（boerse-global.de）",
+          "url": "https://www.boerse-global.de/hewlett-packard-enterprise-aktie-barclays-kappt-das-ziel-auf-51-dollar/846600",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "HPE Drops 11.6% Pre-Market as Wells Fargo Cuts Target to $50（FourWeekMBA）",
+          "url": "https://fourweekmba.com/?p=321301",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "Hewlett Packard Enterprise Q4 2026 earnings review and outlook（S&P Global Market Intelligence）",
+          "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/hewlett-packard-enterprise-q4-2026-earnings-review-and-outlook",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Dell Falls 8%, Hewlett Packard Enterprise Drops 4% as Barclays Cuts Both to Hold（24/7 Wall St.）",
+          "url": "https://247wallst.com/investing/2026/10/15/dell-falls-8-hewlett-packard-enterprise-drops-4-as-barclays-cuts-both-to-hold-super-micro-slides-5/",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "Super Micro Drops 5% Ahead of Earnings as AI Server Selloff Extends（24/7 Wall St.）",
+          "url": "https://247wallst.com/investing/2026/11/02/super-micro-drops-5-ahead-of-earnings-as-ai-server-selloff-extends-dell-falls-4-hpe-slides-3/",
+          "date": "2026-11-02"
+        },
+        {
+          "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses（Motley Fool）",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "ticker": "TRMB",
+      "name": "Trimble Inc.",
+      "verdict": "headwind",
+      "summary": "11/4の決算で会社が継続課金の年換算収入（ARR）の成長見通しを12〜14%から約10%に引き下げ、通期の会計上の1株利益見通しも下げ、決算直後に目標株価の引き下げが出たため、向かい風とした。売上高は7%増、調整後の1株利益は0.86ドル（前年0.81ドル）と増えており、直近12か月の赤字の主因は4〜6月期の現金支出を伴わないのれん減損5.62億ドル。11月下旬以降の反発について会社固有の理由は見つからなかった。",
+      "why_cheap": "主に会社固有。11/4の決算当日に前日終値65.61ドルから約19%下げた（RTTNews）。理由は売上の市場予想未達、ARR見通しの引き下げ、欧州の貨物と農業向けの弱さ、契約更新率の低下（Benzinga）。それ以前から株価は下がっており、会社は8月ののれん減損の理由に株価の持続的な下落を挙げている（会社発表）。米国株全体も直近20日で下向き（本システムの取得データ、12/8時点）。",
+      "positives": [
+        "7〜9月期は売上高9.668億ドル（前年同期9.012億ドル、+7%）、ARR 25.6億ドル（+11%）、調整後の1株利益0.86ドル（前年同期0.81ドル）（会社発表、11/4）。",
+        "通期の調整後1株利益の見通しは3.60〜3.70→3.63〜3.69ドルで、中央値はわずかに上がった。売上見通しは39.00〜39.50億→39.10〜39.40億ドルで中央値は同じ（会社発表）。",
+        "建設・設計向け部門はARR +13%、売上+9%。データセンターや製造業の国内回帰の案件が好調と会社は説明（FreightWaves、決算説明会）。",
+        "11/10以降に確認できたアナリスト4社はすべて買いを維持。集計の平均目標株価は74.18ドル（StockAnalysis、12/9閲覧）。7〜9月に2.317億ドルの自社株買い（会社発表）。",
+        "会社は2027年のARR成長率について、2026年末の水準からの減速は見込まないと説明（決算説明会、11/4）。"
+      ],
+      "negatives": [
+        "通期のARR成長見通しを12〜14%→約10%に引き下げ。理由は利益率の低い製品からの撤退（年2,000万ドルの押し下げ）、農業向け測位サービスの減速、更新率の低下、欧州の貨物の低迷（決算説明会、FreightWaves）。",
+        "通期の会計上の1株利益見通しを−0.07〜−0.12→−0.49〜−0.55ドルに引き下げ。7〜9月期の会計上の1株利益は0.25ドル（前年同期0.46ドル）で、税率が51.3%（前年10.9%）に上がった理由は資料に説明が無い（会社発表）。",
+        "売上9.668億ドルは市場予想9.726億ドルを小幅に下回り、会社もARRは想定をやや下回ったと説明（Benzinga、決算説明会）。",
+        "11/5にJ.P. Morganが目標株価を75→73ドルに引き下げ（買い維持。StockAnalysis）。同日のWells Fargoの60ドルへの引き下げは題名だけの確認（MarketBeat）。",
+        "2027年は会計年度の暦の都合で売上と営業利益に約9,000万ドルの逆風があると会社は説明。運輸・物流部門の見直しは結果も時期も未定（決算説明会）。",
+        "FRBは12/9に0.25%の利上げが約95%織り込まれている。ソフトウェア株は12/8に上昇したが、売りが収まったと言える資料は見つからなかった（Yahoo Finance、FX Empire）。"
+      ],
+      "upcoming": [
+        "次の決算（10〜12月期）は2027年2月に発表し、2027年の詳しい見通しも示す予定（決算説明会。日付は確認できず）。",
+        "米FOMCの結果発表は米国時間12/9、米11月の消費者物価は12/10（FXEmpire）。"
+      ],
+      "sources": [
+        {
+          "title": "Trimble 2026年7〜9月期 決算プレスリリース（SEC 8-K 添付99.1）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000119/a2026q3-8kex991.htm",
+          "date": "2026-11-04"
+        },
+        {
+          "title": "Trimble 2026年4〜6月期 決算プレスリリース（SEC 8-K 添付99.1）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000106/a2026q2-8kex991_00version.htm",
+          "date": "2026-08-12"
+        },
+        {
+          "title": "Trimble Q3 2026 決算説明会の書き起こし（TradingKey）",
+          "url": "https://www.tradingkey.com/news/transcripts/262275282-",
+          "date": "2026-11-04"
+        },
+        {
+          "title": "Trimble cuts growth outlook as European freight market slows（FreightWaves）",
+          "url": "https://www.freightwaves.com/news/trimble-cuts-growth-outlook-as-european-freight-market-slows",
+          "date": "2026-11-04"
+        },
+        {
+          "title": "Trimble株が18%安、7〜9月期の売上未達と会計上の通期見通し引き下げ（Benzinga／Webull転載、題名は和訳）",
+          "url": "https://www.webull.com/news/15866405924084736",
+          "date": "2026-11-04"
+        },
+        {
+          "title": "Trimble Stock Plunges 19% Despite Higher Q3 Revenue（RTTNews）",
+          "url": "https://www.rttnews.com/3709662/trimble-stock-plunges-19-despite-higher-q3-revenue.aspx?type=alleco",
+          "date": "2026-11-04"
+        },
+        {
+          "title": "Trimble (TRMB) Stock Forecast（StockAnalysis）",
+          "url": "https://stockanalysis.com/stocks/TRMB/forecast/",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Trimble (NASDAQ:TRMB) Price Target Cut to $60.00 by Analysts at Wells Fargo & Company（MarketBeat、題名のみ確認）",
+          "url": "https://www.marketbeat.com/instant-alerts/analyst-trimble-nasdaq-trmb-price-target-cut-to-6000-by-analysts-at-wells-fargo-company-2026-11-05/",
+          "date": "2026-11-05"
+        },
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus（Yahoo Finance）",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Nasdaq Composite Forecast: Software Rebound Faces Fed Policy Test（FX Empire）",
+          "url": "https://www.fxempire.com/forecasts/article/nasdaq-composite-forecast-software-rebound-faces-fed-policy-test-1650757",
+          "date": "2026-12-08"
         }
       ]
     }
