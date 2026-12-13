@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T21:00:52+09:00",
-  "run_date": "2026-12-12",
+  "generated_at": "2026-12-14T07:20:29+09:00",
+  "run_date": "2026-12-14",
   "data_dates": {
     "JP": [
       "2026-12-11"
@@ -10,13 +10,13 @@
     ]
   },
   "summary": {
-    "total": 112,
+    "total": 113,
     "triggered": 0,
     "waiting": 76,
-    "none": 36,
+    "none": 37,
     "unavailable": 0,
     "by_rule": {},
-    "paper_open": 85,
+    "paper_open": 84,
     "timing_mode": "double_bottom"
   },
   "thresholds": {
@@ -156,7 +156,7 @@
       "target_low_price": 84.0,
       "num_analyst_opinions": 11,
       "pbr": 4.5113883,
-      "per": 25.325003,
+      "per": 25.507196,
       "payout_ratio": 0.0,
       "equity_ratio": 0.23318223028105167,
       "operating_cf_ok": true,
@@ -202,8 +202,8 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 182.4,
-            "detail": "予想EPS が実績EPS から +182.4%"
+            "value": 187.3,
+            "detail": "予想EPS が実績EPS から +187.3%"
           }
         ]
       }
@@ -666,8 +666,8 @@
           {
             "key": "earnings",
             "state": "ok",
-            "value": 43.1,
-            "detail": "利益が前年同期比 +43.1%"
+            "value": 43.3,
+            "detail": "利益が前年同期比 +43.3%"
           },
           {
             "key": "forecast",
@@ -963,7 +963,7 @@
       "target_low_price": 54900.0,
       "num_analyst_opinions": 19,
       "pbr": 7.476437,
-      "per": 30.566946,
+      "per": 29.451565,
       "payout_ratio": 0.3822,
       "equity_ratio": 0.7906242853876058,
       "operating_cf_ok": true,
@@ -1012,8 +1012,8 @@
           {
             "key": "forecast",
             "state": "concern",
-            "value": -3.9,
-            "detail": "予想EPS が実績EPS から -3.9%"
+            "value": -7.5,
+            "detail": "予想EPS が実績EPS から -7.5%"
           }
         ]
       }
@@ -1100,7 +1100,7 @@
       "target_low_price": 2700.0,
       "num_analyst_opinions": 16,
       "pbr": 1.9300739,
-      "per": 12.098835,
+      "per": 12.092038,
       "payout_ratio": 0.2298,
       "equity_ratio": 0.49539010345003315,
       "operating_cf_ok": true,
@@ -1699,74 +1699,6 @@
             "state": "ok",
             "value": 46.6,
             "detail": "予想EPS が実績EPS から +46.6%"
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "CIEN",
-      "name": "Ciena",
-      "entry_rule": "analyst_gap_us",
-      "timing": "待機中",
-      "timing_reason": "1番底 14日前 / 2番底 1日前（安値 230.81）、ネックライン 296.11。ネックライン上抜け待ち",
-      "price": 243.00999450683594,
-      "currency": "USD",
-      "as_of": "2026-12-11",
-      "gap_pct": 57.4,
-      "target_mean_price": 382.4405,
-      "target_low_price": 262.0,
-      "num_analyst_opinions": 20,
-      "pbr": 11.280754,
-      "per": 55.736237,
-      "payout_ratio": 0.0,
-      "equity_ratio": 0.4653841386049711,
-      "operating_cf_ok": true,
-      "held": false,
-      "paper_open": true,
-      "timing_modes": {
-        "double_bottom": {
-          "state": "待機中",
-          "reason": "1番底 14日前 / 2番底 1日前（安値 230.81）、ネックライン 296.11。ネックライン上抜け待ち"
-        },
-        "confirm": {
-          "state": "未該当",
-          "reason": "60日安値の更新が 25日前（20日以内ではない）"
-        },
-        "confirm_near_low": {
-          "state": "未該当",
-          "reason": "60日安値の更新が 25日前（20日以内ではない）"
-        }
-      },
-      "chart_ric": "CIEN.N",
-      "outlook": {
-        "state": "concern",
-        "concerns": [
-          "target_trend"
-        ],
-        "checks": [
-          {
-            "key": "target_trend",
-            "state": "concern",
-            "value": -21.9,
-            "detail": "目標株価（平均）が14日前から -21.9%"
-          },
-          {
-            "key": "revenue",
-            "state": "ok",
-            "value": 33.0,
-            "detail": "売上が前年同期比 +33.0%"
-          },
-          {
-            "key": "earnings",
-            "state": "ok",
-            "value": 1028.6,
-            "detail": "利益が前年同期比 +1028.6%"
-          },
-          {
-            "key": "forecast",
-            "state": "ok",
-            "value": 172.1,
-            "detail": "予想EPS が実績EPS から +172.1%"
           }
         ]
       }
@@ -3058,8 +2990,8 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 20.7,
-            "detail": "予想EPS が実績EPS から +20.7%"
+            "value": 17.1,
+            "detail": "予想EPS が実績EPS から +17.1%"
           }
         ]
       }
@@ -3280,7 +3212,7 @@
       "target_low_price": 1360.0,
       "num_analyst_opinions": 6,
       "pbr": 0.8122479,
-      "per": 4.4784164,
+      "per": 4.4161763,
       "payout_ratio": 0.1367,
       "equity_ratio": 0.3705364692707993,
       "operating_cf_ok": true,
@@ -3328,8 +3260,8 @@
           {
             "key": "forecast",
             "state": "concern",
-            "value": -61.7,
-            "detail": "予想EPS が実績EPS から -61.7%"
+            "value": -62.2,
+            "detail": "予想EPS が実績EPS から -62.2%"
           }
         ]
       }
@@ -3683,7 +3615,7 @@
       "target_low_price": 185.0,
       "num_analyst_opinions": 30,
       "pbr": 1.2185577,
-      "per": 22.763052,
+      "per": 22.8856,
       "payout_ratio": 0.572,
       "equity_ratio": 0.5203000323674692,
       "operating_cf_ok": true,
@@ -3729,8 +3661,8 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 184.3,
-            "detail": "予想EPS が実績EPS から +184.3%"
+            "value": 181.1,
+            "detail": "予想EPS が実績EPS から +181.1%"
           }
         ]
       }
@@ -5605,8 +5537,8 @@
           {
             "key": "target_trend",
             "state": "ok",
-            "value": 0.5,
-            "detail": "目標株価（平均）が14日前から +0.5%"
+            "value": 0.0,
+            "detail": "目標株価（平均）が14日前から +0.0%"
           },
           {
             "key": "revenue",
@@ -5709,7 +5641,7 @@
       "target_low_price": 3810.0,
       "num_analyst_opinions": 10,
       "pbr": 0.83650243,
-      "per": 8.711021,
+      "per": 8.747459,
       "payout_ratio": 0.3325,
       "equity_ratio": 0.5905782181491713,
       "operating_cf_ok": true,
@@ -5757,8 +5689,8 @@
           {
             "key": "forecast",
             "state": "concern",
-            "value": -32.7,
-            "detail": "予想EPS が実績EPS から -32.7%"
+            "value": -32.4,
+            "detail": "予想EPS が実績EPS から -32.4%"
           }
         ]
       }
@@ -5965,6 +5897,140 @@
             "state": "ok",
             "value": 78.9,
             "detail": "予想EPS が実績EPS から +78.9%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "6752.T",
+      "name": "パナソニック　ホールディングス",
+      "entry_rule": "analyst_gap_jp",
+      "timing": "未該当",
+      "timing_reason": "ダブルボトム未形成（安値圏へのタッチ 2回）",
+      "price": 2912.5,
+      "currency": "JPY",
+      "as_of": "2026-12-11",
+      "gap_pct": 73.9,
+      "target_mean_price": 5065.0,
+      "target_low_price": 3400.0,
+      "num_analyst_opinions": 15,
+      "pbr": 1.2672267,
+      "per": 20.984941,
+      "payout_ratio": 0.3386,
+      "equity_ratio": 0.5122946258960018,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": false,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "未該当",
+          "reason": "ダブルボトム未形成（安値圏へのタッチ 2回）"
+        },
+        "confirm": {
+          "state": "待機中",
+          "reason": "60日安値から 14日。5日線 3,002.80 の上抜け待ち"
+        },
+        "confirm_near_low": {
+          "state": "待機中",
+          "reason": "60日安値から 14日。5日線 3,002.80 の上抜け待ち"
+        }
+      },
+      "chart_ric": "6752.T",
+      "outlook": {
+        "state": "good",
+        "concerns": [],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "ok",
+            "value": 1.9,
+            "detail": "目標株価（平均）が14日前から +1.9%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 7.8,
+            "detail": "売上が前年同期比 +7.8%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 99.8,
+            "detail": "利益が前年同期比 +99.8%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 21.7,
+            "detail": "予想EPS が実績EPS から +21.7%"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "CIEN",
+      "name": "Ciena",
+      "entry_rule": "analyst_gap_us",
+      "timing": "待機中",
+      "timing_reason": "1番底 14日前 / 2番底 1日前（安値 230.81）、ネックライン 296.11。ネックライン上抜け待ち",
+      "price": 243.00999450683594,
+      "currency": "USD",
+      "as_of": "2026-12-11",
+      "gap_pct": 57.4,
+      "target_mean_price": 382.4405,
+      "target_low_price": 262.0,
+      "num_analyst_opinions": 20,
+      "pbr": 10.989463,
+      "per": 41.82616,
+      "payout_ratio": 0.0,
+      "equity_ratio": 0.4653841386049711,
+      "operating_cf_ok": true,
+      "held": false,
+      "paper_open": false,
+      "timing_modes": {
+        "double_bottom": {
+          "state": "待機中",
+          "reason": "1番底 14日前 / 2番底 1日前（安値 230.81）、ネックライン 296.11。ネックライン上抜け待ち"
+        },
+        "confirm": {
+          "state": "未該当",
+          "reason": "60日安値の更新が 25日前（20日以内ではない）"
+        },
+        "confirm_near_low": {
+          "state": "未該当",
+          "reason": "60日安値の更新が 25日前（20日以内ではない）"
+        }
+      },
+      "chart_ric": "CIEN.N",
+      "outlook": {
+        "state": "concern",
+        "concerns": [
+          "target_trend"
+        ],
+        "checks": [
+          {
+            "key": "target_trend",
+            "state": "concern",
+            "value": -21.9,
+            "detail": "目標株価（平均）が14日前から -21.9%"
+          },
+          {
+            "key": "revenue",
+            "state": "ok",
+            "value": 33.0,
+            "detail": "売上が前年同期比 +33.0%"
+          },
+          {
+            "key": "earnings",
+            "state": "ok",
+            "value": 1029.6,
+            "detail": "利益が前年同期比 +1029.6%"
+          },
+          {
+            "key": "forecast",
+            "state": "ok",
+            "value": 216.3,
+            "detail": "予想EPS が実績EPS から +216.3%"
           }
         ]
       }
