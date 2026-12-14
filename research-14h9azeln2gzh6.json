@@ -1,215 +1,118 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T08:10:00+09:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T07:55:00+09:00",
   "items": [
     {
-      "ticker": "ORCL",
-      "name": "Oracle Corporation",
-      "verdict": "headwind",
-      "summary": "決算前の目標株価の引き下げが12月に入っても続き、最大顧客OpenAIへの依存と借入による資金繰りが論点のままのため、向かい風とした。直近の決算（9/10発表）は売上30%増と良いが、12/14（米国時間）引け後の2Q決算はまだ発表されていない。市場予想は売上約213億ドル（33%増）、調整後1株利益1.89ドル（16%減）。",
-      "why_cheap": "会社固有の要因が主。12月初めにOpenAIの売上が社内目標を下回ったとの報道で12/4に3年超ぶりの安値を付け、CDS（社債の保証料）の過去最高も重なった。12/10にはAI向けデータセンターの資金確保への不安から市場全体が急落した（Fox Business 12/10）。",
+      "ticker": "SNPS",
+      "name": "Synopsys",
+      "verdict": "neutral",
+      "summary": "12/9の決算は予想を上回り、2027年度の会社見通しも市場予想より高く、目標株価の引き下げも続いていないが、AI・ハイテク株全体の売りが12/14も続いて原因が収まったと言える資料が無いため、保留とした。10〜12月期（4Q）の売上は26.12億ドルで約16%増。GAAPの純利益は1.62億ドルで前年の4.49億ドルから減った。",
+      "why_cheap": "年前半の半導体設計資産（IP）事業のつまずきで売られた（2Q発表時537.01ドル→3Q発表時408.51ドル。24/7 Wall St. 12/9）。12/8の2番底の直接の理由を書いた記事は見つからなかった。決算翌日の12/9に8.94%上げ、12/10は市場全体の急落の中で3.27%安（Macroaxis）。",
       "positives": [
-        "Citiは12/8に目標株価を330→270ドルへ下げたが買い判断は維持。CFOが2029年度までの先行資金の必要額をほぼ半分にする計画を示したことを評価（Stocktwits 12/8）。",
-        "Guggenheimは12/10に買い判断と目標株価400ドルを据え置き、「最良の銘柄」とした（Stocktwits 12/10）。",
-        "直近の決算（6〜8月期）は売上30%増、クラウド基盤121%増（会社発表 9/10）。"
+        "4Q（12/9発表）：売上26.12億ドル（予想25.6億ドル）、調整後1株利益4.42ドル（予想4.12ドル）。通期売上は97.74億ドルで約39%増、うちAnsysが30.30億ドル（Stocktwits 12/8、Earnings Whispers 12/8）。",
+        "2027年度の会社見通し：売上111〜112億ドル、調整後1株利益19.04〜19.12ドル。1Qは売上28.25〜28.75億ドル（予想27.0億ドル）、調整後1株利益5.24〜5.30ドル（予想4.50ドル）（Earnings Whispers、Stocktwits 12/8）。",
+        "Citiは買い判断と目標株価610ドルを維持。IP事業（売上の18〜20%）の重荷は過ぎたとし、1QのIP売上は40〜50%増と予想（Stocktwits 12/9）。",
+        "目標株価の引き上げ・新規：KeyCorp 560→650ドル、Barclays 640ドルで新規（24/7 Wall St. 12/9）。"
       ],
       "negatives": [
-        "目標株価の引き下げが12月に続いた：Citi 330→270ドル、RBC 165→100ドル（ともに12/8、Stocktwits）。12/7〜12/9にはCantor・Morgan Stanley・Oppenheimerも引き下げた（Yahoo Finance、MarketBeat 12/9）。",
-        "Morningstarは「OpenAIへの偏りは現実のリスク」とし、手元資金は数年来の低さで、借入・リース・取引先からの資金で数千億ドルを積み増すと指摘（Stocktwits 12/10）。",
-        "2Q決算の市場予想は、調整後1株利益が前年比16%減の1.89ドル（Koyfin、Stocktwits 12/10）。",
-        "株価は6月の高値から約60%安、年初来約50%安（Stocktwits 12/10）。",
-        "AI関連の売りは収まったと言えない。12/10はNvidiaが提携先のデータセンター事業者の資金・用地・電力の確保が難しいと開示し、Nscaleが建設を一時停止、ダウは3.13%安・ナスダック3.03%安（Fox Business 12/10）。"
+        "GAAPの純利益は1.62億ドル（1株0.84ドル）で、前年同期の4.49億ドル（2.39ドル）から減った（Earnings Whispers 12/8）。",
+        "Ansys買収に伴う借入が約100億ドルあり、対中の輸出規制が強まる恐れも挙げられている（24/7 Wall St. 12/9）。",
+        "12/11も市場が上げる中で1.67%安の435.00ドル。理由は示されていない（Macroaxis）。",
+        "市場全体の売りが続く。12/14はS&P500が1.10%安、ナスダック総合1.18%安で、AI需要が高い株価を支えられるかへの疑いが再び売りを呼んだ（Motley Fool 12/14）。12/10にはAI向けデータセンターの資金不安と追加利上げ観測でダウが3.13%安（Fox Business 12/10）。"
       ],
       "upcoming": [
-        "2027年度2Q決算：12/14（月）米国市場の引け後（日本時間12/15朝）。受注残とOpenAI向け契約、設備投資の資金計画が焦点。"
+        "次の決算（2027年度1Q）の発表日は確認できなかった。"
       ],
       "sources": [
         {
-          "title": "ORCL Stock Near 3-Year Low: 'Customer Concentration Risk Is Real,' Say Analysts Ahead Of Earnings (Stocktwits)",
-          "url": "https://stocktwits.com/news-articles/markets/equity/orcl-stock-near-3-year-low-customer-concentration-risk-is-real-say-analysts-ahead-of-earnings/cN5FvsFR9Um",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "ORCL Stock Could Nearly Triple, Citi Says Citing 'Meaningful Reduction' In Funding Needs (Stocktwits)",
-          "url": "https://stocktwits.com/news-articles/markets/equity/orcl-stock-could-nearly-triple-citi-says-citing-meaningful-reduction-in-funding-needs/cN508tRR9H9",
+          "title": "SNPS Stock Jumps After Q4 Beat, Strong Guidance (Stocktwits)",
+          "url": "https://stocktwits.com/news-articles/markets/equity/snps-stock-jumps-after-q4-beat-strong-guidance-ceo-says-fy-26-marked-emergence-of-a-new-synopsys/cN5j1gmR9v9",
           "date": "2026-12-08"
         },
         {
-          "title": "Oracle Announces Q1 Results (会社発表)",
-          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx",
-          "date": "2026-09-10"
-        },
-        {
-          "title": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement (会社発表)",
-          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "Citi, RBC and Cantor cut Oracle price targets ahead of earnings (Yahoo Finance)",
-          "url": "https://finance.yahoo.com/markets/stocks/article/citi-rbc-and-cantor-cut-oracle-price-targets-ahead-of-earnings-150015074.html",
+          "title": "Synopsys Q4 FY2026 results (Earnings Whispers)",
+          "url": "https://www.earningswhispers.com/article/SNPS/2612084441",
           "date": "2026-12-08"
         },
         {
-          "title": "Oracle price target lowered at Oppenheimer (MarketBeat)",
-          "url": "https://www.marketbeat.com/instant-alerts/analyst-oracle-nyse-orcl-stock-price-target-lowered-at-oppenheimer-2026-12-09/",
+          "title": "Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026 (会社発表)",
+          "url": "https://finviz.com/news/431407/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Apple Could Be Synopsys' Unnamed AI Customer, Says Citi (Stocktwits)",
+          "url": "https://stocktwits.com/news-articles/markets/equity/apple-could-be-synopsys-unnamed-ai-customer-says-citi-ip-issues-weighing-on-snps-are-behind-us/cN5jCreR9wF",
           "date": "2026-12-09"
         },
         {
-          "title": "Dow plunges over 1,400 points as investors reassess AI spending, Fed rate outlook (Fox Business)",
-          "url": "https://foxbusiness.com/markets/stocks-12-10-2026",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "Friday, December 11, 2026 (Closing Look, Frank Cappelleri)",
-          "url": "https://closinglook.substack.com/p/friday-december-11-2026",
-          "date": "2026-12-11"
-        }
-      ]
-    },
-    {
-      "ticker": "FLEX",
-      "name": "Flex Ltd.",
-      "verdict": "neutral",
-      "summary": "業績と会社見通しは良く、12月に入ってからの目標株価の引き下げは見つからなかったが、安値はAI・データセンター関連全体の売りによるもので、その原因（資金調達不安・利上げ）が収まったと言える資料が無いため、保留とした。7〜9月期は売上25%増、通期の調整後1株利益見通しを引き上げた。12/11にクラウド・電源事業（Axiom）の分離を取締役会が承認した。",
-      "why_cheap": "会社固有の悪材料は見つからず、AI関連インフラ株全体の売りが主とみられる。11月下旬の急落の翌営業日（11/23）にはAI関連インフラ株の反発に合わせて14.2%上げた（Kalkine 12/11）。",
-      "positives": [
-        "7〜9月期（10/28発表）：売上84.9億ドルで25%増、調整後1株利益1.18ドルで過去最高（Kalkine 12/11）。",
-        "通期の調整後1株利益の見通しを4.42〜4.74ドルから4.84〜5.16ドルへ引き上げ（Kalkine 12/11）。",
-        "12/11に取締役会がAxiomの分離を承認。Flex 1株にAxiom 1株を配り、基準日12/21、分配は1/4の予定。Axiomの12%はFlexが持ち続ける（会社発表 12/11）。",
-        "12月に入ってからの目標株価の引き下げは見つからなかった（数値の印でも14日前から±0%）。"
-      ],
-      "negatives": [
-        "分離の実行自体がリスクとして挙げられている。Axiomは約45.65億ドルの借入枠を用意した（Kalkine 12/11）。",
-        "AI関連の売りは収まったと言えない。12/10はNvidiaが提携先のデータセンター事業者の資金・用地・電力の確保が難しいと開示し、Nscaleが建設を一時停止、ダウは3.13%安・ナスダック3.03%安（Fox Business 12/10）。",
-        "FRBは12/9に0.25%利上げ（4.00〜4.25%）。複数の理事がさらなる利上げを支持し、1月の利上げ確率は約74.5%と織り込まれている（Closing Look 12/11）。"
-      ],
-      "upcoming": [
-        "Axiomの分離：基準日12/21、売買開始（発行日取引）12/28ごろ、分配と正式上場は2027/1/4の予定（会社発表 12/11）。",
-        "次の決算発表日は確認できなかった。"
-      ],
-      "sources": [
-        {
-          "title": "Flex Board of Directors Approves Spin-Off of Axiom (会社発表)",
-          "url": "https://finviz.com/news/432760/flex-board-of-directors-approves-spin-off-of-axiom",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "Flex (NASDAQ:FLEX) quoted 4.57% higher today: how do guidance and Axiom fit in (Kalkine)",
-          "url": "https://kalkine.ca/news/technology/flex-nasdaqflex-quoted-457-higher-today-how-do-guidance-and-axiom-fit-in",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "Dow plunges over 1,400 points as investors reassess AI spending, Fed rate outlook (Fox Business)",
-          "url": "https://foxbusiness.com/markets/stocks-12-10-2026",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "Friday, December 11, 2026 (Closing Look, Frank Cappelleri)",
-          "url": "https://closinglook.substack.com/p/friday-december-11-2026",
-          "date": "2026-12-11"
-        }
-      ]
-    },
-    {
-      "ticker": "LITE",
-      "name": "Lumentum",
-      "verdict": "neutral",
-      "summary": "業績は強いが、株価はMarvellによる全額株式交換の買収でMarvell株に連動しており、AI・半導体関連の売りも収まったと言える資料が無いため、前回（12/10）と同じく保留とした。12月に入ってからの目標株価の変更は今回も見つからなかった。Marvellの最高経営責任者は2027年末までの買収完了に「ますます楽観的」と述べた。",
-      "why_cheap": "11/2の買収発表後、交換比率（1株につきMarvell 4.5株）が固定のため株価がMarvell株に連動するようになり、Marvell株安とAI・半導体全体の売りで下げた（SEC提出の対談記録 12/2、TIKR 12/3）。",
-      "positives": [
-        "7〜9月期の売上は前年同期比136.5%増の12.6億ドル（会社発表）。",
-        "Marvellは12/1の決算で見通しを引き上げた。最高経営責任者は2027年末までの買収完了に「ますます楽観的」と述べた（TIKR 12/3）。",
-        "12/11は半導体株が反発し、ナスダック100は1.28%高（Closing Look 12/11）。"
-      ],
-      "negatives": [
-        "11月に目標株価の引き下げが相次いだ（B. Riley、TD Cowen、Susquehanna、Rosenblatt、Needham、UBS。Benzinga）。",
-        "買収には両社の株主と規制当局の承認が必要で、まだ得られていない（SEC提出の対談記録 12/2）。",
-        "AI関連の売りは収まったと言えない。12/10はNvidiaが提携先のデータセンター事業者の資金・用地・電力の確保が難しいと開示し、Nscaleが建設を一時停止、ダウは3.13%安・ナスダック3.03%安（Fox Business 12/10）。",
-        "FRBは12/9に0.25%利上げ（4.00〜4.25%）。複数の理事がさらなる利上げを支持し、1月の利上げ確率は約74.5%と織り込まれている（Closing Look 12/11）。"
-      ],
-      "upcoming": [
-        "Marvellとの統合：株主総会の日程は未定。",
-        "次の決算発表日は確認できなかった。"
-      ],
-      "sources": [
-        {
-          "title": "Lumentum Ends Higher With Marvell After a Premarket Slide (TIKR)",
-          "url": "https://www.tikr.com/blog/lumentum-ends-higher-with-marvell-after-a-premarket-slide-marvells-ceo-is-increasingly-optimistic-the-deal-closes-by-2027",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Lumentum Q1 FY27 results (SEC 8-K 添付資料)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001633978/000162828026068655/lite_ex991xq1fy27.htm",
-          "date": "2026-11-04"
-        },
-        {
-          "title": "Marvell/Lumentum 対談記録 (SEC 425)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001633978/000119312526485724/d186103d425.htm",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Lumentum analyst ratings (Benzinga)",
-          "url": "https://www.benzinga.com/quote/LITE/analyst-ratings",
+          "title": "Synopsys Shed 10% in 2026: 50%+ Gains Lie Ahead According to This Analyst (24/7 Wall St.)",
+          "url": "https://247wallst.com/investing/2026/12/09/synopsys-shed-10-in-2026-50-gains-lie-ahead-according-to-this-analyst/",
           "date": "2026-12-09"
         },
         {
+          "title": "Why Did Synopsys Stock Fall on Dec 11? (Macroaxis)",
+          "url": "https://www.macroaxis.com/in-the-news/SNPS",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes (Motley Fool)",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade",
+          "date": "2026-12-14"
+        },
+        {
           "title": "Dow plunges over 1,400 points as investors reassess AI spending, Fed rate outlook (Fox Business)",
           "url": "https://foxbusiness.com/markets/stocks-12-10-2026",
           "date": "2026-12-10"
-        },
-        {
-          "title": "Friday, December 11, 2026 (Closing Look, Frank Cappelleri)",
-          "url": "https://closinglook.substack.com/p/friday-december-11-2026",
-          "date": "2026-12-11"
         }
       ]
     },
     {
-      "ticker": "TER",
-      "name": "Teradyne",
-      "verdict": "headwind",
-      "summary": "10〜12月期の会社見通しが7〜9月期並みで伸びが止まり、11月下旬に「2027年の検査装置市場の見通しが不透明」として投資判断の引き下げが出て、AI・半導体関連の売りも続いているため、向かい風とした。7〜9月期は売上70%増と強かった。",
-      "why_cheap": "決算翌日（10/28）に見通しが市場の期待に届かず約6.6%下げ、11/25に投資判断の引き下げで寄り前に5.5%下げた。理由はAI向け高性能検査の設備投資の一服が長引くことと、スマホ・自動車向けの回復の遅れ（Finexus 11/25）。その後もAI・半導体全体の売りが続いた。",
+      "ticker": "DASH",
+      "name": "DoorDash",
+      "verdict": "neutral",
+      "summary": "業績は強いが、競争の激化（Amazon会員へのUber Eats配達無料化）とInstacart買収への独禁法の審査、買収後の投資の重さで11月に目標株価と利益予想の引き下げが相次ぎ、材料が混在するため保留とした。7〜9月期は売上34%増、純利益91%増。12月に入ってからの目標株価の引き下げは見つからなかった。",
+      "why_cheap": "会社固有の要因が主。10/29にInstacartの買収（約170億ドル）を発表、11/5にAmazonがPrime会員のUber Eats配達料を無料にし、McDonald'sもUberを優先の配達先にした。11/16には司法省が買収を審査すると報じられた。株価は8月下旬の高値から約31%安（TIKR 11/25）。",
       "positives": [
-        "7〜9月期（10/27発表）：売上13.06億ドルで前年7.69億ドルから約70%増、調整後1株利益2.29ドル（前年0.85ドル）（会社発表）。",
-        "調整後1株利益と売上は市場予想（2.05ドル、12.6億ドル）を上回った（24/7 Wall St.）。",
-        "ロボット事業が黒字化した（24/7 Wall St.）。"
+        "7〜9月期（10/29発表）：注文数9.93億件で28%増、取扱高339億ドルで36%増、売上46億ドルで34%増、純利益4.66億ドルで91%増、調整後EBITDA 10.6億ドルで41%増（会社発表）。",
+        "10〜12月期の会社見通し：取扱高354〜364億ドル、調整後EBITDA 9〜11億ドル（会社発表）。",
+        "TD Cowenが買い判断で調査を始めた（24/7 Wall St. 12/4）。"
       ],
       "negatives": [
-        "10〜12月期の会社見通しは売上12.5〜13.5億ドル、調整後1株利益1.95〜2.25ドルで、7〜9月期（2.29ドル）を下回る（会社発表）。",
-        "11/25に大手調査会社が投資判断を「買い」から「中立」へ下げた（社名は記事に無い）。2027年の検査装置市場の見通しが想定より不透明とした（Finexus 11/25）。",
-        "UBSは10/29に目標株価を485→430ドルへ引き下げ（Benzinga）。過去1か月で格下げ1件・格上げ0件（AAII 12/13）。",
-        "12/10の終値は211.44ドル。12月は12/11時点で4.58%安（AAII 12/13）。",
-        "AI関連の売りは収まったと言えない。12/10はNvidiaが提携先のデータセンター事業者の資金・用地・電力の確保が難しいと開示し、Nscaleが建設を一時停止、ダウは3.13%安・ナスダック3.03%安（Fox Business 12/10）。"
+        "11月の目標株価の引き下げ：MoffettNathanson 277→239ドル（11/11）、Rosenblatt 225→210ドル（11/13）、Bernstein 270→250ドル。平均目標株価は1年前の276ドルから250ドルへ（TIKR 11/25）。",
+        "2027年の1株利益の市場予想は10月下旬の8.25ドルから7.63ドルへ下がった（TIKR 12/3）。",
+        "会社は買収完了後の1年目に、Instacartとの相乗効果を上回る額を投資する方針（TIKR 11/25）。",
+        "上院議員4人が12/3、買収は配達アプリの消費額の77%超を握り「違法に見える」として司法省に調査を求めた（24/7 Wall St. 12/4）。",
+        "市場全体の売りが続く。12/14はS&P500が1.10%安、ナスダック総合1.18%安で、AI需要が高い株価を支えられるかへの疑いが再び売りを呼んだ（Motley Fool 12/14）。12/10にはAI向けデータセンターの資金不安と追加利上げ観測でダウが3.13%安（Fox Business 12/10）。"
       ],
       "upcoming": [
-        "次の決算（10〜12月期）の発表日は確認できなかった。"
+        "10〜12月期の決算は2月の予定（日付は確認できなかった。TIKR 11/25）。",
+        "Instacart買収：Instacartの株主の承認、独禁法の審査。完了は2027年末〜2028年前半の見込み（会社発表）。"
       ],
       "sources": [
         {
-          "title": "Teradyne Reports Third Quarter 2026 Results (SEC 8-K 添付資料)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0000097210/000119312526434981/ter-ex99_1.htm",
-          "date": "2026-10-27"
+          "title": "DoorDash Releases Third Quarter 2026 Financial Results (会社発表)",
+          "url": "https://www.morningstar.com/news/business-wire/20261029344001/doordash-releases-third-quarter-2026-financial-results",
+          "date": "2026-10-29"
         },
         {
-          "title": "Teradyne Q3 2026: Six Straight Beats, but the Guidance Is What Moved the Stock (24/7 Wall St.)",
-          "url": "https://247wallst.com/cards/teradyne-q3-2026-earnings-ter-01m60ztabhwe15pys2j1erv5ns",
-          "date": "2026-10-28"
-        },
-        {
-          "title": "Teradyne Slumps 5.5% Pre-Market as Analyst Downgrade Cites Softening Test Demand (Finexus)",
-          "url": "https://api.finexus.net/api/news/earnings/129232/html",
+          "title": "Bernstein's $250 Target Says DoorDash's Selloff Went Too Far (TIKR)",
+          "url": "https://www.tikr.com/blog/bernsteins-250-target-says-doordashs-selloff-went-too-far",
           "date": "2026-11-25"
         },
         {
-          "title": "Why Teradyne, Inc.'s (TER) Stock Is Down 5.04% (AAII)",
-          "url": "https://www.aaii.com/investingideas/article/578586-why-teradyne-inc8217s-ter-stock-is-down-504",
-          "date": "2026-12-13"
+          "title": "DoorDash Fell 10% in a Month. Is Amazon's Uber Eats Deal Really That Bad? (TIKR)",
+          "url": "https://www.tikr.com/blog/doordash-fell-10-in-a-month-is-amazons-uber-eats-deal-really-that-bad",
+          "date": "2026-12-03"
         },
         {
-          "title": "Teradyne price targets (Benzinga)",
-          "url": "https://www.benzinga.com/quote/TER/price-targets",
-          "date": "2026-12-13"
+          "title": "Senators Tell the DOJ DoorDash's $17 Billion Instacart Deal 'Appears' Illegal (24/7 Wall St.)",
+          "url": "https://247wallst.com/investing/2026/12/04/senators-tell-the-doj-doordashs-17-billion-instacart-deal-appears-illegal/",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes (Motley Fool)",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade",
+          "date": "2026-12-14"
         },
         {
           "title": "Dow plunges over 1,400 points as investors reassess AI spending, Fed rate outlook (Fox Business)",
@@ -219,159 +122,56 @@
       ]
     },
     {
-      "ticker": "KLAC",
-      "name": "KLA Corporation",
+      "ticker": "CEG",
+      "name": "Constellation Energy",
       "verdict": "headwind",
-      "summary": "12月に入って目標株価の引き下げが3件続き（Morgan Stanley・Needham・Citi）、製造装置株全体の売りとAI投資の先行き不安が収まっていないため、向かい風とした。業績自体は強く、7〜9月期は売上29%増、10〜12月期も増収の見通し。対中の装置輸出規制法案は12/10の下院の手続き否決で止まったが、12月中の再挑戦が報じられている。",
-      "why_cheap": "会社固有の悪材料というより製造装置・半導体株全体の売り。株価は6/30の高値から11/20の安値まで57.8%下げ、11/11〜12/7にも12.8%下げた（Trefis 12/8）。会社はメモリ価格の高止まりが利益率を圧迫していると説明している。",
+      "summary": "AIデータセンター向け電力への逆風が強まっており（12/9に上院議員がAIデータセンターの1年間の建設停止を求める法案の計画を発表）、目標株価の引き下げも続いているため、向かい風とした。業績は良く、7〜9月期の調整後1株利益は5.06ドル（前年3.04ドル）で通期見通しを引き上げた。12/10に年初来安値を付け、12/11も3.10%下げた。",
+      "why_cheap": "AI関連株の売りに連動した（11/20のNvidiaの会計調査の報道、12/4のOpenAIの売上目標未達の報道。TIKR 12/10）。会社は、AI関連電力株を襲った債券市場の不安と、選挙後に民主党がデータセンター建設を認めないとの懸念を挙げた。Calpine買収で負債が約230億ドルに増えたことも重荷（Trefis 12/11）。",
       "positives": [
-        "7〜9月期（10/28発表）：売上41.4億ドル（前年32.1億ドル）、調整後1株利益1.22ドル（前年0.88ドル）（会社発表）。",
-        "10〜12月期の会社見通しは売上47億ドル±2億ドル、調整後1株利益1.44ドル±0.11ドル（会社発表）。",
-        "対中の装置輸出を絞るMATCH法などを含む国防権限法案は、12/10に下院で審議入りの手続きが224対197で否決された（AI Weekly）。"
+        "7〜9月期（11/9発表）：調整後の1株営業利益5.06ドル（前年3.04ドル）。2026年の見通しを12.50〜12.80ドルに引き上げた（TIKR 12/10）。",
+        "今年はAmazon・Googleとの20年契約を含め約8,500MWの長期契約を結んだ（TIKR 12/10）。",
+        "12/14は公益株が業種別で唯一の上昇（XLU +0.8%。Unusual Whales 12/14）。"
       ],
       "negatives": [
-        "12月の目標株価の引き下げ：Morgan Stanley 220→190ドル（12/3）、Needham 200→190ドル（12/9）、Citi 275→210ドル（12/10）（Defense World 12/11、Quiver Quant）。",
-        "会社はメモリ価格の高止まりが自社装置の原価を押し上げ、利益率の改善を食っていると説明（Trefis 12/8）。",
-        "国防権限法案は12月中に再挑戦すると報じられ、対中規制が通る可能性は残る（AI Weekly）。",
-        "AI関連の売りは収まったと言えない。12/10はNvidiaが提携先のデータセンター事業者の資金・用地・電力の確保が難しいと開示し、Nscaleが建設を一時停止、ダウは3.13%安・ナスダック3.03%安（Fox Business 12/10）。",
-        "FRBは12/9に0.25%利上げ（4.00〜4.25%）。複数の理事がさらなる利上げを支持し、1月の利上げ確率は約74.5%と織り込まれている（Closing Look 12/11）。"
+        "目標株価の引き下げ：Bernstein 296→293ドル（11/17）、KeyBanc 321→308ドル（12/9）。平均目標株価は1年前の400ドルから338ドルへ（TIKR 12/10）。",
+        "Hawley上院議員が12/9、AIデータセンターの1年間の建設停止を求める法案の計画を発表（まだ提案段階。TIKR 12/10）。",
+        "総負債は1年前の約90億ドルから約230億ドル（2026年9月）へ増えた（Trefis 12/11）。",
+        "株価は年初来35.7%安で、12/10に年初来安値。12/11も市場が上げる中で3.10%安の225.93ドル（Trefis 12/11、Macroaxis）。",
+        "市場全体の売りが続く。12/14はS&P500が1.10%安、ナスダック総合1.18%安で、AI需要が高い株価を支えられるかへの疑いが再び売りを呼んだ（Motley Fool 12/14）。12/10にはAI向けデータセンターの資金不安と追加利上げ観測でダウが3.13%安（Fox Business 12/10）。"
       ],
       "upcoming": [
-        "次の決算（10〜12月期）は2027年1月の見込み。日付は確認できなかった（Trefis 12/8）。",
-        "国防権限法案（対中の装置輸出規制を含む）の再採決。日付は未定（AI Weekly）。"
+        "10〜12月期の決算と2027〜28年の見通しは2027年2月下旬の予定（日付は確認できなかった。TIKR 12/10、Trefis 12/11）。"
       ],
       "sources": [
         {
-          "title": "KLA Corporation Reports Fiscal 2027 First Quarter Results (会社発表)",
-          "url": "https://www.morningstar.com/news/pr-newswire/20261028cg82952/kla-corporation-reports-fiscal-2027-first-quarter-results",
-          "date": "2026-10-28"
+          "title": "Constellation Energy Sinks 12% in a Month as the AI Sell-Off Drags Power Stocks (TIKR)",
+          "url": "https://www.tikr.com/blog/constellation-energy-sinks-12-in-a-month-as-the-ai-sell-off-drags-power-stocks-time-to-load-up",
+          "date": "2026-12-10"
         },
         {
-          "title": "Needham & Company LLC Issues Pessimistic Forecast for KLA (Defense World)",
-          "url": "https://www.defenseworld.net/2026/12/11/needham-company-llc-issues-pessimistic-forecast-for-kla-nasdaqklac-stock-price.html",
+          "title": "How Much Further Could Constellation Energy Stock Fall? (Trefis)",
+          "url": "https://www.trefis.com/stock/ceg/articles2/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11",
           "date": "2026-12-11"
         },
         {
-          "title": "New Analyst Forecast: $KLAC Given $210 Price Target (Quiver Quant)",
-          "url": "https://www.quiverquant.com/news/New+Analyst+Forecast%3A+%24KLAC+Given+%24210+Price+Target",
-          "date": "2026-12-10"
+          "title": "Why Did Constellation Energy Corp Stock Fall on Dec 11? (Macroaxis)",
+          "url": "https://www.macroaxis.com/in-the-news/CEG",
+          "date": "2026-12-11"
         },
         {
-          "title": "Can KLA Stock Hit $210? (Trefis)",
-          "url": "https://www.trefis.com/stock/klac/articles2/632054/can-kla-stock-hit-210/2026-12-08",
-          "date": "2026-12-08"
+          "title": "Tech drags stocks lower as SPY falls 1.1%; Oracle rises after the bell (Unusual Whales)",
+          "url": "https://unusualwhales.com/news/stock-market-close-tech-slides-oracle-after-hours-2026-12-14",
+          "date": "2026-12-14"
         },
         {
-          "title": "House Rejects NDAA 197-224, Stalling AI Overwatch, Chip Security and MATCH Export Controls (AI Weekly)",
-          "url": "https://aiweekly.co/alerts/house-rejects-ndaa-197-224-stalling-ai-overwatch-chip-security-and-match-export",
-          "date": "2026-12-10"
+          "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes (Motley Fool)",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade",
+          "date": "2026-12-14"
         },
         {
           "title": "Dow plunges over 1,400 points as investors reassess AI spending, Fed rate outlook (Fox Business)",
           "url": "https://foxbusiness.com/markets/stocks-12-10-2026",
           "date": "2026-12-10"
-        },
-        {
-          "title": "Friday, December 11, 2026 (Closing Look, Frank Cappelleri)",
-          "url": "https://closinglook.substack.com/p/friday-december-11-2026",
-          "date": "2026-12-11"
-        }
-      ]
-    },
-    {
-      "ticker": "ON",
-      "name": "ON Semiconductor",
-      "verdict": "neutral",
-      "summary": "7〜9月期は予想を上回り10〜12月期も増収の見通しだが、自動車向けを減らしてAIデータセンター向けに供給を回しており、安値はAI・半導体全体の売りによるもので原因が収まったと言える資料が無いため、保留とした。11/23にCantorが目標株価を90→80ドルに下げた。12月の目標株価の変更は見つからなかった。",
-      "why_cheap": "会社固有の材料は無く、11/24の半導体株全体の売り（Micron -10.1%、TI -8.8%など）で9.7%安の62.49ドルを付けた（GuruFocus 11/24）。決算翌日（11/3）も、自動車向けを絞る配分が嫌われて下げた（The Inference 11/3）。",
-      "positives": [
-        "7〜9月期（11/2発表）：売上17.22億ドルで11%増、調整後1株利益0.90ドル（前年0.63ドル）。粗利益率は5四半期連続で改善（会社発表）。",
-        "10〜12月期の会社見通しは売上17.15〜18.15億ドル、調整後1株利益0.95〜1.07ドル（会社発表）。",
-        "AIデータセンター向けの売上は前年比175%増の1.8億ドル。Ferricの買収を決め、2030年のAI向け売上目標を30億ドル超へ引き上げた（会社発表、The Inference）。"
-      ],
-      "negatives": [
-        "売上の45%を占める自動車向け（7.77億ドル）は、10〜12月期に1桁後半%の減収の見通し。供給は2027年1〜3月に正常化の見込み（The Inference 11/3）。",
-        "Cantor Fitzgeraldが11/23に目標株価を90→80ドルへ下げた（中立を維持。GuruFocus 11/24）。",
-        "AI関連の売りは収まったと言えない。12/10はNvidiaが提携先のデータセンター事業者の資金・用地・電力の確保が難しいと開示し、Nscaleが建設を一時停止、ダウは3.13%安・ナスダック3.03%安（Fox Business 12/10）。",
-        "FRBは12/9に0.25%利上げ（4.00〜4.25%）。複数の理事がさらなる利上げを支持し、1月の利上げ確率は約74.5%と織り込まれている（Closing Look 12/11）。"
-      ],
-      "upcoming": [
-        "次の決算（10〜12月期）の発表日は確認できなかった。"
-      ],
-      "sources": [
-        {
-          "title": "onsemi Reports Third Quarter 2026 Results (Earnings Whispers 掲載の会社発表)",
-          "url": "https://www.earningswhispers.com/article/ON/2611028323",
-          "date": "2026-11-02"
-        },
-        {
-          "title": "onsemi beat and its stock fell anyway as it rations a $777 million auto business to feed $180 million of AI (The Inference)",
-          "url": "https://theinference.org/article/onsemi-beat-and-its-stock-fell-anyway-as-it-rations-a-777-million-auto-business-to-feed-180-million-of-ai",
-          "date": "2026-11-03"
-        },
-        {
-          "title": "ON Semiconductor (ON) Stock Is Down 9.7% Today: Chip Stocks Slide in AI Selloff (GuruFocus)",
-          "url": "https://www.gurufocus.com/news/9217871/on-semiconductor-on-stock-is-down-97-today-chip-stocks-slide-in-ai-selloff",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "Dow plunges over 1,400 points as investors reassess AI spending, Fed rate outlook (Fox Business)",
-          "url": "https://foxbusiness.com/markets/stocks-12-10-2026",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "Friday, December 11, 2026 (Closing Look, Frank Cappelleri)",
-          "url": "https://closinglook.substack.com/p/friday-december-11-2026",
-          "date": "2026-12-11"
-        }
-      ]
-    },
-    {
-      "ticker": "MCHP",
-      "name": "Microchip Technology",
-      "verdict": "neutral",
-      "summary": "7〜9月期は売上42%増と強いが、10〜12月期の会社見通しは減収で市場予想を下回り、利益率の見通しも下げたため、材料が混在して保留とした。見通しが弱い理由は需要ではなく供給不足（AI向けに委託先の検査能力が取られている）と会社は説明している。安値はAI・半導体全体の売りによるもので、目標株価の直近の動きは確認できなかった。",
-      "why_cheap": "決算翌日（11/6）に見通しの弱さで約10%下げ、11/24には会社固有の材料なしに半導体株全体の売りで8.4%安の56.86ドルを付けた（TIKR 11/6、GuruFocus 11/24）。",
-      "positives": [
-        "7〜9月期（11/5発表）：売上16.22億ドルで42.2%増、調整後1株利益0.97ドルで市場予想0.94ドルを上回った（Earnings Whispers 11/5）。",
-        "会社は見通しの弱さを、高利益の受注残を供給しきれないためと説明。リードタイムは6〜32週に延びている（Earnings Whispers 11/5）。"
-      ],
-      "negatives": [
-        "10〜12月期の会社見通しは売上15.73〜16.38億ドル（中央値で前期比約1%減）で市場予想16.3億ドルを下回り、調整後1株利益0.87〜0.95ドルと前期の0.97ドルから下がる（Earnings Whispers 11/5、TIKR 11/6）。",
-        "粗利益率の見通しを64〜65%とし、66%前後を保つとしていた従来の見方から下げた。7〜9月期には一時的な高利益の売上約5,300万ドルが含まれる（Earnings Whispers 11/5）。",
-        "1月から委託先の値上げが始まり、会社は販売価格に転嫁せず吸収する方針（Earnings Whispers 11/5）。",
-        "最高経営責任者は「データセンターはバブルの中にある」と発言。データセンター向けは売上の16.7%（TIKR 11/6）。",
-        "AI関連の売りは収まったと言えない。12/10はNvidiaが提携先のデータセンター事業者の資金・用地・電力の確保が難しいと開示し、Nscaleが建設を一時停止、ダウは3.13%安・ナスダック3.03%安（Fox Business 12/10）。"
-      ],
-      "upcoming": [
-        "次の決算（10〜12月期）の発表日は確認できなかった。",
-        "11月以降の目標株価の変更は確認できなかった。"
-      ],
-      "sources": [
-        {
-          "title": "Microchip Tops Consensus but Misses the Whisper as Supply Constraints Cap the December Guide (Earnings Whispers / Finviz)",
-          "url": "https://finviz.com/news/418175/microchip-tops-consensus-but-misses-the-whisper-as-supply-constraints-cap-the-december-guide-and-reset-margin-hopes",
-          "date": "2026-11-05"
-        },
-        {
-          "title": "Microchip Sinks 10% on Soft December Guidance as CEO Says 'Data Center Is in the Bubble' (TIKR)",
-          "url": "https://www.tikr.com/blog/microchip-sinks-10-on-soft-december-guidance-as-ceo-says-data-center-is-in-the-bubble",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "Why Is Microchip Technology (MCHP) Stock Down Today? Chip Sector Selloff Hits Peers (GuruFocus)",
-          "url": "https://www.gurufocus.com/news/9217817/why-is-microchip-technology-mchp-stock-down-today-chip-sector-selloff-hits-peers",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "Dow plunges over 1,400 points as investors reassess AI spending, Fed rate outlook (Fox Business)",
-          "url": "https://foxbusiness.com/markets/stocks-12-10-2026",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "Friday, December 11, 2026 (Closing Look, Frank Cappelleri)",
-          "url": "https://closinglook.substack.com/p/friday-december-11-2026",
-          "date": "2026-12-11"
         }
       ]
     }
