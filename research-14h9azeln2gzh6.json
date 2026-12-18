@@ -1,68 +1,265 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T07:55:00+09:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T08:15:00+09:00",
   "items": [
     {
-      "ticker": "SNPS",
-      "name": "Synopsys",
-      "verdict": "neutral",
-      "summary": "12/9の決算は予想を上回り、2027年度の会社見通しも市場予想より高く、目標株価の引き下げも続いていないが、AI・ハイテク株全体の売りが12/14も続いて原因が収まったと言える資料が無いため、保留とした。10〜12月期（4Q）の売上は26.12億ドルで約16%増。GAAPの純利益は1.62億ドルで前年の4.49億ドルから減った。",
-      "why_cheap": "年前半の半導体設計資産（IP）事業のつまずきで売られた（2Q発表時537.01ドル→3Q発表時408.51ドル。24/7 Wall St. 12/9）。12/8の2番底の直接の理由を書いた記事は見つからなかった。決算翌日の12/9に8.94%上げ、12/10は市場全体の急落の中で3.27%安（Macroaxis）。",
+      "ticker": "TRMB",
+      "name": "Trimble Inc.",
+      "verdict": "headwind",
+      "summary": "11/4の決算で欧州の貨物市場の減速を理由に成長見通しを引き下げたと報じられ、その後も目標株価の小幅な引き下げが続いたため、向かい風とした。7〜9月期は売上9.67億ドルで7.3%増、1株利益0.86ドルで予想どおり。2番底（12/15）を付けた直接の理由を書いた資料は見つからなかった。",
+      "why_cheap": "安値の直接の理由を書いた記事は見つからなかった。決算時には、欧州の貨物市場の減速で成長見通しを下げたとの見出しが出ている（The Cerbat Gem 11/5）。",
       "positives": [
-        "4Q（12/9発表）：売上26.12億ドル（予想25.6億ドル）、調整後1株利益4.42ドル（予想4.12ドル）。通期売上は97.74億ドルで約39%増、うちAnsysが30.30億ドル（Stocktwits 12/8、Earnings Whispers 12/8）。",
-        "2027年度の会社見通し：売上111〜112億ドル、調整後1株利益19.04〜19.12ドル。1Qは売上28.25〜28.75億ドル（予想27.0億ドル）、調整後1株利益5.24〜5.30ドル（予想4.50ドル）（Earnings Whispers、Stocktwits 12/8）。",
-        "Citiは買い判断と目標株価610ドルを維持。IP事業（売上の18〜20%）の重荷は過ぎたとし、1QのIP売上は40〜50%増と予想（Stocktwits 12/9）。",
-        "目標株価の引き上げ・新規：KeyCorp 560→650ドル、Barclays 640ドルで新規（24/7 Wall St. 12/9）。"
+        "7〜9月期（11/4発表）：売上9.668億ドルで7.3%増（予想9.664億ドル）、1株利益0.86ドル（予想0.86ドル、前年0.81ドル）（The Cerbat Gem 11/5）。",
+        "Loop Capitalは10/26に買い判断・目標76ドルで調査を始めた（The Cerbat Gem 11/5）。",
+        "12/17は半導体株が主導してS&P500が3.19%高（年内2番目の上げ幅）。ただ均等加重のS&P500は1.73%高にとどまり、大型株に偏った上げ。10年債利回りは約4.97%へ上昇（The Company Chronicle 12/17）。"
       ],
       "negatives": [
-        "GAAPの純利益は1.62億ドル（1株0.84ドル）で、前年同期の4.49億ドル（2.39ドル）から減った（Earnings Whispers 12/8）。",
-        "Ansys買収に伴う借入が約100億ドルあり、対中の輸出規制が強まる恐れも挙げられている（24/7 Wall St. 12/9）。",
-        "12/11も市場が上げる中で1.67%安の435.00ドル。理由は示されていない（Macroaxis）。",
-        "市場全体の売りが続く。12/14はS&P500が1.10%安、ナスダック総合1.18%安で、AI需要が高い株価を支えられるかへの疑いが再び売りを呼んだ（Motley Fool 12/14）。12/10にはAI向けデータセンターの資金不安と追加利上げ観測でダウが3.13%安（Fox Business 12/10）。"
+        "欧州の貨物市場の減速で成長見通しを引き下げたと報じられた。修正の数値は確認できなかった（The Cerbat Gem 11/5）。",
+        "目標株価の引き下げ：Bernstein 85→73ドル（8/13）、JPMorgan 76→75ドル（10/8）、Wells Fargo 61→60ドル（11/5）（The Cerbat Gem 11/5）。",
+        "1年の値幅は47.92〜84.42ドル（The Cerbat Gem 11/5）。"
       ],
       "upcoming": [
-        "次の決算（2027年度1Q）の発表日は確認できなかった。"
+        "次の決算（10〜12月期）の発表日は確認できなかった。"
       ],
       "sources": [
         {
-          "title": "SNPS Stock Jumps After Q4 Beat, Strong Guidance (Stocktwits)",
-          "url": "https://stocktwits.com/news-articles/markets/equity/snps-stock-jumps-after-q4-beat-strong-guidance-ceo-says-fy-26-marked-emergence-of-a-new-synopsys/cN5j1gmR9v9",
+          "title": "Trimble (NASDAQ:TRMB) Price Target Cut to $60.00 by Wells Fargo (The Cerbat Gem)",
+          "url": "https://www.thecerbatgem.com/2026/11/05/trimble-nasdaqtrmb-price-target-cut-to-60-00-by-analysts-at-wells-fargo-company.html",
+          "date": "2026-11-05"
+        },
+        {
+          "title": "Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge (The Company Chronicle)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "ticker": "FSLR",
+      "name": "First Solar",
+      "verdict": "headwind",
+      "summary": "10/29に2026年の売上見通しを49〜52億ドルから46〜49億ドルへ引き下げ、受注残も減り、目標株価の引き下げが12/1まで続いているため、向かい風とした。7〜9月期のGAAP 1株利益は25%増の5.30ドルと利益は伸びている。株価は2026年に約46%下げた。",
+      "why_cheap": "会社固有の要因が主。顧客が通商法232条の措置を待って発注を控え、新規受注が鈍った。投資家は受注を重く見るため、利益の伸びでは下げを補えなかった。9/24には借入コストの上昇で太陽光株全体が下げた（TIKR 12/15）。",
+      "positives": [
+        "7〜9月期のGAAP 1株利益は5.30ドルで25%増。5億ドルの自社株買いを追加した（TIKR 12/15）。",
+        "会社は232条の措置を、構造的には追い風になる変化と説明している（TIKR 12/15）。",
+        "UBSは11/10に目標を330→295ドルへ下げたが買い判断は維持（TIKR 12/15）。"
+      ],
+      "negatives": [
+        "10/29に2026年の出荷見通しを17.0〜18.2GWから16.0〜17.0GWへ、売上見通しを49〜52億ドルから46〜49億ドルへ引き下げ（TIKR 12/15）。",
+        "受注残は2025年末の50.1GWから9月末に44.0GWへ減った（TIKR 12/15）。",
+        "目標株価の引き下げ：UBS 330→295ドル（11/10）、Jefferies 199→168ドル（12/1、中立）。Bernsteinは売り判断で目標169ドル（TIKR 12/15）。",
+        "粗利益の見通し24〜26億ドルのうち20.7〜21.9億ドルが45X税額控除で、制度への依存が大きい（TIKR 12/15）。"
+      ],
+      "upcoming": [
+        "10〜12月期の決算と2027年の見通しは2月下旬の予定（TIKR 12/15）。"
+      ],
+      "sources": [
+        {
+          "title": "First Solar Is Down 46% in 2026: UBS Says It Could Double (TIKR)",
+          "url": "https://www.tikr.com/blog/first-solar-is-down-44-in-2026-ubs-says-it-could-double-in-the-next-12-months",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge (The Company Chronicle)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "ticker": "CTVA",
+      "name": "Corteva",
+      "verdict": "headwind",
+      "summary": "ブラジルの流通在庫の過剰と価格下落で通期の営業EBITDA見通しを約13億ドルから11〜11.25億ドルへ引き下げ、決算後に目標株価の引き下げが相次いだため、前回（12/10）と同じく向かい風とした。会社は10〜12月期の営業EBITDAを前年の約半分と見込み、在庫の正常化は2027年にかけてとしている。12/16に60日安値（7.58ドル）を更新した。12/10以降に新しい材料は見つからなかった。",
+      "why_cheap": "会社固有の要因。種子事業の切り離し後の初決算（11/11）でブラジルの流通在庫の過剰と価格下落が表面化し、通期の営業EBITDA見通しを約13億ドルから11〜11.25億ドルへ下げた。12/8の安値更新について記事は固有の理由を挙げておらず、ブラジルの10〜12月の価格が15%安いことに触れている。",
+      "positives": [
+        "12/17は半導体株が主導してS&P500が3.19%高（年内2番目の上げ幅）。ただ均等加重のS&P500は1.73%高にとどまり、大型株に偏った上げ。10年債利回りは約4.97%へ上昇（The Company Chronicle 12/17）。"
+      ],
+      "negatives": [
+        "7〜9月期（11/11発表）：売上高15.9億ドルで前年比9%減（価格7%減、販売量2%減）、営業EBITDA 2.22億ドルで17%減、継続事業は5,400万ドルの赤字。中南米の売上は28%減（会社発表）。",
+        "2026年通期の営業EBITDA見通しを約13億ドル（9月時点）から11〜11.25億ドルへ引き下げ。引き下げはすべてブラジル要因で、約半分は流通在庫の過剰による（決算説明会）。",
+        "会社は10〜12月期の営業EBITDAを前年の約半分と見込む。ブラジルの10〜12月の価格は15%安（Investing.com 12/8）。在庫の正常化は2027年にかけての見込み。",
+        "決算後の引き下げ：Citigroup 13.65→10.30（11/13）、RBC 17→11（11/13）、KeyBanc 17→14（11/16）、Mizuhoは13ドルへ。Oppenheimerは投資判断を引き下げ（11/13）（MarketBeat）。",
+        "12/8に52週安値7.80ドル（52週高値は14.62ドル）。50日移動平均11.02ドルを大きく下回る（Investing.com、MarketBeat 12/8）。"
+      ],
+      "upcoming": [
+        "10〜12月期決算の発表日は、会社の正式な日程を確認できなかった。費用削減策の詳細は次の決算で示すと会社は説明している。",
+        "四半期配当の支払日 12/15（MarketBeat）。"
+      ],
+      "sources": [
+        {
+          "title": "Corteva Reports Third Quarter 2026 Results, Updates FY 2026 Outlook（PR Newswire／Finviz 転載）",
+          "url": "https://finviz.com/news/421264/corteva-reports-third-quarter-2026-results-updates-fy-2026-outlook",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "Corteva Q3 Earnings Call Highlights（MarketBeat）",
+          "url": "https://www.marketbeat.com/instant-alerts/transcript-corteva-q3-earnings-call-highlights-2026-11-12/?.tsrc=rss",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "Corteva stock hits 52-week low at $7.80（Investing.com）",
+          "url": "https://www.investing.com/news/company-news/corteva-stock-hits-52week-low-at-780-93CH-5074193",
           "date": "2026-12-08"
         },
         {
-          "title": "Synopsys Q4 FY2026 results (Earnings Whispers)",
-          "url": "https://www.earningswhispers.com/article/SNPS/2612084441",
+          "title": "Corteva (NYSE:CTVA) Reaches New 1-Year Low - What's Next?（MarketBeat）",
+          "url": "https://www.marketbeat.com/instant-alerts/price-corteva-nyse-ctva-reaches-new-1-year-low-whats-next-2026-12-08/",
           "date": "2026-12-08"
         },
         {
-          "title": "Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026 (会社発表)",
-          "url": "https://finviz.com/news/431407/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Apple Could Be Synopsys' Unnamed AI Customer, Says Citi (Stocktwits)",
-          "url": "https://stocktwits.com/news-articles/markets/equity/apple-could-be-synopsys-unnamed-ai-customer-says-citi-ip-issues-weighing-on-snps-are-behind-us/cN5jCreR9wF",
+          "title": "Corteva (NYSE:CTVA) Upgraded to \"Hold\" at Zacks Research（MarketBeat）",
+          "url": "https://www.marketbeat.com/instant-alerts/analyst-corteva-nyse-ctva-upgraded-to-hold-at-zacks-research-2026-12-09/",
           "date": "2026-12-09"
         },
         {
-          "title": "Synopsys Shed 10% in 2026: 50%+ Gains Lie Ahead According to This Analyst (24/7 Wall St.)",
-          "url": "https://247wallst.com/investing/2026/12/09/synopsys-shed-10-in-2026-50-gains-lie-ahead-according-to-this-analyst/",
-          "date": "2026-12-09"
+          "title": "Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge (The Company Chronicle)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "ticker": "APTV",
+      "name": "Aptiv",
+      "verdict": "headwind",
+      "summary": "会社が2026年の売上見通しを4〜6月期に引き下げ、フリーキャッシュフロー見通しも2度下げ、2027年は自律的な成長がほぼ横ばいと示したため、向かい風とした。7〜9月期の1株利益1.42ドルは予想1.33ドルを上回ったが、メモリ・半導体の値上がり約7億ドルなどの逆風を会社自身が挙げている。",
+      "why_cheap": "会社固有と業界の両方。自動車の生産は横ばい〜2%減の見通しで、メモリ・半導体の値上がり、ドイツの高級車メーカー向けの落ち込みが重なる（Earnings Whispers 11/3）。12/15の60日安値の直接の理由を書いた記事は見つからなかった。",
+      "positives": [
+        "7〜9月期（11/3発表）：1株利益1.42ドル（予想1.33ドル）、売上31.99億ドル（予想31.6億ドル）。会社ベースの調整後売上は2%増（Earnings Whispers 11/3）。",
+        "2026年の売上見通しは中央値を維持（Earnings Whispers 11/3）。",
+        "12/17は半導体株が主導してS&P500が3.19%高（年内2番目の上げ幅）。ただ均等加重のS&P500は1.73%高にとどまり、大型株に偏った上げ。10年債利回りは約4.97%へ上昇（The Company Chronicle 12/17）。"
+      ],
+      "negatives": [
+        "2026年の売上見通しを128〜132億ドルから126〜128億ドルへ下げた（4〜6月期）。フリーキャッシュフローの見通しは中央値で7.5億→6.75億→6.5億ドルと2度下げた（Earnings Whispers 11/3）。",
+        "2027年の自律的な成長はほぼ横ばいの見通しで、長期目標の4〜7%を大きく下回る（Earnings Whispers 11/3）。",
+        "逆風：メモリ・半導体の値上がり約7億ドル、ドイツの高級車メーカー向け2.5〜3億ドル（2027年まで）、自動車生産は横ばい〜2%減（Earnings Whispers 11/3）。",
+        "数値の印では、目標株価の平均が14日前から2.4%下がっている（個別の変更は確認できなかった）。"
+      ],
+      "upcoming": [
+        "次の決算（10〜12月期）の発表日は確認できなかった。"
+      ],
+      "sources": [
+        {
+          "title": "Aptiv clears a lowered bar but a flat 2027 preview shows auto headwinds outlasting the beat (Earnings Whispers / Finviz)",
+          "url": "https://finviz.com/news/414425/aptiv-clears-a-lowered-bar-but-a-flat-2027-preview-shows-auto-headwinds-outlasting-the-beat",
+          "date": "2026-11-03"
         },
         {
-          "title": "Why Did Synopsys Stock Fall on Dec 11? (Macroaxis)",
-          "url": "https://www.macroaxis.com/in-the-news/SNPS",
-          "date": "2026-12-11"
+          "title": "Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge (The Company Chronicle)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "ticker": "BKR",
+      "name": "Baker Hughes",
+      "verdict": "neutral",
+      "summary": "目標株価の引き下げ（Goldman Sachs・BofA）と原油安で材料が混在するという前回（12/10）の見立てに加え、2027年の原油の供給過剰への警戒でBrentが前週比約5ドル下げたため、保留のままとした。7〜9月期の純利益は33%減。12/15に60日安値を更新した。",
+      "why_cheap": "会社固有と業界全体の両方。決算翌日の10/28に7.2%下げ、11月は原油（WTI）が約2割下げてエネルギー株が業種別で最下位になった。その中でGoldman SachsとBofAが目標株価を下げた。",
+      "positives": [
+        "7〜9月期（10/27発表）の受注は107.64億ドルで前年比31%増、売上は80.25億ドルで14%増、調整後EBITDAは14.15億ドルで14%増（会社発表）。",
+        "調整後の1株利益0.70ドルは市場予想0.64ドルを、売上80.3億ドルは予想77.8億ドルを上回った（Newsquawk 10/27）。",
+        "受注残は464億ドルで前の四半期から64億ドル増。産業・エネルギー技術（IET）部門の受注は58.86億ドルで42%増、受注残は過去最高の394億ドル（会社発表）。",
+        "LNG向けの大型受注と、米テクノロジー企業向け1.1GWの電源設備の受注を獲得。IETの通期受注見通しと2026〜2028年の受注見通し（500億ドル以上）を引き上げた（会社発表）。",
+        "7/16に買収を完了したChartは、最初の四半期に売上8.88億ドル、EBITDA 1.56億ドルを計上した（会社発表）。"
+      ],
+      "negatives": [
+        "目標株価の引き下げが続いた。Goldman Sachsが11/18に71→65ドル、BofAが11/25に73→63ドル（買い推奨は維持）。この間の引き上げは見つからなかった。",
+        "純利益は4.11億ドルで前年比33%減。償却費（5.05億ドル、前年2.82億ドル）、支払利息（1.77億ドル、前年0.56億ドル）、買収・売却関連の費用が増えた（会社発表）。",
+        "総負債は2025年末の60億ドルから9月末に183億ドルへ増えた。11/30に、株式や社債を金額の上限なく発行できる登録書類を提出した（The Inference 12/1）。",
+        "油田サービス部門（OFSE）は受注が前年比1%減、EBITDAが2%減（会社発表）。",
+        "Brentは12/15に1バレル84ドル前後で前週比約5ドル安。2027年の供給過剰への警戒が強く、湾岸の混乱でも相場は支えられていない（Oilprice.com 12/15）。"
+      ],
+      "upcoming": [
+        "10〜12月期の決算発表日は確認できなかった。",
+        "Chartの一部事業（LNGプロセス技術）を2.2億ドルで売却する取引は、1月初めの完了見込み（The Inference 12/1）。"
+      ],
+      "sources": [
+        {
+          "title": "Baker Hughes Company Announces Third-Quarter 2026 Results（SEC 8-K 添付資料）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000170160526000033/earningsreleaseex991093020.htm",
+          "date": "2026-10-27"
         },
         {
-          "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes (Motley Fool)",
-          "url": "https://fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade",
-          "date": "2026-12-14"
+          "title": "Baker Hughes (BKR) Q3 (USD) EPS 0.70 (exp. 0.64), rev. 8.03bln (exp. 7.78bln)（Newsquawk）",
+          "url": "https://www.newsquawk.com/headlines/baker-hughes-bkr-q3-usd-eps-070-exp-064-rev-803bln-exp-778bln",
+          "date": "2026-10-27"
         },
         {
-          "title": "Dow plunges over 1,400 points as investors reassess AI spending, Fed rate outlook (Fox Business)",
-          "url": "https://foxbusiness.com/markets/stocks-12-10-2026",
-          "date": "2026-12-10"
+          "title": "Goldman Sachs Adjusts Price Target on Baker Hughes to $65 From $71（MT Newswires／MarketScreener）",
+          "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-baker-hughes-to-65-from-71-ce785eddd888f127",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Baker Hughes stock: BofA cuts target, keeps Buy rating（ad-hoc-news.de）",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/baker-hughes-stock-bofa-cuts-target-keeps-buy-rating/70564526",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "Baker Hughes files to sell unlimited stock and debt as a record $46.4 billion backlog heads into 2027（The Inference）",
+          "url": "https://theinference.org/article/baker-hughes-files-to-sell-unlimited-stock-and-debt-as-a-record-46-4-billion-backlog-heads-into-2027",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Top energy decliners in November as lower oil prices weigh（Seeking Alpha）",
+          "url": "https://seekingalpha.com/news/4678788-top-energy-decliners-in-november-as-lower-oil-prices-weigh?feed_item_type=news",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk（Reuters／Yahoo Finance）",
+          "url": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Short-Term Energy Outlook, December 2026（米エネルギー情報局 EIA）",
+          "url": "https://www.eia.gov/outlooks/steo/pdf/steo_text.pdf",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Brent Buckles Under the Weight of 2027 Oversupply Fears (Oilprice.com)",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "ticker": "COF",
+      "name": "Capital One",
+      "verdict": "neutral",
+      "summary": "7〜9月期は予想を大きく上回ったが、安値はカード会社・地方銀行株の売り（追加利上げへの警戒）によるもので、クレジットカード金利の上限規制の動きもあるため、保留とした。調整後1株利益は6.69ドル（予想5.45ドル）、Discoverとの統合の効果は予定より早く出ている。2027年の見通しは示していない。",
+      "why_cheap": "会社固有の発表は無く、追加利上げへの警戒による業界の売り。12/15はAmerican Expressが3.5%、Visaが2.7%下げ、地方銀行のETFは2.1%安で過去最長の12営業日続落（Kalkine 12/16）。",
+      "positives": [
+        "7〜9月期（10/20発表）：調整後1株利益6.69ドル（予想5.45ドル）で前年比12%増、売上163.4億ドル（予想161.1億ドル）で6%増、1株利益（GAAP）5.61ドル（前年4.83ドル）（Zacks）。",
+        "Discoverとの統合の効果は年約18億ドルで予定より早いと会社は説明（10/21の記事）。",
+        "12/17は半導体株が主導してS&P500が3.19%高（年内2番目の上げ幅）。ただ均等加重のS&P500は1.73%高にとどまり、大型株に偏った上げ。10年債利回りは約4.97%へ上昇（The Company Chronicle 12/17）。"
+      ],
+      "negatives": [
+        "2027年の業績見通しは示さなかった（10/21の記事）。貸倒引当金の繰入は29.2億ドルで前年比7%増（Zacks）。",
+        "Warren上院議員が11/9、クレジットカード金利の上限を10%にする法案を出す意向を示した（GuruFocus 11/9）。",
+        "利回り曲線の平たん化で利ざやが圧迫され、失業が増えれば貸倒れが増えるとの指摘（Kalkine 12/16）。",
+        "10年債利回りは12/17に約4.97%へ上昇（The Company Chronicle 12/17）。"
+      ],
+      "upcoming": [
+        "10〜12月期の決算発表日は確認できなかった。"
+      ],
+      "sources": [
+        {
+          "title": "Capital One Stock Gains as Q3 Earnings Beat Estimates on Higher NII (Zacks)",
+          "url": "https://www.zacks.com/stock/news/3011611/capital-one-stock-gains-as-q3-earnings-beat-estimates-on-higher-nii",
+          "date": "2026-10-21"
+        },
+        {
+          "title": "Why Did Capital One (NYSE:COF) and Card Peers Retreat 2.5% on December 15? (Kalkine)",
+          "url": "https://kalkine.com.au/news/financial/why-did-capital-one-nysecof-and-card-peers-retreat-25-on-december-15",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge (The Company Chronicle)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+          "date": "2026-12-17"
         }
       ]
     },
@@ -70,19 +267,19 @@
       "ticker": "DASH",
       "name": "DoorDash",
       "verdict": "neutral",
-      "summary": "業績は強いが、競争の激化（Amazon会員へのUber Eats配達無料化）とInstacart買収への独禁法の審査、買収後の投資の重さで11月に目標株価と利益予想の引き下げが相次ぎ、材料が混在するため保留とした。7〜9月期は売上34%増、純利益91%増。12月に入ってからの目標株価の引き下げは見つからなかった。",
+      "summary": "業績は強いが、競争の激化（Amazon会員へのUber Eats配達無料化）とInstacart買収への独禁法の審査、買収後の投資の重さで11月に目標株価と利益予想の引き下げが相次いだため、前回（12/15）と同じく保留とした。7〜9月期は売上34%増、純利益91%増。12/15以降に新しい材料は見つからなかった。",
       "why_cheap": "会社固有の要因が主。10/29にInstacartの買収（約170億ドル）を発表、11/5にAmazonがPrime会員のUber Eats配達料を無料にし、McDonald'sもUberを優先の配達先にした。11/16には司法省が買収を審査すると報じられた。株価は8月下旬の高値から約31%安（TIKR 11/25）。",
       "positives": [
         "7〜9月期（10/29発表）：注文数9.93億件で28%増、取扱高339億ドルで36%増、売上46億ドルで34%増、純利益4.66億ドルで91%増、調整後EBITDA 10.6億ドルで41%増（会社発表）。",
         "10〜12月期の会社見通し：取扱高354〜364億ドル、調整後EBITDA 9〜11億ドル（会社発表）。",
-        "TD Cowenが買い判断で調査を始めた（24/7 Wall St. 12/4）。"
+        "TD Cowenが買い判断で調査を始めた（24/7 Wall St. 12/4）。",
+        "12/17は半導体株が主導してS&P500が3.19%高（年内2番目の上げ幅）。ただ均等加重のS&P500は1.73%高にとどまり、大型株に偏った上げ。10年債利回りは約4.97%へ上昇（The Company Chronicle 12/17）。"
       ],
       "negatives": [
         "11月の目標株価の引き下げ：MoffettNathanson 277→239ドル（11/11）、Rosenblatt 225→210ドル（11/13）、Bernstein 270→250ドル。平均目標株価は1年前の276ドルから250ドルへ（TIKR 11/25）。",
         "2027年の1株利益の市場予想は10月下旬の8.25ドルから7.63ドルへ下がった（TIKR 12/3）。",
         "会社は買収完了後の1年目に、Instacartとの相乗効果を上回る額を投資する方針（TIKR 11/25）。",
-        "上院議員4人が12/3、買収は配達アプリの消費額の77%超を握り「違法に見える」として司法省に調査を求めた（24/7 Wall St. 12/4）。",
-        "市場全体の売りが続く。12/14はS&P500が1.10%安、ナスダック総合1.18%安で、AI需要が高い株価を支えられるかへの疑いが再び売りを呼んだ（Motley Fool 12/14）。12/10にはAI向けデータセンターの資金不安と追加利上げ観測でダウが3.13%安（Fox Business 12/10）。"
+        "上院議員4人が12/3、買収は配達アプリの消費額の77%超を握り「違法に見える」として司法省に調査を求めた（24/7 Wall St. 12/4）。"
       ],
       "upcoming": [
         "10〜12月期の決算は2月の予定（日付は確認できなかった。TIKR 11/25）。",
@@ -110,68 +307,131 @@
           "date": "2026-12-04"
         },
         {
-          "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes (Motley Fool)",
-          "url": "https://fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "Dow plunges over 1,400 points as investors reassess AI spending, Fed rate outlook (Fox Business)",
-          "url": "https://foxbusiness.com/markets/stocks-12-10-2026",
-          "date": "2026-12-10"
+          "title": "Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge (The Company Chronicle)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+          "date": "2026-12-17"
         }
       ]
     },
     {
-      "ticker": "CEG",
-      "name": "Constellation Energy",
+      "ticker": "EXE",
+      "name": "Expand Energy",
       "verdict": "headwind",
-      "summary": "AIデータセンター向け電力への逆風が強まっており（12/9に上院議員がAIデータセンターの1年間の建設停止を求める法案の計画を発表）、目標株価の引き下げも続いているため、向かい風とした。業績は良く、7〜9月期の調整後1株利益は5.06ドル（前年3.04ドル）で通期見通しを引き上げた。12/10に年初来安値を付け、12/11も3.10%下げた。",
-      "why_cheap": "AI関連株の売りに連動した（11/20のNvidiaの会計調査の報道、12/4のOpenAIの売上目標未達の報道。TIKR 12/10）。会社は、AI関連電力株を襲った債券市場の不安と、選挙後に民主党がデータセンター建設を認めないとの懸念を挙げた。Calpine買収で負債が約230億ドルに増えたことも重荷（Trefis 12/11）。",
+      "summary": "ガス価格の下げが続き（12/17に約6%安の3.677ドル）、在庫の余りが平年比4.6%から6.6%へ広がり、生産も月間最高ペースのため、前回（12/10）と同じく向かい風とした。会社は市況の弱さでリグを減らし、生産見通しを下げている。目標株価の引き下げも続いた。",
+      "why_cheap": "会社固有より業界要因が大きいとみられる（安値の日の理由を直接書いた記事は見つからなかった）。暖冬予報と過去最高圏の生産でガス価格の見通しが下がった。加えて10/27の決算でリグ削減・生産見通しの引き下げ・設備投資の増額が出て、目標株価の引き下げが続いた。",
       "positives": [
-        "7〜9月期（11/9発表）：調整後の1株営業利益5.06ドル（前年3.04ドル）。2026年の見通しを12.50〜12.80ドルに引き上げた（TIKR 12/10）。",
-        "今年はAmazon・Googleとの20年契約を含め約8,500MWの長期契約を結んだ（TIKR 12/10）。",
-        "12/14は公益株が業種別で唯一の上昇（XLU +0.8%。Unusual Whales 12/14）。"
+        "7〜9月期（10/27発表）の調整後純利益は3.38億ドル（前年同期2.34億ドル）、調整後1株利益は1.46ドル（同0.97ドル）で、市場予想1.28〜1.29ドルを上回った。売上高は32.86億ドル（前年同期29.66億ドル）。",
+        "生産量は日量7.54 Bcfe（前年同期7.33）。総負債46億ドル。四半期配当0.575ドルを継続（会社発表）。",
+        "2027年の販売量の約55%を約3.65ドルで価格固定済み（Earnings Whispers 10/28）。",
+        "天然ガス先物（1月限）は12/8に3.604ドルで、直近7週間で36%上昇。LNG向けのガス需要は過去最高圏（ロイター 12/9、AGA 12/3）。"
       ],
       "negatives": [
-        "目標株価の引き下げ：Bernstein 296→293ドル（11/17）、KeyBanc 321→308ドル（12/9）。平均目標株価は1年前の400ドルから338ドルへ（TIKR 12/10）。",
-        "Hawley上院議員が12/9、AIデータセンターの1年間の建設停止を求める法案の計画を発表（まだ提案段階。TIKR 12/10）。",
-        "総負債は1年前の約90億ドルから約230億ドル（2026年9月）へ増えた（Trefis 12/11）。",
-        "株価は年初来35.7%安で、12/10に年初来安値。12/11も市場が上げる中で3.10%安の225.93ドル（Trefis 12/11、Macroaxis）。",
-        "市場全体の売りが続く。12/14はS&P500が1.10%安、ナスダック総合1.18%安で、AI需要が高い株価を支えられるかへの疑いが再び売りを呼んだ（Motley Fool 12/14）。12/10にはAI向けデータセンターの資金不安と追加利上げ観測でダウが3.13%安（Fox Business 12/10）。"
+        "目標株価の引き下げが続く：UBS 120→117（10/29）、BMO 100→95（11/11）、Bernstein 139→136（11/12）、Goldman Sachs 117→103（11/16）、Raymond James 141→138（11/30）（MarketBeat）。",
+        "会社は市況の弱さを理由にリグを約12基から10基へ減らし、10〜12月の生産見通しを日量7.4〜7.6 Bcfeに下げた（前回は7.6超）。約9本の井戸を先送りした（Earnings Whispers 10/28）。",
+        "2026年の設備投資は28.5億ドルから約30億ドルへ増額。自社株買いは7〜9月期3.05億ドルで、4〜6月期の8.5億ドルから減速した。",
+        "GAAPの純利益は5.19億ドルで前年同期5.47億ドルから減少（会社発表）。",
+        "EIAは11月版で今冬のHenry Hub見通しを2.87ドルへ16%引き下げ、12月版でも2026年3.42ドル・2027年2.91ドルと来年の下落を見込む。",
+        "米天然ガス先物は12/17に約6%安の3.677ドル。生産は12月に日量115.44 Bcfと月間最高を上回るペース、在庫は平年比6.6%多く（前週4.6%）、今後2週間は温暖の予報（PGJ 12/17）。"
       ],
       "upcoming": [
-        "10〜12月期の決算と2027〜28年の見通しは2027年2月下旬の予定（日付は確認できなかった。TIKR 12/10、Trefis 12/11）。"
+        "次の決算（10〜12月期と2027年の計画）の発表日は確認できなかった。",
+        "EIAの週次ガス在庫統計（毎週木曜）と、12月後半の気温予報が業界全体の材料になる。"
       ],
       "sources": [
         {
-          "title": "Constellation Energy Sinks 12% in a Month as the AI Sell-Off Drags Power Stocks (TIKR)",
-          "url": "https://www.tikr.com/blog/constellation-energy-sinks-12-in-a-month-as-the-ai-sell-off-drags-power-stocks-time-to-load-up",
-          "date": "2026-12-10"
+          "title": "Expand Energy Corporation Reports Third Quarter 2026 Results（GlobeNewswire／Finviz 転載）",
+          "url": "https://finviz.com/news/409235/expand-energy-corporation-reports-third-quarter-2026-results",
+          "date": "2026-10-27"
         },
         {
-          "title": "How Much Further Could Constellation Energy Stock Fall? (Trefis)",
-          "url": "https://www.trefis.com/stock/ceg/articles2/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11",
-          "date": "2026-12-11"
+          "title": "Expand Energy Beats on Hedges and Marketing, but a Rig Cut and Softer Volume Outlook Put the Spotlight on a Transition 2027（Earnings Whispers／Finviz 転載）",
+          "url": "https://finviz.com/news/410206/expand-energy-beats-on-hedges-and-marketing-but-a-rig-cut-and-softer-volume-outlook-put-the-spotlight-on-a-transition-2027",
+          "date": "2026-10-28"
         },
         {
-          "title": "Why Did Constellation Energy Corp Stock Fall on Dec 11? (Macroaxis)",
-          "url": "https://www.macroaxis.com/in-the-news/CEG",
-          "date": "2026-12-11"
+          "title": "Expand Energy (NASDAQ:EXE) Stock Gets Price Target Trim from Raymond James Financial（MarketBeat）",
+          "url": "https://www.marketbeat.com/instant-alerts/analyst-expand-energy-nasdaq-exe-stock-gets-price-target-trim-from-raymond-james-financial-2026-11-30/",
+          "date": "2026-11-30"
         },
         {
-          "title": "Tech drags stocks lower as SPY falls 1.1%; Oracle rises after the bell (Unusual Whales)",
-          "url": "https://unusualwhales.com/news/stock-market-close-tech-slides-oracle-after-hours-2026-12-14",
-          "date": "2026-12-14"
+          "title": "Expand Energy (NASDAQ:EXE) Stock Picked Up by Analysts at Evercore（The Lincolnian Online）",
+          "url": "https://www.thelincolnianonline.com/2026/12/01/expand-energy-nasdaqexe-stock-picked-up-by-analysts-at-evercore.html",
+          "date": "2026-12-01"
         },
         {
-          "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes (Motley Fool)",
-          "url": "https://fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade",
-          "date": "2026-12-14"
+          "title": "Short-Term Energy Outlook December 2026（米エネルギー情報局 EIA）",
+          "url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf",
+          "date": "2026-12-07"
         },
         {
-          "title": "Dow plunges over 1,400 points as investors reassess AI spending, Fed rate outlook (Fox Business)",
-          "url": "https://foxbusiness.com/markets/stocks-12-10-2026",
-          "date": "2026-12-10"
+          "title": "More Natural Gas, Less Cold Send EIA Winter Price Forecast Tumbling（Natural Gas Intelligence）",
+          "url": "https://naturalgasintel.com/news/more-natural-gas-less-cold-send-eia-winter-price-forecast-tumbling/",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "U.S. Natural Gas Futures Fall 6% to $3.68/MMBtu on Record Output (Pipeline & Gas Journal)",
+          "url": "https://pgjonline.com/news/2026/december/368mmbtu-us-natural-gas-futures-fall-6-on-near-record-output-milder-weather",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "ticker": "5020.T",
+      "name": "ＥＮＥＯＳホールディングス",
+      "verdict": "neutral",
+      "summary": "4〜9月期は大幅な増益で通期見通しも引き上げたが、見通しは中東の緊張が続くことを前提にしており、2027年の原油の供給過剰への警戒で原油価格が下がっているため、材料が混在して保留とした。通期の営業利益見通しは6,100億円から9,100億円へ、年間配当は34円から38円へ引き上げた。安値を付けた日の直接の理由を書いた資料は見つからなかった。",
+      "why_cheap": "安値の日の直接の理由を書いた記事は見つからなかった。同じ時期、Brentは2027年の供給過剰への警戒で前週比約5ドル下げた（Oilprice.com 12/15）。",
+      "positives": [
+        "4〜9月期（11/11発表）：売上約6.77兆円で19.0%増、営業利益約7,061億円（在庫影響を除くと約4,438億円）、純利益約5,119億円（マイナビ 11/13）。",
+        "増益の理由は製油所の稼働改善、石油製品の輸出マージンの上昇、JX金属株の追加売却益約833億円（マイナビ 11/13）。",
+        "通期の営業利益見通しを6,100億円から9,100億円へ、年間配当を34円から38円へ引き上げ（マイナビ 11/13）。"
+      ],
+      "negatives": [
+        "見通しは中東の緊張が2027年3月まで続くことを前提にしている（マイナビ 11/13）。",
+        "Brentは12/15に1バレル84ドル前後で前週比約5ドル安。2027年の供給過剰への警戒が強く、湾岸の混乱でも相場は支えられていない（Oilprice.com 12/15）。",
+        "再生可能エネルギー事業は約1,118億円の減損で約1,114億円の営業赤字。陸上風力の新規開発をやめる（マイナビ 11/13）。",
+        "数値の印では、目標株価の平均が14日前から3.8%下がっている（個別の変更は確認できなかった）。"
+      ],
+      "upcoming": [
+        "次の決算（4〜12月期）の発表日は確認できなかった。"
+      ],
+      "sources": [
+        {
+          "title": "ENEOS 2027年3月期 中間決算（マイナビニュース TECH+）",
+          "url": "https://news.mynavi.jp/techplus/article/20261113-5310801/",
+          "date": "2026-11-13"
+        },
+        {
+          "title": "Brent Buckles Under the Weight of 2027 Oversupply Fears (Oilprice.com)",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "ticker": "2802.T",
+      "name": "味の素",
+      "verdict": "neutral",
+      "summary": "7〜9月期の事業利益は22.7%増で通期見通しも小幅に引き上げたが、市場予想（500億円強）に届かず決算翌日に大きく下げ、その後の安値の理由と目標株価の直近の動きが確認できないため、保留とした。ABFなどは好調で、バイオファーマなどは減益だった。",
+      "why_cheap": "会社固有の要因。11/9発表の7〜9月期決算で事業利益485億円が市場の期待（500億円強）に届かず、サプライズに乏しいとして11/10に大幅反落した（財経新聞 11/10）。11/20前後の60日安値の直接の理由を書いた記事は見つからなかった。",
+      "positives": [
+        "7〜9月期の事業利益は485億円で前年同期比22.7%増（財経新聞 11/10）。",
+        "通期の事業利益見通しを2,020億円から2,100億円へ引き上げた（財経新聞 11/10）。",
+        "ABFなどの事業は好調（財経新聞 11/10）。"
+      ],
+      "negatives": [
+        "事業利益は市場の期待の500億円強に届かなかった（財経新聞 11/10）。",
+        "バイオファーマなどは減益（財経新聞 11/10）。",
+        "自社株買いを期待する声もあったが、発表は無かった（財経新聞 11/10）。"
+      ],
+      "upcoming": [
+        "次の決算（10〜12月期）の発表日は確認できなかった。"
+      ],
+      "sources": [
+        {
+          "title": "味の素 大幅反落、決算サプライズ乏しく見切り売りが優勢に（財経新聞）",
+          "url": "https://www.zaikei.co.jp/article/20261110/876889.html",
+          "date": "2026-11-10"
         }
       ]
     }
