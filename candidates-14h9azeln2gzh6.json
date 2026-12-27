@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T11:29:45+09:00",
-  "run_date": "2026-12-26",
+  "generated_at": "2026-12-28T07:18:17+09:00",
+  "run_date": "2026-12-28",
   "data_dates": {
     "JP": [
       "2026-12-25"
@@ -294,7 +294,7 @@
       "target_low_price": 9000.0,
       "num_analyst_opinions": 21,
       "pbr": 8.2737875,
-      "per": 45.826904,
+      "per": 45.024414,
       "payout_ratio": 0.59400004,
       "equity_ratio": 0.7235219051260802,
       "operating_cf_ok": true,
@@ -342,8 +342,8 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 631.3,
-            "detail": "予想EPS が実績EPS から +631.3%"
+            "value": 618.5,
+            "detail": "予想EPS が実績EPS から +618.5%"
           }
         ]
       }
@@ -430,7 +430,7 @@
       "target_low_price": 3150.0,
       "num_analyst_opinions": 15,
       "pbr": 1.2633108,
-      "per": 21.187246,
+      "per": 20.920095,
       "payout_ratio": 0.3386,
       "equity_ratio": 0.5122946258960018,
       "operating_cf_ok": true,
@@ -452,14 +452,16 @@
       },
       "chart_ric": "6752.T",
       "outlook": {
-        "state": "good",
-        "concerns": [],
+        "state": "concern",
+        "concerns": [
+          "target_trend"
+        ],
         "checks": [
           {
             "key": "target_trend",
-            "state": "ok",
-            "value": 0.9,
-            "detail": "目標株価（平均）が14日前から +0.9%"
+            "state": "concern",
+            "value": -2.2,
+            "detail": "目標株価（平均）が14日前から -2.2%"
           },
           {
             "key": "revenue",
@@ -476,8 +478,8 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 23.2,
-            "detail": "予想EPS が実績EPS から +23.2%"
+            "value": 21.7,
+            "detail": "予想EPS が実績EPS から +21.7%"
           }
         ]
       }
@@ -496,7 +498,7 @@
       "target_low_price": 1800.0,
       "num_analyst_opinions": 10,
       "pbr": 1.6593095,
-      "per": 15.618299,
+      "per": 15.32258,
       "payout_ratio": 1.303,
       "equity_ratio": 0.5686425128903695,
       "operating_cf_ok": true,
@@ -544,8 +546,8 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 125.7,
-            "detail": "予想EPS が実績EPS から +125.7%"
+            "value": 121.4,
+            "detail": "予想EPS が実績EPS から +121.4%"
           }
         ]
       }
@@ -1179,7 +1181,7 @@
       "target_low_price": 2700.0,
       "num_analyst_opinions": 16,
       "pbr": 2.1367366,
-      "per": 13.375178,
+      "per": 13.386792,
       "payout_ratio": 0.2298,
       "equity_ratio": 0.49539010345003315,
       "operating_cf_ok": true,
@@ -1227,8 +1229,8 @@
           {
             "key": "forecast",
             "state": "concern",
-            "value": -45.5,
-            "detail": "予想EPS が実績EPS から -45.5%"
+            "value": -45.4,
+            "detail": "予想EPS が実績EPS から -45.4%"
           }
         ]
       }
@@ -1717,7 +1719,7 @@
       "target_low_price": 5100.0,
       "num_analyst_opinions": 14,
       "pbr": 5.223886,
-      "per": 26.075087,
+      "per": 25.787052,
       "payout_ratio": 0.3068,
       "equity_ratio": 0.4253155854345693,
       "operating_cf_ok": true,
@@ -1763,8 +1765,8 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 44.0,
-            "detail": "予想EPS が実績EPS から +44.0%"
+            "value": 42.5,
+            "detail": "予想EPS が実績EPS から +42.5%"
           }
         ]
       }
@@ -1852,7 +1854,7 @@
       "target_low_price": 50.0,
       "num_analyst_opinions": 23,
       "pbr": 2.407179,
-      "per": 16.273333,
+      "per": 16.776632,
       "payout_ratio": 0.31620002,
       "equity_ratio": 0.4607030160710354,
       "operating_cf_ok": true,
@@ -1901,8 +1903,8 @@
           {
             "key": "forecast",
             "state": "concern",
-            "value": -5.4,
-            "detail": "予想EPS が実績EPS から -5.4%"
+            "value": -3.4,
+            "detail": "予想EPS が実績EPS から -3.4%"
           }
         ]
       }
@@ -2664,7 +2666,7 @@
       "target_low_price": 46.0,
       "num_analyst_opinions": 16,
       "pbr": 1.1403202,
-      "per": 45.54651,
+      "per": 43.52222,
       "payout_ratio": 1.9863,
       "equity_ratio": 0.40585069867351686,
       "operating_cf_ok": true,
@@ -2712,8 +2714,8 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 269.0,
-            "detail": "予想EPS が実績EPS から +269.0%"
+            "value": 230.0,
+            "detail": "予想EPS が実績EPS から +230.0%"
           }
         ]
       }
@@ -3053,8 +3055,8 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 276.2,
-            "detail": "予想EPS が実績EPS から +276.2%"
+            "value": 277.2,
+            "detail": "予想EPS が実績EPS から +277.2%"
           }
         ]
       }
@@ -3142,7 +3144,7 @@
       "target_low_price": 92.0,
       "num_analyst_opinions": 30,
       "pbr": 1.020181,
-      "per": 7.281488,
+      "per": 7.432269,
       "payout_ratio": 0.1984,
       "equity_ratio": 0.6567681267013116,
       "operating_cf_ok": true,
@@ -3192,8 +3194,8 @@
           {
             "key": "forecast",
             "state": "concern",
-            "value": -38.8,
-            "detail": "予想EPS が実績EPS から -38.8%"
+            "value": -37.6,
+            "detail": "予想EPS が実績EPS から -37.6%"
           }
         ]
       }
@@ -3895,7 +3897,7 @@
       "target_low_price": 64000.0,
       "num_analyst_opinions": 16,
       "pbr": 1.8363155,
-      "per": 19.117523,
+      "per": 18.484272,
       "payout_ratio": 0.2917,
       "equity_ratio": 0.9148966081056823,
       "operating_cf_ok": true,
@@ -3944,8 +3946,8 @@
           {
             "key": "forecast",
             "state": "concern",
-            "value": -1.0,
-            "detail": "予想EPS が実績EPS から -1.0%"
+            "value": -4.2,
+            "detail": "予想EPS が実績EPS から -4.2%"
           }
         ]
       }
@@ -3964,7 +3966,7 @@
       "target_low_price": 1670.0,
       "num_analyst_opinions": 15,
       "pbr": 0.8406524,
-      "per": 14.590164,
+      "per": 14.614121,
       "payout_ratio": 0.4269,
       "equity_ratio": 0.4981495962287925,
       "operating_cf_ok": true,
@@ -4010,8 +4012,8 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 17.3,
-            "detail": "予想EPS が実績EPS から +17.3%"
+            "value": 17.5,
+            "detail": "予想EPS が実績EPS から +17.5%"
           }
         ]
       }
@@ -4168,7 +4170,7 @@
       "target_low_price": 3400.0,
       "num_analyst_opinions": 9,
       "pbr": 0.96740514,
-      "per": 8.516404,
+      "per": 8.561025,
       "payout_ratio": 0.3772,
       "equity_ratio": 0.4273549290671563,
       "operating_cf_ok": true,
@@ -4218,8 +4220,8 @@
           {
             "key": "forecast",
             "state": "concern",
-            "value": -1.6,
-            "detail": "予想EPS が実績EPS から -1.6%"
+            "value": -1.1,
+            "detail": "予想EPS が実績EPS から -1.1%"
           }
         ]
       }
@@ -4238,7 +4240,7 @@
       "target_low_price": 2500.0,
       "num_analyst_opinions": 9,
       "pbr": 0.9771912,
-      "per": 10.102571,
+      "per": 10.124296,
       "payout_ratio": 0.3054,
       "equity_ratio": 0.344341146107915,
       "operating_cf_ok": true,
@@ -4284,8 +4286,8 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 102.0,
-            "detail": "予想EPS が実績EPS から +102.0%"
+            "value": 102.4,
+            "detail": "予想EPS が実績EPS から +102.4%"
           }
         ]
       }
@@ -4304,7 +4306,7 @@
       "target_low_price": 3630.0,
       "num_analyst_opinions": 12,
       "pbr": 0.7945792,
-      "per": 7.9678574,
+      "per": 7.941056,
       "payout_ratio": 0.0587,
       "equity_ratio": 0.46598816088849054,
       "operating_cf_ok": true,
@@ -4353,8 +4355,8 @@
           {
             "key": "forecast",
             "state": "concern",
-            "value": -24.2,
-            "detail": "予想EPS が実績EPS から -24.2%"
+            "value": -24.4,
+            "detail": "予想EPS が実績EPS から -24.4%"
           }
         ]
       }
@@ -4444,7 +4446,7 @@
       "target_low_price": 600.0,
       "num_analyst_opinions": 8,
       "pbr": 0.6427388,
-      "per": 10.368375,
+      "per": 10.321786,
       "payout_ratio": 0.3479,
       "equity_ratio": 0.37723247431565304,
       "operating_cf_ok": true,
@@ -4490,8 +4492,8 @@
           {
             "key": "forecast",
             "state": "ok",
-            "value": 712.4,
-            "detail": "予想EPS が実績EPS から +712.4%"
+            "value": 708.8,
+            "detail": "予想EPS が実績EPS から +708.8%"
           }
         ]
       }
